@@ -1,0 +1,2254 @@
+{
+  "home": {
+    "badgeLabel": "2025🚀 Envía ya",
+    "heroTitle": "RTVox, haz que tu texto hable.",
+    "heroDescription": "RTVox es un estudio de texto a voz con voces de Google. Pega un guion, elige una voz y genera audio natural en segundos.",
+    "ctaPrimary": "Texto a voz ahora",
+    "ctaSecondary": "Leer documentación",
+    "watchDemo": "Ver demo",
+    "viewDetails": "Ver detalles",
+    "promotionText": "🎁 $100 de descuento para los primeros 1000 clientes",
+    "userCount": "de 250+ usuarios satisfechos",
+    "sampleVoicesTitle": "Voces de muestra",
+    "sampleVoicesSubtitle": "Escucha la diferencia. Nuestra IA captura cada matiz, respiración y emoción.",
+    "sampleVoicesOriginalLabel": "ORIGINAL",
+    "sampleVoicesCloneLabel": "CLON IA",
+    "sampleVoicesOriginalName": "Brian",
+    "sampleVoicesCloneName": "Brian (IA)",
+    "sampleOriginalAvatarText": "B",
+    "sampleCloneAvatarText": "IA",
+    "sampleVoicesPlayAriaLabel": "Reproducir muestra",
+    "sampleVoicesPrevAriaLabel": "Muestra anterior",
+    "sampleVoicesNextAriaLabel": "Siguiente muestra",
+    "sampleVoicesSets": [
+      {
+        "originalName": "Brian",
+        "cloneName": "Brian (IA)",
+        "originalAvatarText": "B",
+        "cloneAvatarText": "IA"
+      },
+      {
+        "originalName": "Alice",
+        "cloneName": "Alice (IA)",
+        "originalAvatarText": "A",
+        "cloneAvatarText": "IA"
+      },
+      {
+        "originalName": "Sophia",
+        "cloneName": "Sophia (IA)",
+        "originalAvatarText": "S",
+        "cloneAvatarText": "IA"
+      }
+    ],
+    "voiceCloningKicker": "CLONACIÓN DE VOZ IA",
+    "voiceCloningTitle": "Clonación de Voz con IA\nCrea tu voz IA única en segundos",
+    "voiceCloningDescription": "Con clonación de voz instantánea, recrea tu voz y cualquiera de tus sonidos favoritos en solo unos segundos.",
+    "voiceCloningPrimaryCta": "Clonar voz ahora",
+    "voiceCloningSecondaryCta": "Ver planes de precios",
+    "voiceCloningHighlights": [
+      {
+        "title": "Síntesis de voz de alta calidad",
+        "description": "Experimenta el siguiente nivel de clonación de voz que captura perfectamente cada detalle de la voz original. Nuestra IA avanzada garantiza que la voz clonada mantenga expresividad natural, profundidad emocional y estilo personal al hablar."
+      },
+      {
+        "title": "Compatibilidad multilingüe",
+        "description": "Lleva tu clonación de voz a nivel global con soporte para 8 idiomas principales. Ya sea inglés, japonés, coreano, chino, francés, alemán, árabe o español, nuestra tecnología preserva el acento auténtico y los matices lingüísticos de cada idioma."
+      }
+    ],
+    "voiceCloningDemoOriginalLabel": "ORIGINAL",
+    "voiceCloningDemoCloneLabel": "CLON",
+    "techStackTitle": "ShipBase se apoya en hombros de gigantes",
+    "techStackItems": [
+      {
+        "name": "Next.js",
+        "description": "Framework Full-stack de React"
+      },
+      {
+        "name": "React",
+        "description": "Biblioteca de interfaz de usuario"
+      },
+      {
+        "name": "TailwindCSS",
+        "description": "Framework CSS utilitario"
+      },
+      {
+        "name": "Shadcn/UI",
+        "description": "Biblioteca de componentes moderna"
+      },
+      {
+        "name": "Vercel",
+        "description": "Plataforma de despliegue"
+      }
+    ],
+    "featuresTitle": "Qué es ShipBase",
+    "featuresSubtitle": "ShipBase es un boilerplate de NextJS para construir startups de IA (SaaS). Incluye una gran variedad de plantillas y componentes.",
+    "features": [
+      {
+        "title": "Plantillas listas para usar",
+        "description": "Elige entre decenas de plantillas de IA para producción y empieza tu proyecto rápidamente."
+      },
+      {
+        "title": "Configuración de infraestructura",
+        "description": "Acceso instantáneo a infraestructura escalable con buenas prácticas incorporadas."
+      },
+      {
+        "title": "Despliegue rápido",
+        "description": "Pon tu aplicación de IA en producción en horas, no días."
+      }
+    ],
+    "benefitsTitle": "Por qué elegir ShipBase",
+    "benefitsSubtitle": "Todo lo que necesitas para lanzar tu startup de IA: desde plantillas listas hasta soporte técnico.",
+    "benefits": [
+      {
+        "title": "Framework completo",
+        "description": "Construido sobre Next.js con autenticación, pagos e integración de IA: todo funciona desde el primer momento."
+      },
+      {
+        "title": "Biblioteca rica de plantillas",
+        "description": "Elige plantillas que se adapten a tus necesidades y empieza a construir enseguida."
+      },
+      {
+        "title": "Guía técnica",
+        "description": "Obtén soporte técnico profesional para ponerte en marcha rápidamente."
+      }
+    ],
+    "launchStepsTitle": "Cómo lanzar con ShipBase",
+    "launchStepsSubtitle": "Haz despegar tu startup de IA en tres pasos sencillos:",
+    "launchSteps": [
+      {
+        "step": "1",
+        "title": "Consigue ShipBase",
+        "description": "Compra ShipBase con un pago único. Revisa tu correo para recibir el código y la documentación."
+      },
+      {
+        "step": "2",
+        "title": "Inicia tu proyecto",
+        "description": "Lee la documentación y clona el código de ShipBase. Comienza a construir tu startup de IA."
+      },
+      {
+        "step": "3",
+        "title": "Personaliza tu proyecto",
+        "description": "Modifica la plantilla con tus datos y contenidos. Adapta las funciones de IA específicas que necesites."
+      },
+      {
+        "step": "4",
+        "title": "Despliega en producción",
+        "description": "Despliega tu proyecto a producción en pocos pasos y empieza a atender clientes de inmediato."
+      }
+    ],
+    "keyFeaturesTitle": "Funciones clave de ShipBase",
+    "keyFeaturesSubtitle": "Todo lo que necesitas para lanzar tu startup de IA rápida y eficazmente.",
+    "keyFeatures": [
+      {
+        "title": "Boilerplate de Next.js",
+        "description": "Plantillas de Next.js listas para producción con estructura SEO-friendly y soporte i18n."
+      },
+      {
+        "title": "Autenticación y pagos",
+        "description": "Google OAuth, inicio de sesión en un toque e integración de pagos con Stripe."
+      },
+      {
+        "title": "Infraestructura de datos",
+        "description": "Integración incorporada con Supabase para almacenamiento de datos fiable y escalable."
+      },
+      {
+        "title": "Despliegue en un clic",
+        "description": "Despliegue sin fricciones a Vercel o Cloudflare con configuración automatizada."
+      },
+      {
+        "title": "Analítica de negocio",
+        "description": "Google Analytics y Search Console integrados para medir el crecimiento."
+      },
+      {
+        "title": "Infraestructura preparada para IA",
+        "description": "Integración de IA preconfigurada con sistema de créditos y venta de API incorporados."
+      }
+    ],
+    "testimonialsTitle": "Lo que dicen los usuarios sobre ShipBase",
+    "testimonialsSubtitle": "Opiniones de desarrolladores y fundadores que lanzaron sus startups de IA con ShipBase.",
+    "testimonials": [
+      {
+        "quote": "ShipBase ha hecho más sencillo que nunca el camino de idea a producto. Sus plantillas, scripts e infraestructura base tan completas hacen que casi no deba dedicar tiempo al desarrollo básico. Lo recomiendo a fundadores que quieran lanzar su SaaS rápidamente.",
+        "author": "Autor de AITDK",
+        "role": "Desarrollador independiente"
+      },
+      {
+        "quote": "ShipBase nos facilitó muchísimo configurar pagos y gestionar todos los detalles de la comercialización, para poder enfocarnos en construir funciones que importan. Si quieres lanzar y escalar tu IA SaaS rápido, ShipBase es una apuesta segura.",
+        "author": "Scar",
+        "role": "Ingeniero Front-end"
+      },
+      {
+        "quote": "Usé ShipBase y lancé un sitio nuevo en 8 minutos, ¡incluyendo login y pagos! ¡Impresionante!",
+        "author": "Lafe",
+        "role": "Tech Lead"
+      }
+    ],
+    "productShowcaseTitle": "Startups de IA (SaaS) creadas con ShipBase",
+    "productShowcaseSubtitle": "Descubre increíbles aplicaciones de IA construidas con ShipBase",
+    "showcaseItems": [
+      {
+        "name": "Raphael AI",
+        "description": "Crea imágenes generadas por IA en segundos",
+        "image": "/api/placeholder/400/300",
+        "category": "Generación de imágenes con IA"
+      },
+      {
+        "name": "SiteSnapper",
+        "description": "Captura cualquier sitio web con un clic",
+        "image": "/api/placeholder/400/300",
+        "category": "Herramientas para sitios web"
+      },
+      {
+        "name": "SEO Combine",
+        "description": "Todas las herramientas SEO en un solo lugar",
+        "image": "/api/placeholder/400/300",
+        "category": "Herramientas SEO"
+      },
+      {
+        "name": "TrendsBar",
+        "description": "Herramienta de análisis de Google Trends",
+        "image": "/api/placeholder/400/300",
+        "category": "Analítica de datos"
+      },
+      {
+        "name": "Deepseek Artifacts",
+        "description": "Crea apps React usando el modelo de código abierto líder mundial",
+        "image": "/api/placeholder/400/300",
+        "category": "Desarrollo de IA"
+      },
+      {
+        "name": "Rednote Club",
+        "description": "Comparte los momentos más bonitos de tu vida en Rednote",
+        "image": "/api/placeholder/400/300",
+        "category": "Plataforma social"
+      }
+    ],
+    "statsTitle": "La gente ama ShipBase",
+    "statsSubtitle": "porque es fácil de usar y permite enviar rápido",
+    "stats": [
+      {
+        "number": "250+",
+        "label": "Clientes",
+        "description": "Confían en nosotros"
+      },
+      {
+        "number": "30+",
+        "label": "Componentes",
+        "description": "Incluidos"
+      },
+      {
+        "number": "5",
+        "label": "Minutos",
+        "description": "Para enviar en"
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes sobre ShipBase",
+    "faqSubtitle": "¿Tienes otra pregunta? Contáctanos por Discord o por correo.",
+    "faqs": [
+      {
+        "question": "¿Qué es exactamente ShipBase y cómo funciona?",
+        "answer": "ShipBase es un boilerplate integral de NextJS diseñado específicamente para crear startups de IA (SaaS). Proporciona plantillas listas, configuración de infraestructura y herramientas de despliegue que te ayudan a lanzar tu negocio de IA en horas en lugar de días."
+      },
+      {
+        "question": "¿Necesito conocimientos técnicos avanzados para usar ShipBase?",
+        "answer": "Aunque tener nociones básicas de programación ayuda, ShipBase está pensado para desarrolladores. Nuestras plantillas y documentación facilitan empezar, incluso si no eres experto en IA o infraestructura en la nube."
+      },
+      {
+        "question": "¿Qué tipos de IA SaaS puedo construir con ShipBase?",
+        "answer": "ShipBase admite una amplia gama de aplicaciones de IA, desde generación de contenido hasta herramientas de análisis de datos. Nuestras plantillas cubren casos populares como chatbots, generadores de contenido, apps de procesamiento de imágenes y más."
+      },
+      {
+        "question": "¿Cuánto tiempo suele llevar lanzar con ShipBase?",
+        "answer": "Con ShipBase, puedes tener un prototipo funcional en horas y una aplicación lista para producción también en horas. Nuestro despliegue en un clic y la infraestructura preconfigurada reducen drásticamente el ciclo tradicional de meses."
+      },
+      {
+        "question": "¿Qué incluye la infraestructura de ShipBase?",
+        "answer": "ShipBase ofrece una pila completa que incluye autenticación, base de datos, integración de APIs, procesamiento de pagos y despliegue en la nube escalable. Todo está preconfigurado siguiendo las mejores prácticas."
+      },
+      {
+        "question": "¿Puedo personalizar las plantillas para adaptarlas a mi marca?",
+        "answer": "¡Por supuesto! Todas las plantillas de ShipBase son totalmente personalizables. Puedes modificar diseño, funciones y comportamiento para ajustarlos a tu identidad de marca y requisitos, manteniendo una infraestructura robusta."
+      }
+    ],
+    "finalCtaTitle": "Envía tu primer SaaS de IA",
+    "finalCtaSubtitle": "Empieza aquí, envía con ShipBase.",
+    "finalCtaButton": "Obtener ShipBase",
+    "finalCtaSecondary": "Leer documentación"
+  },
+  "authPanel": {
+    "title": "Inicia sesión en ShipBase",
+    "description": "Autentícate con Google, GitHub o un Magic Link impulsado por Better Auth.",
+    "signedInAs": "Has iniciado sesión como {name}",
+    "sessionLabel": "ID de sesión: {id}",
+    "signOut": "Cerrar sesión",
+    "googleButton": {
+      "default": "Iniciar sesión con Google",
+      "loading": "Redirigiendo a Google…"
+    },
+    "githubButton": {
+      "default": "Iniciar sesión con GitHub",
+      "loading": "Redirigiendo a GitHub…"
+    },
+    "magicLinkHeading": "O envía un enlace mágico",
+    "emailLabel": "Dirección de correo",
+    "emailPlaceholder": "tú@ejemplo.com",
+    "magicLinkButton": {
+      "default": "Enviar enlace de acceso",
+      "loading": "Enviando…"
+    },
+    "messages": {
+      "emptyEmail": "Por favor, introduce una dirección de correo.",
+      "responseError": "No se pudo enviar el correo. Inténtalo de nuevo.",
+      "requestError": "Algo salió mal. Inténtalo más tarde.",
+      "success": "Enlace mágico enviado. Si no hay un servicio de correo configurado, revisa los registros del servidor para obtener el enlace."
+    },
+    "footer": [
+      {
+        "type": "text",
+        "value": "Tras iniciar sesión, Better Auth crea una sesión en el servidor y guarda una cookie HTTP-only. Combina "
+      },
+      {
+        "type": "code",
+        "value": "authClient.useSession()"
+      },
+      {
+        "type": "text",
+        "value": " para acceder al usuario actual en cualquier componente de cliente."
+      }
+    ]
+  },
+  "header": {
+    "features": "Funciones",
+    "pricing": "Precios",
+    "docs": "Documentación",
+    "login": "Iniciar sesión",
+    "signup": "Prueba gratis",
+    "languageSwitch": "Idioma",
+    "themeSwitch": "Tema",
+    "lightTheme": "Claro",
+    "darkTheme": "Oscuro",
+    "systemTheme": "Sistema",
+    "userMenu": {
+      "dashboard": "Panel",
+      "profile": "Perfil",
+      "membership": "Membresía",
+      "orders": "Pedidos",
+      "adminMenu": "Panel de administración",
+      "signOut": "Cerrar sesión"
+    }
+  },
+  "footer": {
+    "description": "RTVox convierte texto en voz natural en segundos: ideal para locuciones, podcasts y escucha diaria.",
+    "product": "Producto",
+    "features": "Funciones",
+    "pricing": "Precios",
+    "integrations": "Integraciones",
+    "support": "Soporte",
+    "docs": "Documentación",
+    "helpCenter": "Centro de ayuda",
+    "contactUs": "Contáctanos",
+    "serviceStatus": "Estado del servicio",
+    "legal": "Legal",
+    "privacyPolicy": "Política de privacidad",
+    "termsOfService": "Términos del servicio",
+    "cookiePolicy": "Política de cookies",
+    "copyright": "© 2026 RTVox. Todos los derechos reservados."
+  },
+  "pages": {
+    "features": {
+      "title": "Funciones",
+      "subtitle": "Funciones potentes para acelerar tu desarrollo",
+      "description": "Descubre el conjunto integral de herramientas y funciones que hacen de ShipBase la plataforma perfecta para aplicaciones SaaS modernas.",
+      "coreFeatures": {
+        "title": "Funciones principales",
+        "subtitle": "Solución completa para aplicaciones SaaS modernas que te permite enfocarte en innovar el producto y no en la infraestructura",
+        "features": [
+          {
+            "icon": "Code",
+            "title": "Framework Full-stack de Next.js",
+            "description": "Basado en el último Next.js 14+ con App Router, Server Components y soporte para Edge Runtime, ofreciendo rendimiento y experiencia de desarrollo óptimos.",
+            "highlights": [
+              "App Router",
+              "Server Components",
+              "Edge Runtime",
+              "Soporte TypeScript"
+            ]
+          },
+          {
+            "icon": "Shield",
+            "title": "Autenticación de nivel empresarial",
+            "description": "Better Auth integrado con múltiples métodos de inicio de sesión, incluidos Google OAuth, GitHub OAuth y Magic Link, garantizando seguridad y fiabilidad.",
+            "highlights": [
+              "Google OAuth",
+              "GitHub OAuth",
+              "Magic Link",
+              "Gestión de sesiones"
+            ]
+          },
+          {
+            "icon": "CreditCard",
+            "title": "Integración de pagos con Stripe",
+            "description": "Solución de pago completa con suscripciones, pagos únicos y gestión de facturas, facilitando la comercialización.",
+            "highlights": [
+              "Gestión de suscripciones",
+              "Pagos únicos",
+              "Sistema de facturas",
+              "Manejo de webhooks"
+            ]
+          },
+          {
+            "icon": "Database",
+            "title": "Base de datos Supabase",
+            "description": "Potente base de datos PostgreSQL con funciones en tiempo real, autenticación y almacenamiento, proporcionando una base de datos fiable.",
+            "highlights": [
+              "PostgreSQL",
+              "Suscripciones en tiempo real",
+              "Almacenamiento de archivos",
+              "Row Level Security"
+            ]
+          },
+          {
+            "icon": "Bot",
+            "title": "Infraestructura preparada para IA",
+            "description": "Integración de IA preconfigurada que admite servicios como OpenAI y Anthropic, con sistema de créditos y venta de API incorporados.",
+            "highlights": [
+              "Integración con OpenAI",
+              "Sistema de créditos",
+              "Venta de API",
+              "Soporte multi-modelo"
+            ]
+          },
+          {
+            "icon": "Rocket",
+            "title": "Despliegue en un clic",
+            "description": "Despliegue con un clic a plataformas como Vercel y Cloudflare, con CI/CD automatizado para simplificar la publicación.",
+            "highlights": [
+              "Despliegue en Vercel",
+              "Cloudflare Pages",
+              "Automatización CI/CD",
+              "Gestión de entornos"
+            ]
+          },
+          {
+            "icon": "BarChart3",
+            "title": "Analítica de negocio",
+            "description": "Integración con Google Analytics, Search Console y otras herramientas para entender el comportamiento de usuarios y el crecimiento.",
+            "highlights": [
+              "Google Analytics",
+              "Search Console",
+              "Análisis de comportamiento",
+              "Seguimiento de conversiones"
+            ]
+          },
+          {
+            "icon": "Globe",
+            "title": "Soporte de internacionalización",
+            "description": "Soporte multilingüe integrado para chino, inglés, japonés y más, ayudando a que tu producto llegue a usuarios globales.",
+            "highlights": [
+              "Soporte multilenguaje",
+              "Soporte RTL",
+              "Cambio de idioma dinámico",
+              "Optimización SEO"
+            ]
+          }
+        ]
+      },
+      "techStack": {
+        "title": "Pila tecnológica",
+        "subtitle": "Construido con las mejores prácticas y tecnologías más recientes para rendimiento, seguridad y escalabilidad óptimos",
+        "technologies": [
+          {
+            "name": "Next.js 14+",
+            "description": "Framework Full-stack de React"
+          },
+          {
+            "name": "React 19",
+            "description": "Biblioteca de interfaz de usuario"
+          },
+          {
+            "name": "TypeScript",
+            "description": "JavaScript con tipado"
+          },
+          {
+            "name": "Tailwind CSS",
+            "description": "Framework CSS utilitario"
+          },
+          {
+            "name": "Shadcn/UI",
+            "description": "Biblioteca de componentes moderna"
+          },
+          {
+            "name": "Better Auth",
+            "description": "Solución de autenticación"
+          },
+          {
+            "name": "Stripe",
+            "description": "Plataforma de pagos"
+          },
+          {
+            "name": "Supabase",
+            "description": "Backend como servicio"
+          },
+          {
+            "name": "Vercel",
+            "description": "Plataforma de despliegue"
+          }
+        ]
+      },
+      "comparison": {
+        "title": "Por qué elegir ShipBase",
+        "subtitle": "En comparación con el desarrollo tradicional, ShipBase te ahorra un 90% del tiempo",
+        "traditional": {
+          "title": "Desarrollo tradicional",
+          "items": [
+            {
+              "text": "Requiere 3–6 meses para montar la infraestructura"
+            },
+            {
+              "text": "Debes aprender múltiples pilas tecnológicas"
+            },
+            {
+              "text": "Debes manejar procesos de despliegue complejos"
+            },
+            {
+              "text": "Debes implementar por tu cuenta la autenticación y los pagos"
+            },
+            {
+              "text": "Se necesita mucho tiempo para depurar y optimizar"
+            }
+          ]
+        },
+        "shipbase": {
+          "title": "Usando ShipBase",
+          "items": [
+            {
+              "text": "Configuración básica en 5 minutos"
+            },
+            {
+              "text": "Solución completa lista para usar"
+            },
+            {
+              "text": "Despliegue a producción en un clic"
+            },
+            {
+              "text": "Autenticación y pagos preconfigurados"
+            },
+            {
+              "text": "Enfócate en desarrollar funcionalidades"
+            }
+          ]
+        }
+      },
+      "cta": {
+        "title": "¿Listo para crear tu IA SaaS?",
+        "subtitle": "Obtén ShipBase ahora y lanza tu próximo proyecto en minutos",
+        "primaryButton": "Obtener ShipBase",
+        "secondaryButton": "Ver documentación"
+      }
+    },
+    "pricing": {
+      "title": "Precios",
+      "subtitle": "Precios simples y transparentes",
+      "description": "Elige el plan que se ajuste a tus necesidades. Empieza gratis y escala a medida que creces.",
+      "plansTitle": "Elige tu plan",
+      "plansSubtitle": "Precios simples y transparentes sin cargos ocultos. Elige el plan que mejor se adapte a ti y mejora cuando quieras.",
+      "billingCycles": {
+        "one-time": {
+          "label": "Pago único",
+          "description": "Paga una vez, úsalo para siempre"
+        },
+        "monthly": {
+          "label": "Mensual",
+          "description": "Facturación flexible, cancela cuando quieras"
+        },
+        "yearly": {
+          "label": "Anual",
+          "description": "Ahorra un 20% con pago anual"
+        }
+      },
+      "plans": [
+        {
+          "name": "Gratis",
+          "price": "$0",
+          "period": "Para siempre",
+          "description": "Perfecto para desarrolladores individuales y proyectos pequeños",
+          "features": [
+            "Plantillas básicas de Next.js",
+            "Integración con GitHub",
+            "Soporte de la comunidad",
+            "Documentación básica",
+            "Licencia de uso personal"
+          ],
+          "limitations": [
+            "Sin uso comercial",
+            "Sin soporte técnico",
+            "Funciones limitadas"
+          ],
+          "cta": "Empezar",
+          "popular": false
+        },
+        {
+          "name": "Profesional",
+          "price": "$299",
+          "period": "Pago único",
+          "description": "Perfecto para startups y pequeñas empresas",
+          "features": [
+            "Plantillas con funciones completas",
+            "Sistema de autenticación",
+            "Integración de pagos",
+            "Configuración de base de datos",
+            "Integración de IA",
+            "Despliegue en un clic",
+            "Soporte por email",
+            "Licencia de uso comercial",
+            "Acceso al código fuente"
+          ],
+          "limitations": [],
+          "cta": "Comprar ahora",
+          "popular": true
+        },
+        {
+          "name": "Enterprise",
+          "price": "$999",
+          "period": "Pago único",
+          "description": "Perfecto para grandes empresas y equipos",
+          "features": [
+            "Todas las funciones de Profesional",
+            "Funciones avanzadas de IA",
+            "Soporte multi-tenant",
+            "Analítica avanzada",
+            "Soporte técnico prioritario",
+            "Servicios de desarrollo a medida",
+            "Colaboración en equipo",
+            "SLA garantizado",
+            "Servicios de formación"
+          ],
+          "limitations": [],
+          "cta": "Contactar ventas",
+          "popular": false
+        }
+      ],
+      "cta": {
+        "getStarted": "Empezar",
+        "buyNow": "Comprar ahora",
+        "contactSales": "Contactar ventas",
+        "currentPlan": "Plan actual"
+      },
+      "features": {
+        "included": "Funciones incluidas",
+        "limitations": "Limitaciones"
+      },
+      "pricing": {
+        "free": "Gratis",
+        "popular": "Popular",
+        "discount": "Descuento",
+        "save": "Ahorra",
+        "perMonth": "al mes",
+        "perYear": "al año",
+        "oneTime": "pago único",
+        "forever": "para siempre"
+      },
+      "faqTitle": "Preguntas frecuentes",
+      "faqSubtitle": "¿Más preguntas? Encantados de ayudarte",
+      "faqs": [
+        {
+          "question": "¿Cuál es la diferencia entre los planes Gratis y de pago?",
+          "answer": "El plan Gratis ofrece funciones básicas para aprendizaje y proyectos personales. Los planes de pago incluyen funciones comerciales completas como autenticación, pagos, funciones de IA, etc., adecuados para proyectos comerciales."
+        },
+        {
+          "question": "¿Qué opciones de pago admiten?",
+          "answer": "Admitimos pago único, facturación mensual y anual. El plan anual ofrece un 20% de descuento, y el pago único te da acceso de por vida."
+        },
+        {
+          "question": "¿Ofrecen reembolsos?",
+          "answer": "Ofrecemos una garantía de reembolso incondicional de 30 días. Si no estás satisfecho dentro de los 30 días de la compra, puedes solicitar el reembolso total."
+        },
+        {
+          "question": "¿Puedo usarlo en proyectos comerciales?",
+          "answer": "Los planes Profesional y Enterprise admiten uso comercial. El plan Gratis se limita a aprendizaje personal y proyectos no comerciales."
+        },
+        {
+          "question": "¿Incluye soporte técnico?",
+          "answer": "El plan Profesional ofrece soporte por email; el plan Enterprise, soporte prioritario. Respondemos tus preguntas en un plazo de 24 horas."
+        },
+        {
+          "question": "¿Cómo actualizo a un plan superior?",
+          "answer": "Puedes actualizar a un plan superior en cualquier momento pagando la diferencia. Tras la actualización, disfrutarás de inmediato de todas las funciones del nuevo plan."
+        },
+        {
+          "question": "¿Cuáles son las ventajas del pago anual?",
+          "answer": "El pago anual ofrece un 20% de descuento respecto al mensual, ahorrándote dinero y reduciendo la frecuencia de facturación."
+        }
+      ]
+    },
+    "docs": {
+      "title": "Documentación",
+      "subtitle": "Todo lo que necesitas para empezar",
+      "description": "Guías completas, referencias de API y tutoriales para ayudarte a construir aplicaciones increíbles.",
+      "quickStart": {
+        "title": "Inicio rápido",
+        "subtitle": "Empieza con ShipBase en unos pocos pasos para crear tu aplicación de IA (SaaS)",
+        "steps": [
+          {
+            "step": "1",
+            "title": "Instalar ShipBase",
+            "description": "Clona el repositorio e instala dependencias",
+            "code": "git clone [https://github.com/your-repo/shipbase\ncd](https://github.com/your-repo/shipbase\ncd) shipbase\npnpm install"
+          },
+          {
+            "step": "2",
+            "title": "Configurar el entorno",
+            "description": "Configura las claves de API y ajustes necesarios",
+            "code": "cp .env.example .env.local\n# Edita el archivo .env.local"
+          },
+          {
+            "step": "3",
+            "title": "Iniciar el servidor de desarrollo",
+            "description": "Ejecuta el proyecto localmente",
+            "code": "pnpm dev\n# Visita http://localhost:3000"
+          },
+          {
+            "step": "4",
+            "title": "Desplegar en producción",
+            "description": "Despliegue en Vercel con un clic",
+            "code": "pnpm build\nvercel deploy"
+          }
+        ]
+      },
+      "navigation": {
+        "title": "Navegación de la documentación",
+        "subtitle": "Explora toda nuestra documentación para encontrar lo que necesitas",
+        "sections": [
+          {
+            "title": "Inicio rápido",
+            "description": "Ponte en marcha con ShipBase en 5 minutos",
+            "icon": "Rocket",
+            "links": [
+              {
+                "name": "Guía de instalación",
+                "href": "#"
+              },
+              {
+                "name": "Configuración del entorno",
+                "href": "#"
+              },
+              {
+                "name": "Primera aplicación",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Funciones principales",
+            "description": "Conoce la funcionalidad central de ShipBase",
+            "icon": "Code",
+            "links": [
+              {
+                "name": "Autenticación",
+                "href": "#"
+              },
+              {
+                "name": "Integración de pagos",
+                "href": "#"
+              },
+              {
+                "name": "Configuración de base de datos",
+                "href": "#"
+              },
+              {
+                "name": "Integración de IA",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Referencia de API",
+            "description": "Documentación completa de API y ejemplos",
+            "icon": "Database",
+            "links": [
+              {
+                "name": "REST API",
+                "href": "#"
+              },
+              {
+                "name": "GraphQL",
+                "href": "#"
+              },
+              {
+                "name": "Webhooks",
+                "href": "#"
+              },
+              {
+                "name": "SDK",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Guía de despliegue",
+            "description": "Despliega tu aplicación a producción",
+            "icon": "Globe",
+            "links": [
+              {
+                "name": "Despliegue en Vercel",
+                "href": "#"
+              },
+              {
+                "name": "Cloudflare Pages",
+                "href": "#"
+              },
+              {
+                "name": "Despliegue con Docker",
+                "href": "#"
+              },
+              {
+                "name": "Configuración de entorno",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Mejores prácticas",
+            "description": "Buenas prácticas para desarrollo y producción",
+            "icon": "Shield",
+            "links": [
+              {
+                "name": "Guía de seguridad",
+                "href": "#"
+              },
+              {
+                "name": "Optimización de rendimiento",
+                "href": "#"
+              },
+              {
+                "name": "Monitorización y logging",
+                "href": "#"
+              },
+              {
+                "name": "Gestión de errores",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Solución de problemas",
+            "description": "Problemas comunes y soluciones",
+            "icon": "Zap",
+            "links": [
+              {
+                "name": "FAQ",
+                "href": "#"
+              },
+              {
+                "name": "Códigos de error",
+                "href": "#"
+              },
+              {
+                "name": "Consejos de depuración",
+                "href": "#"
+              },
+              {
+                "name": "Soporte de la comunidad",
+                "href": "#"
+              }
+            ]
+          }
+        ]
+      },
+      "support": {
+        "title": "¿Necesitas ayuda?",
+        "subtitle": "Nuestra comunidad y equipo de soporte están aquí para ayudarte",
+        "description": "Únete a nuestra comunidad de Discord o consulta las FAQ.",
+        "discordButton": "Unirse a Discord",
+        "faqButton": "Ver FAQ"
+      }
+    },
+    "integrations": {
+      "title": "Integraciones",
+      "subtitle": "Conéctate con tus herramientas favoritas",
+      "description": "Integra RTVox sin fricciones con tu flujo de trabajo y servicios de terceros.",
+      "categories": [
+        {
+          "name": "Autenticación y seguridad",
+          "description": "Soluciones de autenticación de usuarios seguras y fiables",
+          "icon": "Shield",
+          "integrations": [
+            {
+              "name": "Google OAuth",
+              "description": "Inicio de sesión rápido con cuentas de Google",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Inicio en un clic",
+                "Sincronización de datos de usuario",
+                "Seguro y fiable"
+              ],
+              "documentation": "/docs/auth/google"
+            },
+            {
+              "name": "GitHub OAuth",
+              "description": "Inicio de sesión de GitHub para desarrolladores",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Autenticación para desarrolladores",
+                "Acceso a repositorios",
+                "Colaboración en equipo"
+              ],
+              "documentation": "/docs/auth/github"
+            },
+            {
+              "name": "Magic Link",
+              "description": "Experiencia de inicio sin contraseña",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Verificación por email",
+                "Inicio sin contraseña",
+                "Seguro y cómodo"
+              ],
+              "documentation": "/docs/auth/magic-link"
+            }
+          ]
+        },
+        {
+          "name": "Pagos y facturación",
+          "description": "Soluciones completas de pago y gestión de suscripciones",
+          "icon": "CreditCard",
+          "integrations": [
+            {
+              "name": "Stripe",
+              "description": "Plataforma líder mundial de pagos",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Gestión de suscripciones",
+                "Pagos únicos",
+                "Sistema de facturas",
+                "Soporte de webhooks"
+              ],
+              "documentation": "/docs/payments/stripe"
+            },
+            {
+              "name": "PayPal",
+              "description": "Método de pago de confianza para usuarios de todo el mundo",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "Pagos con PayPal",
+                "Gestión de suscripciones",
+                "Procesamiento de reembolsos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Base de datos y almacenamiento",
+          "description": "Servicios fiables de almacenamiento y gestión de datos",
+          "icon": "Database",
+          "integrations": [
+            {
+              "name": "Supabase",
+              "description": "Alternativa de código abierto a Firebase",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Base de datos PostgreSQL",
+                "Suscripciones en tiempo real",
+                "Almacenamiento de archivos",
+                "Row Level Security"
+              ],
+              "documentation": "/docs/database/supabase"
+            },
+            {
+              "name": "PlanetScale",
+              "description": "Base de datos MySQL sin servidor",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Arquitectura serverless",
+                "Gestión de ramas",
+                "Autoescalado"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "IA y machine learning",
+          "description": "Potentes integraciones con servicios de IA",
+          "icon": "Bot",
+          "integrations": [
+            {
+              "name": "OpenAI",
+              "description": "Servicio líder de modelos de lenguaje",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Modelos GPT",
+                "Embeddings",
+                "Generación de imágenes",
+                "Gestión de API"
+              ],
+              "documentation": "/docs/ai/openai"
+            },
+            {
+              "name": "Anthropic",
+              "description": "Servicio de modelos Claude",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Modelos Claude",
+                "Procesamiento de textos largos",
+                "Conversaciones seguras"
+              ],
+              "documentation": "/docs/ai/anthropic"
+            },
+            {
+              "name": "Hugging Face",
+              "description": "Plataforma de modelos de IA de código abierto",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Modelos de código abierto",
+                "Alojamiento de modelos",
+                "Inference API"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Analítica y monitorización",
+          "description": "Información detallada sobre el comportamiento de usuarios y el rendimiento del sistema",
+          "icon": "BarChart3",
+          "integrations": [
+            {
+              "name": "Google Analytics",
+              "description": "Herramienta integral de analítica web",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Análisis de comportamiento",
+                "Seguimiento de conversiones",
+                "Informes en tiempo real",
+                "Eventos personalizados"
+              ],
+              "documentation": "/docs/analytics/google"
+            },
+            {
+              "name": "Mixpanel",
+              "description": "Plataforma de analítica de producto",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "Seguimiento de eventos",
+                "Perfiles de usuario",
+                "Análisis de embudos"
+              ]
+            },
+            {
+              "name": "Sentry",
+              "description": "Monitorización de errores y rendimiento",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Monitorización de errores",
+                "Seguimiento de rendimiento",
+                "Seguimiento de releases"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Comunicación y notificaciones",
+          "description": "Soluciones multicanal de comunicación con usuarios",
+          "icon": "Mail",
+          "integrations": [
+            {
+              "name": "SendGrid",
+              "description": "Servicio fiable de envío de correos",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Envío de emails",
+                "Gestión de plantillas",
+                "Estadísticas de entrega",
+                "Soporte de webhooks"
+              ],
+              "documentation": "/docs/email/sendgrid"
+            },
+            {
+              "name": "Twilio",
+              "description": "Plataforma global de comunicaciones",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "Envío de SMS",
+                "Llamadas de voz",
+                "Videollamadas"
+              ]
+            },
+            {
+              "name": "Slack",
+              "description": "Colaboración en equipo y notificaciones",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Envío de mensajes",
+                "Integración con canales",
+                "Automatización de flujos"
+              ]
+            }
+          ]
+        }
+      ],
+      "popularIntegrations": {
+        "title": "Integraciones populares",
+        "subtitle": "Servicios de integración favoritos de los desarrolladores",
+        "items": [
+          {
+            "name": "Stripe",
+            "description": "Plataforma de pagos líder mundial",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "Gestión de suscripciones",
+              "Pagos únicos",
+              "Sistema de facturas"
+            ]
+          },
+          {
+            "name": "OpenAI",
+            "description": "Servicio líder de modelos de lenguaje",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "Modelos GPT",
+              "Embeddings",
+              "Generación de imágenes"
+            ]
+          },
+          {
+            "name": "Supabase",
+            "description": "Alternativa de código abierto a Firebase",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "PostgreSQL",
+              "Suscripciones en tiempo real",
+              "Almacenamiento de archivos"
+            ]
+          },
+          {
+            "name": "Google Analytics",
+            "description": "Herramienta integral de analítica web",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "Analítica de usuarios",
+              "Seguimiento de conversiones",
+              "Informes en tiempo real"
+            ]
+          }
+        ]
+      },
+      "gettingStarted": {
+        "title": "Primeros pasos",
+        "subtitle": "Integra los servicios que necesitas en solo unos pasos",
+        "steps": [
+          {
+            "step": "1",
+            "title": "Elegir servicio de integración",
+            "description": "Explora nuestro catálogo e identifica el servicio que necesitas",
+            "code": "# Ver integraciones disponibles\nnpm run list-integrations"
+          },
+          {
+            "step": "2",
+            "title": "Configurar variables de entorno",
+            "description": "Añade las claves de API y configuración necesarias",
+            "code": "# Configurar variables de entorno\ncp .env.example .env.local\n# Edita el archivo .env.local"
+          },
+          {
+            "step": "3",
+            "title": "Instalar paquete de integración",
+            "description": "Instala el paquete correspondiente y sus dependencias",
+            "code": "# Instalar el paquete de integración\npnpm add @rtvox/integrations-stripe"
+          },
+          {
+            "step": "4",
+            "title": "Inicializar la integración",
+            "description": "Inicializa el servicio de integración en tu aplicación",
+            "code": "# Inicializar integración\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\nconst stripe = new StripeIntegration()"
+          }
+        ]
+      },
+      "cta": {
+        "title": "¿Listo para integrar?",
+        "subtitle": "Empieza a usar las potentes funciones de integración de RTVox ahora mismo",
+        "primaryButton": "Ver documentación",
+        "secondaryButton": "Contactar soporte"
+      }
+    },
+    "help": {
+      "title": "Centro de ayuda",
+      "subtitle": "Obtén el apoyo que necesitas",
+      "description": "Encuentra respuestas a preguntas comunes, guías de solución de problemas y mejores prácticas.",
+      "searchPlaceholder": "Buscar artículos de ayuda...",
+      "popularArticles": {
+        "title": "Artículos populares",
+        "subtitle": "Artículos más vistos",
+        "articles": [
+          {
+            "title": "Primeros pasos con ShipBase",
+            "description": "Aprende a configurar y desplegar tu primera aplicación de IA (SaaS)",
+            "href": "#",
+            "tags": [
+              "Inicio rápido",
+              "Despliegue",
+              "Configuración"
+            ]
+          },
+          {
+            "title": "Guía de configuración de autenticación",
+            "description": "Instrucciones detalladas para configurar Google OAuth, GitHub OAuth y Magic Link",
+            "href": "#",
+            "tags": [
+              "Autenticación",
+              "OAuth",
+              "Configuración"
+            ]
+          },
+          {
+            "title": "Integración de pagos con Stripe",
+            "description": "Cómo configurar suscripciones, pagos únicos y gestión de facturas",
+            "href": "#",
+            "tags": [
+              "Pagos",
+              "Stripe",
+              "Suscripciones"
+            ]
+          },
+          {
+            "title": "Integración de funciones de IA",
+            "description": "Guía completa para integrar OpenAI, Anthropic y otros servicios de IA",
+            "href": "#",
+            "tags": [
+              "IA",
+              "OpenAI",
+              "Integración"
+            ]
+          },
+          {
+            "title": "Configuración y migración de base de datos",
+            "description": "Configuración de Supabase y mejores prácticas de migración de datos",
+            "href": "#",
+            "tags": [
+              "Base de datos",
+              "Supabase",
+              "Migración"
+            ]
+          },
+          {
+            "title": "Despliegue a producción",
+            "description": "Pasos detallados para despliegue en Vercel y Cloudflare",
+            "href": "#",
+            "tags": [
+              "Despliegue",
+              "Vercel",
+              "Producción"
+            ]
+          }
+        ]
+      },
+      "categoriesTitle": "Categorías de ayuda",
+      "categoriesSubtitle": "Explora artículos por categoría",
+      "categories": [
+        {
+          "title": "Inicio rápido",
+          "description": "Guías de incorporación para nuevos usuarios",
+          "icon": "Rocket",
+          "articles": [
+            {
+              "title": "Instalación y configuración",
+              "description": "Crea un proyecto ShipBase desde cero",
+              "href": "#",
+              "tags": [
+                "Instalación",
+                "Configuración",
+                "Entorno"
+              ]
+            },
+            {
+              "title": "Primera aplicación",
+              "description": "Crea tu primera aplicación de IA (SaaS)",
+              "href": "#",
+              "tags": [
+                "Tutorial",
+                "Aplicación",
+                "Desarrollo"
+              ]
+            },
+            {
+              "title": "Configuración de variables de entorno",
+              "description": "Configura correctamente todas las variables necesarias",
+              "href": "#",
+              "tags": [
+                "Configuración",
+                "Variables de entorno",
+                "Claves de API"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Funciones principales",
+          "description": "Guías de uso de las funciones clave de ShipBase",
+          "icon": "Code",
+          "articles": [
+            {
+              "title": "Sistema de autenticación",
+              "description": "Inicio de sesión, registro y gestión de sesiones",
+              "href": "#",
+              "tags": [
+                "Autenticación",
+                "Gestión de usuarios",
+                "Sesiones"
+              ]
+            },
+            {
+              "title": "Procesamiento de pagos",
+              "description": "Gestión de suscripciones y flujos de pago",
+              "href": "#",
+              "tags": [
+                "Pagos",
+                "Suscripciones",
+                "Facturación"
+              ]
+            },
+            {
+              "title": "Operaciones de base de datos",
+              "description": "Mejores prácticas de almacenamiento y consultas",
+              "href": "#",
+              "tags": [
+                "Base de datos",
+                "Consultas",
+                "Almacenamiento"
+              ]
+            },
+            {
+              "title": "Integración de IA",
+              "description": "Integración y uso de servicios de IA",
+              "href": "#",
+              "tags": [
+                "IA",
+                "Machine Learning",
+                "API"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Despliegue y operaciones",
+          "description": "Guías para producción y operaciones",
+          "icon": "Globe",
+          "articles": [
+            {
+              "title": "Despliegue en Vercel",
+              "description": "Despliega tu aplicación con Vercel",
+              "href": "#",
+              "tags": [
+                "Vercel",
+                "Despliegue",
+                "CDN"
+              ]
+            },
+            {
+              "title": "Cloudflare Pages",
+              "description": "Guía de despliegue en Cloudflare Pages",
+              "href": "#",
+              "tags": [
+                "Cloudflare",
+                "Despliegue",
+                "Edge Computing"
+              ]
+            },
+            {
+              "title": "Gestión de entornos",
+              "description": "Gestión de desarrollo, pruebas y producción",
+              "href": "#",
+              "tags": [
+                "Entorno",
+                "Configuración",
+                "Gestión"
+              ]
+            },
+            {
+              "title": "Monitorización y logging",
+              "description": "Monitoriza tu aplicación y registra eventos",
+              "href": "#",
+              "tags": [
+                "Monitorización",
+                "Logging",
+                "Analítica"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Solución de problemas",
+          "description": "Problemas comunes y soluciones",
+          "icon": "Zap",
+          "articles": [
+            {
+              "title": "Errores comunes",
+              "description": "Resuelve errores de despliegue y ejecución frecuentes",
+              "href": "#",
+              "tags": [
+                "Errores",
+                "Depuración",
+                "Solución"
+              ]
+            },
+            {
+              "title": "Optimización de rendimiento",
+              "description": "Consejos para mejorar el rendimiento",
+              "href": "#",
+              "tags": [
+                "Rendimiento",
+                "Optimización",
+                "Velocidad"
+              ]
+            },
+            {
+              "title": "Mejores prácticas de seguridad",
+              "description": "Protege tu aplicación y tus datos",
+              "href": "#",
+              "tags": [
+                "Seguridad",
+                "Buenas prácticas",
+                "Protección"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "title": "Preguntas frecuentes",
+        "subtitle": "Encuentra rápidamente las respuestas que necesitas",
+        "faqs": [
+          {
+            "question": "¿Qué servicios de IA admite ShipBase?",
+            "answer": "ShipBase admite servicios de IA como OpenAI, Anthropic y Google AI, y ofrece una interfaz unificada para gestionar distintos proveedores."
+          },
+          {
+            "question": "¿Cómo puedo personalizar la interfaz de ShipBase?",
+            "answer": "ShipBase usa Tailwind CSS y Shadcn/UI, lo que facilita la personalización de estilos. Todos los componentes son personalizables y admiten cambio de tema."
+          },
+          {
+            "question": "¿ShipBase admite múltiples idiomas?",
+            "answer": "Sí, ShipBase tiene soporte de internacionalización incorporado. Actualmente admite chino, inglés y japonés, y puedes añadir más idiomas fácilmente."
+          },
+          {
+            "question": "¿Cómo actualizo de versión ShipBase?",
+            "answer": "Puedes actualizar ShipBase tirando del último código con Git. Recomendamos hacer copia de seguridad de tu código personalizado antes de actualizar."
+          },
+          {
+            "question": "¿Cómo es el rendimiento de ShipBase?",
+            "answer": "ShipBase se basa en Next.js 14+ con Server Components y soporte para Edge Runtime, ofreciendo un rendimiento excelente."
+          },
+          {
+            "question": "¿Cómo obtengo soporte técnico?",
+            "answer": "Puedes contactarnos por email o unirte a nuestra comunidad de Discord para recibir asistencia en tiempo real."
+          }
+        ]
+      },
+      "contact": {
+        "title": "¿Necesitas más ayuda?",
+        "subtitle": "Contacta con nuestro equipo de soporte",
+        "description": "Si no encuentras la respuesta en la documentación, nuestro equipo de soporte está para ayudarte.",
+        "emailButton": "Enviar email",
+        "discordButton": "Unirse a Discord"
+      }
+    },
+    "contact": {
+      "title": "Contacta con RTVox",
+      "subtitle": "Habla con nuestro equipo sobre Text-to-Speech",
+      "description": "¿Preguntas sobre la API de TTS de RTVox, voces, precios o alianzas? Escríbenos y responderemos lo antes posible.",
+      "contactMethodsTitle": "Formas de contacto",
+      "contactMethodsSubtitle": "Elige el canal que mejor se adapte a tu consulta.",
+      "teamTitle": "A quién contactarás",
+      "teamSubtitle": "Derivamos cada mensaje al equipo adecuado.",
+      "responseTimeTitle": "Tiempos de respuesta habituales",
+      "responseTimeSubtitle": "Lun–Vie (zona horaria de EE. UU.). La mayoría de solicitudes se responden en 1–2 días hábiles.",
+      "contactMethods": [
+        {
+          "icon": "Zap",
+          "title": "Soporte y dudas técnicas",
+          "description": "Uso de la API, ayuda de integración y resolución de problemas.",
+          "action": "Escribir a soporte",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Support"
+        },
+        {
+          "icon": "Rocket",
+          "title": "Ventas y precios",
+          "description": "Precios, descuentos por volumen y necesidades enterprise.",
+          "action": "Contactar ventas",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Sales"
+        },
+        {
+          "icon": "Users",
+          "title": "Alianzas",
+          "description": "Creadores, estudios y alianzas de producto.",
+          "action": "Proponer alianza",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Partnership"
+        },
+        {
+          "icon": "Shield",
+          "title": "Seguridad",
+          "description": "Reporta una vulnerabilidad o una incidencia de seguridad.",
+          "action": "Reportar seguridad",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+        }
+      ],
+      "team": [
+        {
+          "name": "Soporte",
+          "email": "stormrobin50@gmail.com",
+          "description": "Ayuda de integración y dudas de producto"
+        },
+        {
+          "name": "Ventas",
+          "email": "stormrobin50@gmail.com",
+          "description": "Precios, enterprise y volumen"
+        },
+        {
+          "name": "Alianzas",
+          "email": "stormrobin50@gmail.com",
+          "description": "Propuestas de alianza y consultas de prensa"
+        }
+      ],
+      "responseTimes": [
+        {
+          "time": "En 1 día hábil",
+          "title": "Email",
+          "description": "Soporte, ventas y alianzas."
+        },
+        {
+          "time": "En 2 días hábiles",
+          "title": "Enterprise",
+          "description": "Requisitos complejos y conversaciones sobre voces personalizadas."
+        },
+        {
+          "time": "En 72 horas",
+          "title": "Seguridad",
+          "description": "Acuse de recibo y priorización de reportes de seguridad."
+        }
+      ]
+    },
+    "status": {
+      "title": "Estado",
+      "subtitle": "Salud actual del servicio",
+      "description": "Estado en vivo de la plataforma RTVox y las APIs de Text-to-Speech.",
+      "overview": {
+        "title": "Resumen del sistema",
+        "subtitle": "Monitorización en tiempo real de los servicios de RTVox",
+        "allSystemsOperational": "Todos los sistemas operativos",
+        "lastUpdated": "Última actualización"
+      },
+      "services": {
+        "title": "Servicios",
+        "subtitle": "Estado actual de los servicios de RTVox",
+        "api": {
+          "name": "API de TTS",
+          "description": "Generación de voz y metadatos de voces"
+        },
+        "auth": {
+          "name": "Consola y autenticación",
+          "description": "Inicio de sesión y acceso a la cuenta"
+        },
+        "payments": {
+          "name": "Facturación",
+          "description": "Suscripciones, facturas y pagos"
+        },
+        "database": {
+          "name": "Almacenamiento",
+          "description": "Datos del proyecto y audio generado"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "Entrega de audio y recursos estáticos"
+        },
+        "monitoring": {
+          "name": "Monitorización",
+          "description": "Métricas, alertas y detección de incidentes"
+        },
+        "statusOperational": "Operativo",
+        "statusDegraded": "Rendimiento degradado",
+        "statusOutage": "Interrupción del servicio",
+        "uptime": "Disponibilidad",
+        "lastIncident": "Último incidente",
+        "none": "Ninguno"
+      },
+      "subscribe": {
+        "title": "Recibe actualizaciones de estado",
+        "subtitle": "Notificaciones por email o contacto con soporte",
+        "emailSubscribe": "Actualizaciones por email",
+        "rssSubscribe": "Contactar soporte",
+        "description": "Suscríbete por email para avisos de incidentes o contacta con soporte para casos urgentes."
+      }
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "subtitle": "Cómo tratamos tus datos",
+      "description": "Conoce cómo RTXox recopila, usa y protege la información para nuestro servicio de texto a voz.",
+      "lastUpdated": "Última actualización: 11 de enero de 2026",
+      "introduction": {
+        "title": "Introducción",
+        "content": "Bienvenido a RTXox, un servicio de texto a voz (TTS) impulsado por IA. Esta Política de privacidad explica cómo recopilamos, usamos y protegemos la información cuando usas RTXox."
+      },
+      "informationCollection": {
+        "title": "Recopilación y uso de información",
+        "subtitle": "Recopilamos los siguientes tipos de datos para operar RTXox y ofrecer texto a voz:",
+        "accountInfo": {
+          "title": "Información de la cuenta",
+          "whatWeCollect": "Tu correo electrónico, nombre (si lo proporcionas), datos de autenticación y preferencias de la cuenta.",
+          "purpose": "Para crear y gestionar tu cuenta, ofrecer soporte y proteger el acceso a RTXox."
+        },
+        "usageDetails": {
+          "title": "Datos de uso de Texto a Voz",
+          "whatWeCollect": "Texto que envías para la síntesis, voces y ajustes seleccionados, recuento de caracteres, marcas de tiempo y registros básicos de error/diagnóstico.",
+          "purpose": "Para generar audio, mostrar uso y cuotas, solucionar problemas y mejorar RTXox."
+        },
+        "deviceInfo": {
+          "title": "Información del dispositivo",
+          "whatWeCollect": "Identificadores y datos técnicos como tipo de dispositivo, sistema operativo, navegador y dirección IP.",
+          "purpose": "Para mantener RTXox fiable y seguro, y asegurar compatibilidad entre dispositivos."
+        },
+        "cookies": {
+          "title": "Cookies",
+          "whatWeCollect": "Pequeños archivos en tu dispositivo para mantener la sesión iniciada y recordar preferencias (por ejemplo, el idioma).",
+          "purpose": "Para habilitar funciones esenciales, mejorar la experiencia y personalizar ajustes."
+        },
+        "paymentInfo": {
+          "title": "Información de pago y facturación",
+          "whatWeCollect": "Datos de contacto de facturación y metadatos de transacciones. Los detalles de pago (como números completos de tarjeta) los procesan nuestros proveedores de pago y no se almacenan en nuestros servidores.",
+          "purpose": "Para procesar pagos, gestionar suscripciones/créditos y ayudar a prevenir fraude."
+        }
+      },
+      "dataStorage": {
+        "title": "Almacenamiento y seguridad de datos",
+        "content": "Nos tomamos en serio la seguridad de tu información. Usamos medidas razonables de seguridad administrativas, técnicas y físicas, como cifrado en tránsito y controles de acceso. Si generas audio, podemos almacenar el audio generado y metadatos relacionados para permitir descargas y el historial de generación. La retención depende de tu configuración, tu plan y obligaciones legales. Ningún método de transmisión o almacenamiento es 100% seguro y no podemos garantizar seguridad absoluta."
+      },
+      "informationSharing": {
+        "title": "Compartición y divulgación de información",
+        "content": "No vendemos ni transferimos tu información personal a terceros, excepto en los siguientes casos:",
+        "circumstances": [
+          "Para generar voz: podemos compartir tu texto y ajustes de generación con proveedores de texto a voz como prestadores de servicio.",
+          "Para prestar el servicio: con proveedores de infraestructura, almacenamiento y analítica que nos ayudan a operar RTXox bajo salvaguardas adecuadas.",
+          "Para procesar pagos: con procesadores de pago para gestionar facturación y prevención de fraude.",
+          "Para cumplir obligaciones legales o responder a solicitudes de autoridades.",
+          "Para proteger nuestros derechos, propiedad o seguridad, o los de nuestros usuarios u otros."
+        ]
+      },
+      "policyChanges": {
+        "title": "Cambios en esta política",
+        "content": "Podemos actualizar esta política periódicamente. Te avisaremos publicando la nueva política y actualizando la fecha de vigencia. Revisa esta política con regularidad. Los cambios son efectivos al publicarse en esta página."
+      },
+      "contactUs": {
+        "title": "Contacto",
+        "content": "Si tienes preguntas o inquietudes sobre esta política o nuestras prácticas de datos, contáctanos en:",
+        "copyrightOwner": "Titular de copyright: rtxox.com",
+        "email": "Email: support@rtxox.com"
+      },
+      "consent": {
+        "content": "Al usar RTXox, aceptas esta Política de privacidad y sus términos. Gracias por confiar en nosotros con tu información."
+      }
+    },
+    "terms": {
+      "title": "Términos del servicio",
+      "subtitle": "Términos de uso de RTVox",
+      "description": "Estos Términos rigen tu acceso y uso de RTVox y nuestros servicios de Text-to-Speech (TTS).",
+      "lastUpdated": "Última actualización: 1 de enero de 2024",
+      "introduction": {
+        "title": "Introducción y aceptación",
+        "content": "Bienvenido a **RTVox**. Estos Términos (\"Términos\") rigen tu acceso y uso del sitio web, aplicaciones y APIs de Text-to-Speech (\"TTS\") de RTVox (en conjunto, el \"Servicio\"). Al acceder o usar el Servicio, aceptas estos Términos. Si no estás de acuerdo, no uses el Servicio."
+      },
+      "serviceUse": {
+        "title": "Uso del servicio",
+        "content": "RTVox ofrece herramientas para generar voz a partir de texto, gestionar proyectos y acceder a funciones de TTS vía API. Aceptas usar el Servicio conforme a las leyes aplicables y eres responsable del contenido que envías y del audio que generas o distribuyes."
+      },
+      "userAccounts": {
+        "title": "Cuentas de usuario y registro",
+        "content": "Para acceder a ciertas funciones debes crear una cuenta, proporcionando información precisa y completa. Eres responsable de mantener la confidencialidad de tus credenciales y de todas las actividades bajo tu cuenta. Notifícanos de inmediato sobre uso no autorizado o brechas de seguridad."
+      },
+      "intellectualProperty": {
+        "title": "Contenido y derechos de propiedad intelectual",
+        "content": "El Servicio (incluyendo software, sitio web, APIs, catálogo de voces y documentación) es propiedad de RTVox o de sus licenciantes y está protegido por leyes de propiedad intelectual.",
+        "points": [
+          "Conservas los derechos que tengas sobre el texto que envías. Sujeto a estos Términos, puedes usar el audio que generes.",
+          "No debes usar el Servicio de forma que infrinja derechos de terceros (incluyendo derechos de autor, marca, privacidad o imagen). Algunas voces o funciones pueden estar sujetas a restricciones adicionales."
+        ]
+      },
+      "prohibitedActivities": {
+        "title": "Actividades prohibidas",
+        "content": "Aceptas no realizar las siguientes actividades mientras uses RTVox:",
+        "activities": [
+          "Usar el Servicio para fines ilegales, dañinos, engañosos o abusivos",
+          "Suplantación, fraude por voz o generación de audio para engañar (incluyendo estafas o deepfakes sin consentimiento)",
+          "Infringir propiedad intelectual, privacidad o derechos de imagen de terceros",
+          "Intentar eludir límites de uso, controles de seguridad o restricciones de acceso",
+          "Ingeniería inversa, scraping o interferir con la estabilidad o rendimiento del Servicio"
+        ]
+      },
+      "privacyData": {
+        "title": "Privacidad y recopilación de datos",
+        "content": "RTVox puede recopilar los siguientes tipos de datos para operar y mejorar el Servicio:",
+        "dataTypes": [
+          "Información de cuenta: datos proporcionados al crear una cuenta",
+          "Datos de uso: métricas de uso de API y de funcionalidades",
+          "Datos de contenido: texto enviado y audio generado (según sea necesario para el Servicio)",
+          "Datos de dispositivo y registros: información del dispositivo y logs de acceso",
+          "Datos de facturación: información necesaria para procesar pagos (si aplica)"
+        ],
+        "privacyPolicy": "Para más detalles, consulta nuestra Política de privacidad."
+      },
+      "pricingPayments": {
+        "title": "Precios y pagos",
+        "points": [
+          "Los planes y precios (incluyendo cobro por uso) pueden cambiar con aviso cuando sea necesario",
+          "Las tarifas no son reembolsables salvo requerimiento legal o indicación expresa",
+          "Eres responsable de todos los cargos de tu cuenta, incluyendo impuestos aplicables",
+          "El impago puede resultar en suspensión o terminación del acceso al Servicio"
+        ]
+      },
+      "termination": {
+        "title": "Terminación",
+        "content": "Nos reservamos el derecho de suspender o terminar tu acceso a nuestra discreción, sin previo aviso, por conductas que violen estos términos o sean perjudiciales para otros usuarios, para nosotros o para terceros."
+      },
+      "warranties": {
+        "title": "Descargo de garantías",
+        "content": "El servicio se proporciona “tal cual” y “según disponibilidad”. No garantizamos la exactitud, fiabilidad ni disponibilidad del servicio y rechazamos garantías en la medida permitida por la ley."
+      },
+      "liability": {
+        "title": "Limitación de responsabilidad",
+        "content": "En la máxima medida permitida por la ley, RTVox no será responsable por daños indirectos, incidentales, especiales, consecuentes o punitivos derivados del uso o imposibilidad de uso del Servicio."
+      },
+      "indemnification": {
+        "title": "Indemnización",
+        "content": "Aceptas indemnizar y eximir de responsabilidad a RTVox y sus afiliados, directivos, directores, empleados y agentes por reclamaciones, daños, pérdidas, responsabilidades y gastos (incluidos honorarios legales) derivados de tu uso del Servicio o violación de estos Términos."
+      },
+      "governingLaw": {
+        "title": "Ley aplicable y resolución de disputas",
+        "content": "Estos Términos se rigen por las leyes de la jurisdicción donde opera RTVox, sin considerar conflictos de leyes. Cualquier disputa se resolverá conforme a las leyes aplicables."
+      },
+      "changes": {
+        "title": "Cambios en los términos",
+        "content": "Podemos actualizar o modificar estos Términos en cualquier momento. Los cambios serán efectivos inmediatamente al publicarse en nuestro sitio. Tu uso continuado implica aceptación de los nuevos términos."
+      },
+      "contact": {
+        "title": "Información de contacto",
+        "content": "Si tienes preguntas sobre estos Términos, contáctanos en stormrobin50@gmail.com."
+      },
+      "acknowledgment": {
+        "content": "Al usar RTVox, reconoces que has leído, entendido y aceptas estos Términos del servicio."
+      }
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "subtitle": "Cómo RTVox usa las cookies",
+      "description": "Aprende cómo RTVox usa cookies y tecnologías similares para mantener el servicio fiable y mejorar tu experiencia.",
+      "lastUpdated": "Última actualización: 1 de enero de 2024",
+      "introduction": {
+        "title": "Qué son las cookies",
+        "content": "Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo al visitar un sitio web. Se usan ampliamente para que los sitios funcionen de forma más eficiente y para proporcionar información a los propietarios."
+      },
+      "howWeUseCookies": {
+        "title": "Cómo usamos las cookies",
+        "subtitle": "Usamos cookies para mejorar tu experiencia, analizar tráfico y personalizar contenido y anuncios.",
+        "essential": {
+          "title": "Cookies esenciales",
+          "description": "Son necesarias para que el sitio funcione correctamente y no pueden desactivarse. Normalmente se configuran en respuesta a acciones tuyas, como ajustar preferencias de privacidad, iniciar sesión o rellenar formularios.",
+          "examples": [
+            "Mantener tu sesión iniciada",
+            "Recordar tu idioma",
+            "Garantizar la seguridad del sitio"
+          ]
+        },
+        "analytics": {
+          "title": "Cookies de analítica",
+          "description": "Nos ayudan a entender cómo interactúan los visitantes con el sitio recopilando información de forma anónima.",
+          "examples": [
+            "Google Analytics: análisis de uso del sitio",
+            "Estadísticas de visitas de página",
+            "Análisis de comportamiento"
+          ]
+        },
+        "functional": {
+          "title": "Cookies funcionales",
+          "description": "Permiten funcionalidades mejoradas y personalización. Las podemos configurar nosotros o terceros.",
+          "examples": [
+            "Recordar preferencias",
+            "Recomendaciones personalizadas",
+            "Integración con redes sociales"
+          ]
+        },
+        "marketing": {
+          "title": "Cookies de marketing",
+          "description": "Se usan para rastrear visitantes entre sitios con el fin de mostrar anuncios relevantes.",
+          "examples": [
+            "Personalización de anuncios",
+            "Seguimiento de conversiones",
+            "Campañas de remarketing"
+          ]
+        }
+      },
+      "cookieTypes": {
+        "title": "Tipos de cookies que usamos",
+        "subtitle": "Más información sobre los distintos tipos de cookies",
+        "sessionCookies": {
+          "title": "Cookies de sesión",
+          "description": "Son temporales y se eliminan al cerrar el navegador. Mantienen el estado de tu sesión mientras navegas."
+        },
+        "persistentCookies": {
+          "title": "Cookies persistentes",
+          "description": "Permanece en tu dispositivo hasta que expiran o las eliminas. Recuerdan tus preferencias para futuras visitas."
+        },
+        "firstPartyCookies": {
+          "title": "Cookies propias",
+          "description": "Configuradas directamente por nosotros para mejorar la funcionalidad y experiencia."
+        },
+        "thirdPartyCookies": {
+          "title": "Cookies de terceros",
+          "description": "Configuradas por otros sitios, normalmente para publicidad y analítica."
+        }
+      },
+      "manageCookies": {
+        "title": "Gestiona tus preferencias de cookies",
+        "subtitle": "Tú decides qué tipos de cookies usamos",
+        "description": "Puedes gestionarlas desde la configuración de tu navegador o en nuestro centro de preferencias. Desactivar ciertas cookies puede afectar a la funcionalidad.",
+        "browserSettings": {
+          "title": "Configuración del navegador",
+          "description": "La mayoría de navegadores permiten controlar las cookies desde sus ajustes o preferencias.",
+          "instructions": [
+            "Chrome: Configuración > Privacidad y seguridad > Cookies y otros datos de sitios",
+            "Firefox: Opciones > Privacidad y seguridad > Cookies y datos del sitio",
+            "Safari: Preferencias > Privacidad > Cookies y datos de sitios web",
+            "Edge: Configuración > Cookies y permisos del sitio"
+          ]
+        },
+        "optOut": {
+          "title": "Exclusión (opt-out)",
+          "description": "Puedes darte de baja de ciertas cookies de terceros, especialmente las de publicidad.",
+          "links": [
+            "Inhabilitación de Google Analytics",
+            "Preferencias de anuncios de Facebook",
+            "Bajas de otras redes publicitarias"
+          ]
+        }
+      },
+      "dataRetention": {
+        "title": "Conservación de datos",
+        "content": "Conservamos los datos de cookies por periodos variables según su tipo y finalidad. Las cookies de sesión se eliminan al cerrar el navegador; las persistentes pueden mantenerse de meses a años."
+      },
+      "updates": {
+        "title": "Actualizaciones de la política",
+        "content": "Podemos actualizar esta Política de cookies ocasionalmente. Publicaremos los cambios en esta página y, cuando corresponda, te lo notificaremos por otros medios. Te recomendamos revisarla periódicamente."
+      },
+      "contact": {
+        "title": "Contacto",
+        "content": "Si tienes preguntas sobre esta Política de cookies o necesitas más información, contáctanos en:",
+        "email": "stormrobin50@gmail.com"
+      },
+      "consent": {
+        "content": "Al seguir usando RTVox, aceptas el uso de cookies conforme a esta Política."
+      }
+    },
+    "login": {
+      "title": "Iniciar sesión",
+      "subtitle": "Bienvenido de nuevo",
+      "description": "Inicia sesión para continuar tu experiencia con ShipBase."
+    },
+    "signup": {
+      "title": "Empezar",
+      "subtitle": "Crea tu cuenta",
+      "description": "Únete a miles de desarrolladores que crean aplicaciones increíbles con ShipBase."
+    },
+    "profile": {
+      "title": "Perfil de usuario - ShipBase",
+      "subtitle": "Consulta y gestiona tu información",
+      "description": "Visualiza y administra la información de tu cuenta",
+      "basicInfo": {
+        "title": "Información básica",
+        "description": "Datos de tu cuenta personal",
+        "emailLabel": "Dirección de correo",
+        "registrationDate": "Fecha de registro",
+        "unknown": "Desconocido"
+      },
+      "accountStatus": {
+        "title": "Estado de la cuenta",
+        "description": "Estado de seguridad de tu cuenta",
+        "emailVerification": "Verificación de correo",
+        "accountStatus": "Estado de la cuenta",
+        "loginMethod": "Método de inicio de sesión",
+        "verified": "Verificado",
+        "unverified": "No verificado",
+        "normal": "Normal",
+        "oauth": "OAuth",
+        "emailLogin": "Inicio por correo"
+      },
+      "actions": {
+        "editProfile": "Editar perfil",
+        "changePassword": "Cambiar contraseña"
+      },
+      "noNameSet": "Sin nombre establecido"
+    },
+    "membership": {
+      "title": "Centro de membresía - ShipBase",
+      "subtitle": "Gestiona tu suscripción y beneficios",
+      "description": "Administra tu plan y beneficios de membresía",
+      "currentPlan": {
+        "title": "Plan actual",
+        "description": "Estado de tu suscripción y uso",
+        "freeVersion": "Versión gratuita",
+        "paidVersion": "Versión de pago"
+      },
+      "usage": {
+        "apiCalls": "Llamadas a la API",
+        "projectCount": "Número de proyectos",
+        "supportLevel": "Nivel de soporte",
+        "remainingThisMonth": "Restante este mes",
+        "maxLimit": "Límite máximo",
+        "responseTime": "Tiempo de respuesta",
+        "priority": "Prioritario",
+        "standard": "Estándar"
+      },
+      "upgradePlan": {
+        "title": "Mejora tu plan",
+        "currentPlan": "Plan actual",
+        "freeUse": "Uso gratuito",
+        "upgradePlan": "Actualizar plan"
+      },
+      "billingHistory": {
+        "title": "Historial de facturación",
+        "description": "Consulta tu suscripción y pagos",
+        "noRecords": "Sin registros de facturación",
+        "upgradeMessage": "Tras actualizar a un plan de pago, verás información de facturación detallada",
+        "table": {
+          "date": "Fecha",
+          "description": "Descripción",
+          "amount": "Importe",
+          "status": "Estado",
+          "action": "Acción",
+          "view": "Ver"
+        },
+        "status": {
+          "pending": "Pendiente",
+          "paid": "Pagado",
+          "failed": "Fallido",
+          "cancelled": "Cancelado",
+          "refunded": "Reembolsado"
+        }
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": "Gratis",
+          "price": 0,
+          "period": "Para siempre",
+          "description": "Perfecto para usuarios individuales y proyectos pequeños",
+          "features": [
+            "1.000 llamadas a la API al mes",
+            "Hasta 3 proyectos",
+            "Soporte básico",
+            "Biblioteca de plantillas estándar"
+          ],
+          "current": false
+        },
+        {
+          "id": "pro",
+          "name": "Profesional",
+          "price": 29,
+          "period": "al mes",
+          "description": "Perfecto para equipos pequeños y medianos",
+          "features": [
+            "50.000 llamadas a la API al mes",
+            "Proyectos ilimitados",
+            "Soporte prioritario",
+            "Biblioteca de plantillas avanzada",
+            "Analítica avanzada",
+            "Colaboración en equipo"
+          ],
+          "current": false
+        },
+        {
+          "id": "enterprise",
+          "name": "Enterprise",
+          "price": 99,
+          "period": "al mes",
+          "description": "Perfecto para grandes empresas",
+          "features": [
+            "Llamadas a la API ilimitadas",
+            "Proyectos ilimitados",
+            "Soporte dedicado 24/7",
+            "Todas las bibliotecas de plantillas",
+            "Analítica a nivel empresarial",
+            "Integraciones personalizadas",
+            "SLA garantizado"
+          ],
+          "current": false
+        }
+      ]
+    },
+    "orders": {
+      "title": "Centro de pedidos",
+      "subtitle": "Gestiona todos tus pedidos",
+      "description": "Consulta y administra tu historial de pedidos",
+      "ordersList": {
+        "title": "Lista de pedidos",
+        "subtitle": "Todos tus pedidos",
+        "noOrders": "No se encontraron pedidos",
+        "loading": "Cargando...",
+        "error": "Error al cargar los pedidos",
+        "retry": "Reintentar"
+      },
+      "orderCard": {
+        "orderNumber": "Número de pedido",
+        "status": "Estado",
+        "amount": "Importe",
+        "product": "Producto",
+        "createdAt": "Creado el",
+        "paidAt": "Pagado el",
+        "actions": "Acciones",
+        "viewDetails": "Ver detalles",
+        "refreshStatus": "Actualizar estado"
+      },
+      "status": {
+        "pending": "Pendiente",
+        "paid": "Pagado",
+        "failed": "Fallido",
+        "cancelled": "Cancelado",
+        "refunded": "Reembolsado"
+      },
+      "filters": {
+        "title": "Filtrar y buscar",
+        "all": "Todos",
+        "pending": "Pendientes",
+        "paid": "Pagados",
+        "failed": "Fallidos",
+        "cancelled": "Cancelados",
+        "refunded": "Reembolsados"
+      },
+      "search": {
+        "placeholder": "Buscar número de pedido o nombre del producto..."
+      },
+      "refresh": "Actualizar",
+      "pagination": {
+        "previous": "Anterior",
+        "next": "Siguiente",
+        "showing": "Mostrando",
+        "of": "de",
+        "results": "resultados"
+      },
+      "orderDetails": {
+        "title": "Detalles del pedido",
+        "subtitle": "Consulta información detallada de tu pedido",
+        "orderInfo": {
+          "orderNumber": "Número de pedido",
+          "status": "Estado",
+          "createdAt": "Creado el",
+          "paidAt": "Pagado el",
+          "cancelledAt": "Cancelado el",
+          "amount": "Importe",
+          "currency": "Moneda",
+          "paymentProvider": "Proveedor de pago",
+          "customerEmail": "Email del cliente"
+        },
+        "productInfo": {
+          "title": "Información del producto",
+          "productName": "Nombre del producto",
+          "productType": "Tipo de producto",
+          "productId": "ID del producto"
+        },
+        "paymentInfo": {
+          "title": "Información de pago",
+          "provider": "Proveedor",
+          "requestId": "ID de solicitud de pago",
+          "sessionId": "ID de sesión de pago"
+        },
+        "customerInfo": {
+          "title": "Información del cliente",
+          "email": "Dirección de correo"
+        },
+        "orderItems": {
+          "title": "Artículos del pedido",
+          "productName": "Producto",
+          "description": "Descripción",
+          "unitPrice": "Precio unitario",
+          "quantity": "Cantidad",
+          "totalPrice": "Precio total"
+        },
+        "actions": {
+          "back": "Volver",
+          "refreshStatus": "Actualizar estado"
+        },
+        "status": {
+          "pending": "Pendiente",
+          "paid": "Pagado",
+          "failed": "Fallido",
+          "cancelled": "Cancelado",
+          "refunded": "Reembolsado"
+        },
+        "loading": "Cargando...",
+        "error": "Error al cargar los detalles del pedido",
+        "retry": "Reintentar",
+        "notFound": "Pedido no encontrado"
+      }
+    },
+    "dashboard": {
+      "title": "Panel",
+      "subtitle": "Resumen",
+      "description": "Acceso rápido a la información y acciones de tu cuenta",
+      "welcomeMessage": "¡Bienvenido de nuevo!",
+      "stats": {
+        "title": "Resumen de estadísticas",
+        "subtitle": "Datos de tu cuenta",
+        "cards": [
+          {
+            "title": "Pedidos totales",
+            "value": "0",
+            "change": "0% desde el mes pasado",
+            "trend": "neutral"
+          },
+          {
+            "title": "Ingresos totales",
+            "value": "$0",
+            "change": "0% desde el mes pasado",
+            "trend": "neutral"
+          },
+          {
+            "title": "Pedidos pendientes",
+            "value": "0",
+            "change": "Ver detalles",
+            "trend": "neutral"
+          },
+          {
+            "title": "Estado de la cuenta",
+            "value": "Activa",
+            "change": "Operación normal",
+            "trend": "up"
+          }
+        ]
+      },
+      "recentActivity": {
+        "title": "Actividad reciente",
+        "subtitle": "Actividad de tu cuenta",
+        "noActivity": "Sin registros de actividad",
+        "activities": [
+          {
+            "action": "Cuenta creada",
+            "time": "Justo ahora",
+            "icon": "UserPlus"
+          }
+        ]
+      },
+      "quickActions": {
+        "title": "Accesos rápidos",
+        "subtitle": "Funciones comunes",
+        "actions": [
+          {
+            "title": "Crear pedido",
+            "description": "Crea un nuevo pedido ahora",
+            "icon": "ShoppingCart",
+            "href": "/pricing"
+          },
+          {
+            "title": "Ver pedidos",
+            "description": "Gestiona tus pedidos",
+            "icon": "Package",
+            "href": "/orders"
+          },
+          {
+            "title": "Ajustes de cuenta",
+            "description": "Edita tu perfil",
+            "icon": "Settings",
+            "href": "/profile"
+          },
+          {
+            "title": "Ver membresía",
+            "description": "Mejora tu plan",
+            "icon": "Crown",
+            "href": "/membership"
+          }
+        ]
+      }
+    },
+    "blogs": {
+      "title": "Blog",
+      "subtitle": "Explora nuestros artículos más recientes",
+      "description": "Lee nuestro blog técnico y las últimas novedades",
+      "filters": {
+        "all": "Todos",
+        "growthHacking": "Growth Hacking",
+        "marketing": "Marketing",
+        "nextjsTechniques": "Técnicas de Next.js"
+      },
+      "endOfPosts": "Has llegado al final de todas las publicaciones",
+      "readMore": "Leer más",
+      "postedOn": "Publicado el"
+    },
+    "adminBlogs": {
+      "title": "Gestión del blog",
+      "subtitle": "Administra publicaciones (solo administradores)",
+      "description": "Crea, edita y gestiona publicaciones",
+      "list": {
+        "title": "Lista de publicaciones",
+        "subtitle": "Todas las publicaciones",
+        "noBlogs": "No se encontraron publicaciones",
+        "createNew": "Crear nueva publicación"
+      },
+      "table": {
+        "title": "Título",
+        "author": "Autor",
+        "status": "Estado",
+        "visibility": "Visibilidad",
+        "featured": "Destacado",
+        "createdAt": "Creado el",
+        "actions": "Acciones",
+        "edit": "Editar",
+        "delete": "Eliminar"
+      },
+      "edit": {
+        "title": "Editar publicación",
+        "subtitle": "Editar publicación (solo administradores)",
+        "form": {
+          "language": "Idioma de la publicación",
+          "title": "Título",
+          "slug": "Slug",
+          "description": "Descripción",
+          "tags": "Etiquetas",
+          "status": "Estado",
+          "visibility": "Visibilidad",
+          "featured": "Destacado",
+          "featuredDescription": "Fijar esta publicación arriba",
+          "generateSlug": "Generar slug",
+          "slugHelper": "Genera el slug automáticamente solo desde títulos en inglés. Para otros idiomas, introdúcelo manualmente.",
+          "titleHelper": "Longitud recomendada: 60 caracteres",
+          "descriptionHelper": "Longitud recomendada: 160 caracteres"
+        },
+        "actions": {
+          "cancel": "Cancelar",
+          "update": "Actualizar publicación",
+          "create": "Crear publicación"
+        },
+        "status": {
+          "draft": "Borrador",
+          "published": "Publicado"
+        },
+        "visibility": {
+          "public": "Público",
+          "private": "Privado",
+          "subscribers": "Suscriptores"
+        }
+      }
+    }
+  }
+}

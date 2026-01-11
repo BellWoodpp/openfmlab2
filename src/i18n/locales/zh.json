@@ -1,0 +1,2164 @@
+{
+  "home": {
+    "badgeLabel": "2025🚀 立即发布",
+    "heroTitle": "RTVox，让文字开口。",
+    "heroDescription": "RTVox 是一款 AI 文本转语音工具，基于 Google 语音模型，几秒即可生成自然流畅的音频。",
+    "ctaPrimary": "立即文本转语音",
+    "ctaSecondary": "阅读文档",
+    "watchDemo": "观看演示",
+    "viewDetails": "查看详情",
+    "promotionText": "🎁 前1000名客户享受$100优惠",
+    "userCount": "来自250+满意用户",
+    "heroHighlightFidelity": "高保真音频",
+    "heroHighlightNoCard": "无需信用卡",
+    "heroHighlightManyVoices": "大量的音色任你选择",
+    "sampleVoicesTitle": "样例声音",
+    "sampleVoicesSubtitle": "听听差别。我们的 AI 能捕捉每一处细节、呼吸与情绪。",
+    "sampleVoicesOriginalLabel": "原声",
+    "sampleVoicesCloneLabel": "AI 克隆",
+    "sampleVoicesOriginalName": "Brian",
+    "sampleVoicesCloneName": "Brian（AI）",
+    "sampleOriginalAvatarText": "B",
+    "sampleCloneAvatarText": "AI",
+    "sampleVoicesPlayAriaLabel": "播放样例",
+    "sampleVoicesPrevAriaLabel": "上一个样例",
+    "sampleVoicesNextAriaLabel": "下一个样例",
+    "sampleVoicesSets": [
+      {
+        "originalName": "Brian",
+        "cloneName": "Brian（AI）",
+        "originalAvatarText": "B",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Alice",
+        "cloneName": "Alice（AI）",
+        "originalAvatarText": "A",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Sophia",
+        "cloneName": "Sophia（AI）",
+        "originalAvatarText": "S",
+        "cloneAvatarText": "AI"
+      }
+    ],
+    "voiceCloningKicker": "AI 语音克隆",
+    "voiceCloningTitle": "AI 语音克隆\n几秒生成你的专属 AI 声音",
+    "voiceCloningDescription": "借助即时语音克隆，只需几秒即可复刻你的声音和你喜欢的任何声音。",
+    "voiceCloningPrimaryCta": "立即开始语音克隆",
+    "voiceCloningSecondaryCta": "查看价格方案",
+    "voiceCloningHighlights": [
+      {
+        "title": "高质量语音合成",
+        "description": "体验新一代语音克隆技术，精准捕捉原声的每一处细节。先进的 AI 让克隆声音保持自然的表达力、情绪深度与个人说话风格。"
+      },
+      {
+        "title": "多语言支持",
+        "description": "支持 8 种主流语言，让你的语音克隆走向全球。无论是英语、日语、韩语、中文、法语、德语、阿拉伯语还是西班牙语，我们的技术都能保留真实口音与语言细微差别。"
+      }
+    ],
+    "voiceCloningDemoOriginalLabel": "原声",
+    "voiceCloningDemoCloneLabel": "克隆",
+    "techStackTitle": "ShipBase 建立在巨人的肩膀上",
+    "techStackItems": [
+      {
+        "name": "Next.js",
+        "description": "React 全栈框架"
+      },
+      {
+        "name": "React",
+        "description": "用户界面库"
+      },
+      {
+        "name": "TailwindCSS",
+        "description": "实用优先的CSS框架"
+      },
+      {
+        "name": "Shadcn/UI",
+        "description": "现代组件库"
+      },
+      {
+        "name": "Vercel",
+        "description": "部署平台"
+      }
+    ],
+    "featuresTitle": "什么是 ShipBase",
+    "featuresSubtitle": "ShipBase 是一个用于构建 AI SaaS 初创公司的 NextJS 模板。内置多种模板和组件。",
+    "features": [
+      {
+        "title": "即用型模板",
+        "description": "从数十个生产就绪的 AI SaaS 模板中选择，快速启动您的项目。"
+      },
+      {
+        "title": "基础设施设置",
+        "description": "通过内置的最佳实践，立即获得可扩展的基础设施访问权限。"
+      },
+      {
+        "title": "快速部署",
+        "description": "在几小时内而不是几天内将您的 AI SaaS 应用程序部署到生产环境。"
+      }
+    ],
+    "benefitsTitle": "为什么选择 ShipBase",
+    "benefitsSubtitle": "获得启动 AI 初创公司所需的一切 - 从即用型模板到技术支持。",
+    "benefits": [
+      {
+        "title": "完整框架",
+        "description": "基于 Next.js 构建，包含身份验证、支付和 AI 集成 - 一切开箱即用。"
+      },
+      {
+        "title": "丰富的模板库",
+        "description": "选择适合您需求的模板，快速开始构建。"
+      },
+      {
+        "title": "技术指导",
+        "description": "获得专业技术支持，帮助您快速上手。"
+      }
+    ],
+    "launchStepsTitle": "如何用 RTVox 生成语音",
+    "launchStepsSubtitle": "四步将文本转换为自然语音：",
+    "launchSteps": [
+      {
+        "step": "1",
+        "title": "选择声音",
+        "description": "按语言与风格浏览音色，选择最适合你内容的声音。"
+      },
+      {
+        "step": "2",
+        "title": "粘贴脚本",
+        "description": "粘贴或输入文本，用于配音、播客或朗读都很方便。"
+      },
+      {
+        "step": "3",
+        "title": "调整风格",
+        "description": "根据需要设置语气、语速与音量，让表达更贴合场景。"
+      },
+      {
+        "step": "4",
+        "title": "生成与导出",
+        "description": "几秒生成音频，随时下载或分享使用。"
+      }
+    ],
+    "keyFeaturesTitle": "RTVox 的核心特性",
+    "keyFeaturesSubtitle": "将文本转换为自然语音所需的一切——快速、简单。",
+    "keyFeatures": [
+      {
+        "title": "高质量声音",
+        "description": "自然清晰的音频，适用于配音、播客、朗读与脚本。"
+      },
+      {
+        "title": "多语言支持",
+        "description": "支持英语、中文、日语等多种语言，输出稳定一致。"
+      },
+      {
+        "title": "风格可调",
+        "description": "可调整语气、语速与音量，获得你想要的表达方式。"
+      },
+      {
+        "title": "快速预览",
+        "description": "先试听再生成，高效对比不同声音与风格。"
+      },
+      {
+        "title": "下载与分享",
+        "description": "一键导出音频，并通过链接随时分享使用。"
+      },
+      {
+        "title": "积分与历史",
+        "description": "透明的积分消耗与历史记录，方便管理与复用。"
+      }
+    ],
+    "testimonialsTitle": "",
+    "testimonialsSubtitle": "",
+    "testimonials": [],
+    "productShowcaseTitle": "AI SaaS 初创公司展示",
+    "productShowcaseSubtitle": "看看使用 ShipBase 构建的令人惊叹的 AI SaaS 应用",
+    "showcaseItems": [
+      {
+        "name": "Raphael AI",
+        "description": "几秒钟内创建令人惊叹的 AI 生成图像",
+        "image": "/api/placeholder/400/300",
+        "category": "AI 图像生成"
+      },
+      {
+        "name": "SiteSnapper",
+        "description": "一键捕获任何网站",
+        "image": "/api/placeholder/400/300",
+        "category": "网站工具"
+      },
+      {
+        "name": "SEO Combine",
+        "description": "所有 SEO 工具合而为一",
+        "image": "/api/placeholder/400/300",
+        "category": "SEO 工具"
+      },
+      {
+        "name": "TrendsBar",
+        "description": "Google 趋势分析工具",
+        "image": "/api/placeholder/400/300",
+        "category": "数据分析"
+      },
+      {
+        "name": "Deepseek Artifacts",
+        "description": "使用世界领先的开源模型创建 React 应用",
+        "image": "/api/placeholder/400/300",
+        "category": "AI 开发"
+      },
+      {
+        "name": "Rednote Club",
+        "description": "在 Rednote 中分享您生活的美好时刻",
+        "image": "/api/placeholder/400/300",
+        "category": "社交平台"
+      }
+    ],
+    "statsTitle": "人们喜爱 ShipBase",
+    "statsSubtitle": "因为它易于使用且发布快速",
+    "stats": [
+      {
+        "number": "250+",
+        "label": "客户",
+        "description": "信任我们"
+      },
+      {
+        "number": "30+",
+        "label": "组件",
+        "description": "内置构建"
+      },
+      {
+        "number": "5",
+        "label": "分钟",
+        "description": "快速发布"
+      }
+    ],
+    "faqTitle": "关于 RTVox 的常见问题",
+    "faqSubtitle": "还有其他问题？请发送邮件至 support@rtvox.com。",
+    "faqs": [
+      {
+        "question": "RTVox 是什么？它如何工作？",
+        "answer": "RTVox 可以把文本快速转换为自然语音。选择声音，粘贴脚本，调整风格，然后生成音频进行下载或分享。"
+      },
+      {
+        "question": "支持哪些语言与声音？",
+        "answer": "支持多种语言（包括英语、中文、日语等）与丰富音色。可用的声音会根据你选择的语言与提供商而变化。"
+      },
+      {
+        "question": "积分如何计算？",
+        "answer": "积分通常根据字符数与所选声音来估算。生成前会显示预计消耗，生成后会同步更新余额。"
+      },
+      {
+        "question": "可以导出哪些音频格式？",
+        "answer": "可导出 MP3 或 WAV（取决于声音/提供商与播放环境）。使用下载按钮即可保存到本地。"
+      },
+      {
+        "question": "我的文本内容安全吗？",
+        "answer": "文本仅用于生成语音，除非你主动分享，否则不会公开可见。建议避免提交敏感的个人信息。"
+      },
+      {
+        "question": "单次生成有长度限制吗？",
+        "answer": "有。为了保证生成速度与稳定性，每次请求会限制字符数。长内容建议拆分成多段生成。"
+      }
+    ],
+    "finalCtaTitle": "用 RTVox 生成你的第一段语音",
+    "finalCtaSubtitle": "从这里开始，几秒把文本变成自然语音。",
+    "finalCtaButton": "立即体验文本转语音",
+    "finalCtaSecondary": "查看价格"
+  },
+  "authPanel": {
+    "title": "登录 Shipbase",
+    "description": "使用 Better Auth 提供的 Google、GitHub 或 Magic Link 完成身份认证。",
+    "signedInAs": "已登录为 {name}",
+    "sessionLabel": "会话 ID: {id}",
+    "signOut": "退出登录",
+    "googleButton": {
+      "default": "使用 Google 登录",
+      "loading": "跳转 Google…"
+    },
+    "githubButton": {
+      "default": "使用 GitHub 登录",
+      "loading": "跳转 GitHub…"
+    },
+    "magicLinkHeading": "或发送 Magic Link",
+    "emailLabel": "邮箱地址",
+    "emailPlaceholder": "you@example.com",
+    "magicLinkButton": {
+      "default": "发送登录链接",
+      "loading": "发送中…"
+    },
+    "messages": {
+      "emptyEmail": "请输入邮箱地址。",
+      "responseError": "发送邮件失败，请重试。",
+      "requestError": "发送过程中出现问题，请稍后再试。",
+      "success": "魔法链接已发送。如果未集成邮件服务，请查看服务器日志获取登录链接。"
+    },
+    "footer": [
+      {
+        "type": "text",
+        "value": "登录后 Better Auth 会在服务器端生成会话并写入 HTTP-only Cookies。结合 "
+      },
+      {
+        "type": "code",
+        "value": "authClient.useSession()"
+      },
+      {
+        "type": "text",
+        "value": " 可在任意客户端组件中读取当前用户。"
+      }
+    ]
+  },
+  "header": {
+    "features": "功能特性",
+    "pricing": "价格方案",
+    "docs": "文档",
+    "login": "登录",
+    "signup": "免费试用",
+    "languageSwitch": "语言",
+    "themeSwitch": "主题",
+    "lightTheme": "浅色",
+    "darkTheme": "深色",
+    "systemTheme": "跟随系统",
+    "userMenu": {
+      "dashboard": "仪表板",
+      "profile": "用户信息",
+      "membership": "会员中心",
+      "orders": "订单中心",
+      "adminMenu": "管理后台",
+      "signOut": "退出登录"
+    }
+  },
+  "footer": {
+    "description": "RTVox 可在几秒内将文本转换为自然语音，适用于配音、播客与日常收听。",
+    "product": "产品",
+    "features": "功能特性",
+    "pricing": "价格方案",
+    "integrations": "集成",
+    "support": "支持",
+    "docs": "文档",
+    "helpCenter": "帮助中心",
+    "contactUs": "联系我们",
+    "serviceStatus": "服务状态",
+    "legal": "法律",
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款",
+    "cookiePolicy": "Cookie政策",
+    "copyright": "© 2026 RTVox. 保留所有权利。"
+  },
+  "pages": {
+    "features": {
+      "title": "功能特性",
+      "subtitle": "真实自然的文本转语音",
+      "description": "几秒将文本转换为自然语音，适用于配音、播客、脚本与日常收听。",
+      "coreFeatures": {
+        "title": "核心特性",
+        "subtitle": "从脚本到音频，一站式完成生成、试听与导出。",
+        "features": [
+          {
+            "icon": "Bot",
+            "title": "自然音色",
+            "description": "高质量声音适用于配音、朗读、播客与旁白。",
+            "highlights": [
+              "清晰自然",
+              "一键试听",
+              "输出稳定"
+            ]
+          },
+          {
+            "icon": "Globe",
+            "title": "多语言支持",
+            "description": "支持多语言生成，语速与节奏自然一致。",
+            "highlights": [
+              "英语",
+              "中文",
+              "日语",
+              "更多语言"
+            ]
+          },
+          {
+            "icon": "BarChart3",
+            "title": "语气与语速可调",
+            "description": "按场景选择语气，并调整语速与音量，生成前即可快速对比。",
+            "highlights": [
+              "语气类型",
+              "语速",
+              "音量",
+              "快速迭代"
+            ]
+          },
+          {
+            "icon": "Rocket",
+            "title": "快速生成",
+            "description": "几秒出音频，随时修改脚本并重新生成。",
+            "highlights": [
+              "生成迅速",
+              "稳定输出",
+              "先试听再生成"
+            ]
+          },
+          {
+            "icon": "Database",
+            "title": "导出与历史",
+            "description": "支持下载与复用，历史记录清晰可追溯，方便管理与分享。",
+            "highlights": [
+              "MP3 导出",
+              "分享链接",
+              "生成历史"
+            ]
+          },
+          {
+            "icon": "Shield",
+            "title": "安全与隐私",
+            "description": "采用安全传输与隐私优先的默认设置，保护你的内容与使用数据。",
+            "highlights": [
+              "加密传输",
+              "访问控制",
+              "数据可控"
+            ]
+          }
+        ]
+      },
+      "techStack": {
+        "title": "声音与导出",
+        "subtitle": "选择音色、调整风格，并导出可直接使用的音频。",
+        "technologies": [
+          {
+            "name": "English Voices",
+            "description": "适合旁白、脚本与播客的清晰英语声音。"
+          },
+          {
+            "name": "中文声音",
+            "description": "适合配音、朗读与日常收听。"
+          },
+          {
+            "name": "日本語ボイス",
+            "description": "自然的语调，听感顺滑。"
+          },
+          {
+            "name": "语气类型",
+            "description": "不同场景选择不同表达风格。"
+          },
+          {
+            "name": "语速与音量",
+            "description": "调整节奏与响度以匹配内容。"
+          },
+          {
+            "name": "即时预览",
+            "description": "生成前快速对比不同声音。"
+          },
+          {
+            "name": "MP3 导出",
+            "description": "下载音频，直接用于你的工作流。"
+          },
+          {
+            "name": "历史记录",
+            "description": "随时回看与复用生成内容。"
+          }
+        ]
+      },
+      "comparison": {
+        "title": "为什么选择 RTVox",
+        "subtitle": "告别反复录音与剪辑，让音频制作更高效。",
+        "traditional": {
+          "title": "传统录音",
+          "items": [
+            {
+              "text": "需要安静环境、设备与多次录制"
+            },
+            {
+              "text": "剪辑与返工耗时"
+            },
+            {
+              "text": "语气、节奏修改成本高"
+            },
+            {
+              "text": "多语言版本难以快速产出"
+            },
+            {
+              "text": "不同录制批次易产生不一致"
+            }
+          ]
+        },
+        "shipbase": {
+          "title": "使用 RTVox",
+          "items": [
+            {
+              "text": "选择声音，几秒生成语音"
+            },
+            {
+              "text": "先试听再调整，快速迭代"
+            },
+            {
+              "text": "脚本再长也能保持输出一致"
+            },
+            {
+              "text": "需要时可生成多语言版本"
+            },
+            {
+              "text": "导出 MP3，并通过历史记录复用"
+            }
+          ]
+        }
+      },
+      "cta": {
+        "title": "准备生成语音了吗？",
+        "subtitle": "立即体验 RTVox 文本转语音。",
+        "primaryButton": "打开文本转语音",
+        "secondaryButton": "查看价格"
+      }
+    },
+    "pricing": {
+      "title": "价格方案",
+      "subtitle": "需要时解锁高级音色",
+      "description": "免费使用 Standard 音色；升级后可使用 WaveNet、Neural2、Studio、Chirp3-HD 等高级层级。",
+      "plansTitle": "选择适合您的方案",
+      "plansSubtitle": "简单透明的定价，没有隐藏费用。选择最适合您需求的方案，随时可以升级。",
+      "billingCycles": {
+        "one-time": {
+          "label": "一次性付费",
+          "description": "永久使用，无需续费"
+        },
+        "monthly": {
+          "label": "按月付费",
+          "description": "灵活付费，随时取消"
+        },
+        "yearly": {
+          "label": "按年付费",
+          "description": "年付优惠 20%"
+        }
+      },
+      "plans": [
+        {
+          "name": "免费版",
+          "price": "¥0",
+          "period": "永久免费",
+          "description": "适合体验 RTVox 的标准音色与基础功能",
+          "features": [
+            "标准音色（Standard）",
+            "语气/语速/音量基础控制",
+            "MP3 导出与分享",
+            "生成历史记录"
+          ],
+          "limitations": [
+            "高级音色（WaveNet/Neural2/Chirp3-HD/Studio）需付费会员",
+            "语音克隆仅对付费会员开放（功能开启时）"
+          ],
+          "cta": "开始使用",
+          "popular": false
+        },
+        {
+          "name": "专业版",
+          "price": "¥299",
+          "period": "一次性付费",
+          "description": "适合创作者与团队，解锁高级音色与更高质量",
+          "features": [
+            "包含免费版全部功能",
+            "解锁高级音色：WaveNet / Neural2 / Chirp3-HD / Studio",
+            "可商用使用",
+            "优先支持（邮件）"
+          ],
+          "limitations": [],
+          "cta": "立即购买",
+          "popular": true
+        }
+      ],
+      "cta": {
+        "getStarted": "开始使用",
+        "buyNow": "立即购买",
+        "contactSales": "联系销售",
+        "currentPlan": "当前方案"
+      },
+      "features": {
+        "included": "包含功能",
+        "limitations": "限制说明"
+      },
+      "pricing": {
+        "free": "免费",
+        "popular": "推荐",
+        "discount": "折扣",
+        "save": "节省",
+        "perMonth": "每月",
+        "perYear": "每年",
+        "oneTime": "一次性",
+        "forever": "永久"
+      },
+      "faqTitle": "常见问题",
+      "faqSubtitle": "还有更多问题？我们很乐意帮助你。",
+      "faqs": [
+        {
+          "question": "免费版和付费版有什么区别？",
+          "answer": "免费版支持 Standard 音色与基础控制；付费版解锁 WaveNet/Neural2/Studio/Chirp3-HD 等高级音色层级。"
+        },
+        {
+          "question": "哪些音色属于高级层级？",
+          "answer": "WaveNet、Neural2、Studio、Chirp3-HD 属于高级层级；Standard 音色可在免费版使用。"
+        },
+        {
+          "question": "是否支持多语言？",
+          "answer": "支持。RTVox 提供多语言音色，并可在生成前快速试听对比。"
+        },
+        {
+          "question": "生成的音频可以商用吗？",
+          "answer": "付费方案面向商业使用场景；同时请确保内容符合当地法律法规与第三方权利要求。"
+        },
+        {
+          "question": "如何升级？",
+          "answer": "在本页选择付费方案完成支付后，你的账号将可使用高级音色层级。"
+        },
+        {
+          "question": "遇到支付或账单问题怎么办？",
+          "answer": "请联系支持，我们会尽快协助处理。"
+        },
+        {
+          "question": "付费后就一定能用所有音色吗？",
+          "answer": "付费会员可解锁高级音色层级；生成语音仍会消耗积分/额度，具体以页面提示为准。"
+        }
+      ]
+    },
+    "docs": {
+      "title": "文档",
+      "subtitle": "RTVox + Google 文本转语音",
+      "description": "了解 RTVox 如何基于 Google Cloud Text-to-Speech 生成自然语音：音色层级、语言、音频格式与最佳实践。",
+      "quickStart": {
+        "title": "快速开始",
+        "subtitle": "几分钟生成第一段语音",
+        "steps": [
+          {
+            "step": "1",
+            "title": "打开文本转语音",
+            "description": "进入 RTVox 文本转语音页面，选择语言与音色。",
+            "code": "打开：/podcast-mvp\\n选择语言\\n选择音色"
+          },
+          {
+            "step": "2",
+            "title": "粘贴脚本",
+            "description": "粘贴文本。适用于配音、播客、旁白与朗读。",
+            "code": "将脚本粘贴到编辑器\\n生成前先试听对比"
+          },
+          {
+            "step": "3",
+            "title": "调整风格",
+            "description": "根据场景设置语气、语速与音量。",
+            "code": "语气：serious（或 neutral）\\n语速：1.0\\n音量：0 dB"
+          },
+          {
+            "step": "4",
+            "title": "生成与导出",
+            "description": "生成音频后下载或分享。",
+            "code": "点击：Generate\\n下载 MP3\\n或分享链接"
+          }
+        ]
+      },
+      "navigation": {
+        "title": "文档导航",
+        "subtitle": "快速找到你需要的主题",
+        "sections": [
+          {
+            "title": "开始使用",
+            "description": "从文本到语音的完整流程",
+            "icon": "Rocket",
+            "links": [
+              {
+                "name": "打开文本转语音",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "查看价格",
+                "href": "/pricing"
+              },
+              {
+                "name": "帮助中心",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "音色与语言",
+            "description": "选择合适的语言与音色层级",
+            "icon": "Globe",
+            "links": [
+              {
+                "name": "在站内浏览音色",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "Google 音色列表（参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs/voices"
+              },
+              {
+                "name": "支持语言（参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs/voices"
+              },
+              {
+                "name": "音色层级：Standard/WaveNet/Neural2/Studio/Chirp3-HD",
+                "href": "/pricing"
+              }
+            ]
+          },
+          {
+            "title": "音频与导出",
+            "description": "导出格式与音质建议",
+            "icon": "Database",
+            "links": [
+              {
+                "name": "导出 MP3",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "音频格式（Google 参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs"
+              },
+              {
+                "name": "长文本建议：分段与预览",
+                "href": "/help"
+              },
+              {
+                "name": "分享链接与历史",
+                "href": "/podcast-mvp"
+              }
+            ]
+          },
+          {
+            "title": "语气与 SSML",
+            "description": "用语气和语音标记控制表达",
+            "icon": "Code",
+            "links": [
+              {
+                "name": "语气类型",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "SSML 说明（参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs/ssml"
+              },
+              {
+                "name": "语速与音量",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "最佳实践",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "计费与额度",
+            "description": "理解层级、字符与使用量",
+            "icon": "CreditCard",
+            "links": [
+              {
+                "name": "价格与方案",
+                "href": "/pricing"
+              },
+              {
+                "name": "Google 定价（参考）",
+                "href": "https://cloud.google.com/text-to-speech/pricing"
+              },
+              {
+                "name": "为什么高级音色需要会员",
+                "href": "/pricing"
+              },
+              {
+                "name": "额度问题排查",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "故障排除",
+            "description": "常见问题和解决方案",
+            "icon": "Zap",
+            "links": [
+              {
+                "name": "帮助中心",
+                "href": "/help"
+              },
+              {
+                "name": "联系支持",
+                "href": "/contact"
+              },
+              {
+                "name": "支付与账单问题",
+                "href": "/pricing"
+              },
+              {
+                "name": "Google 文档（参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs"
+              }
+            ]
+          }
+        ]
+      },
+      "support": {
+        "title": "需要帮助？",
+        "subtitle": "我们随时为你提供支持",
+        "description": "先查看帮助中心的常见问题，或直接联系我们获取支持。",
+        "discordButton": "联系支持",
+        "faqButton": "打开帮助中心"
+      }
+    },
+    "integrations": {
+      "title": "集成",
+      "subtitle": "与您喜爱的工具连接",
+      "description": "将RTVox与您现有的工作流程和第三方服务无缝集成。",
+      "categories": [
+        {
+          "name": "身份验证与安全",
+          "description": "安全可靠的用户身份验证解决方案",
+          "icon": "Shield",
+          "integrations": [
+            {
+              "name": "Google OAuth",
+              "description": "使用Google账户快速登录",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "一键登录",
+                "用户信息同步",
+                "安全可靠"
+              ],
+              "documentation": "/docs/auth/google"
+            },
+            {
+              "name": "GitHub OAuth",
+              "description": "开发者友好的GitHub登录",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "开发者认证",
+                "仓库信息访问",
+                "团队协作"
+              ],
+              "documentation": "/docs/auth/github"
+            },
+            {
+              "name": "Magic Link",
+              "description": "无密码登录体验",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "邮件验证",
+                "无密码登录",
+                "安全便捷"
+              ],
+              "documentation": "/docs/auth/magic-link"
+            }
+          ]
+        },
+        {
+          "name": "支付与计费",
+          "description": "完整的支付和订阅管理解决方案",
+          "icon": "CreditCard",
+          "integrations": [
+            {
+              "name": "Stripe",
+              "description": "全球领先的支付处理平台",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "订阅管理",
+                "一次性支付",
+                "发票系统",
+                "Webhook支持"
+              ],
+              "documentation": "/docs/payments/stripe"
+            },
+            {
+              "name": "PayPal",
+              "description": "全球用户信赖的支付方式",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "PayPal支付",
+                "订阅管理",
+                "退款处理"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "数据库与存储",
+          "description": "可靠的数据存储和管理服务",
+          "icon": "Database",
+          "integrations": [
+            {
+              "name": "Supabase",
+              "description": "开源的Firebase替代方案",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "PostgreSQL数据库",
+                "实时订阅",
+                "文件存储",
+                "Row Level Security"
+              ],
+              "documentation": "/docs/database/supabase"
+            },
+            {
+              "name": "PlanetScale",
+              "description": "无服务器MySQL数据库",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "无服务器架构",
+                "分支管理",
+                "自动扩缩容"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AI与机器学习",
+          "description": "强大的AI服务集成",
+          "icon": "Bot",
+          "integrations": [
+            {
+              "name": "OpenAI",
+              "description": "领先的AI语言模型服务",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "GPT模型",
+                "嵌入向量",
+                "图像生成",
+                "API管理"
+              ],
+              "documentation": "/docs/ai/openai"
+            },
+            {
+              "name": "Anthropic",
+              "description": "Claude AI模型服务",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Claude模型",
+                "长文本处理",
+                "安全对话"
+              ],
+              "documentation": "/docs/ai/anthropic"
+            },
+            {
+              "name": "Hugging Face",
+              "description": "开源AI模型平台",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "开源模型",
+                "模型托管",
+                "推理API"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "分析与监控",
+          "description": "深入了解用户行为和系统性能",
+          "icon": "BarChart3",
+          "integrations": [
+            {
+              "name": "Google Analytics",
+              "description": "全面的网站分析工具",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "用户行为分析",
+                "转化跟踪",
+                "实时报告",
+                "自定义事件"
+              ],
+              "documentation": "/docs/analytics/google"
+            },
+            {
+              "name": "Mixpanel",
+              "description": "产品分析平台",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "事件跟踪",
+                "用户画像",
+                "漏斗分析"
+              ]
+            },
+            {
+              "name": "Sentry",
+              "description": "错误监控和性能追踪",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "错误监控",
+                "性能追踪",
+                "发布跟踪"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "通信与通知",
+          "description": "多渠道用户沟通解决方案",
+          "icon": "Mail",
+          "integrations": [
+            {
+              "name": "SendGrid",
+              "description": "可靠的邮件发送服务",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "邮件发送",
+                "模板管理",
+                "投递统计",
+                "Webhook支持"
+              ],
+              "documentation": "/docs/email/sendgrid"
+            },
+            {
+              "name": "Twilio",
+              "description": "全球通信平台",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "短信发送",
+                "语音通话",
+                "视频通话"
+              ]
+            },
+            {
+              "name": "Slack",
+              "description": "团队协作和通知",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "消息发送",
+                "频道集成",
+                "工作流自动化"
+              ]
+            }
+          ]
+        }
+      ],
+      "popularIntegrations": {
+        "title": "热门集成",
+        "subtitle": "最受开发者欢迎的集成服务",
+        "items": [
+          {
+            "name": "Stripe",
+            "description": "全球领先的支付处理平台",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "订阅管理",
+              "一次性支付",
+              "发票系统"
+            ]
+          },
+          {
+            "name": "OpenAI",
+            "description": "领先的AI语言模型服务",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "GPT模型",
+              "嵌入向量",
+              "图像生成"
+            ]
+          },
+          {
+            "name": "Supabase",
+            "description": "开源的Firebase替代方案",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "PostgreSQL",
+              "实时订阅",
+              "文件存储"
+            ]
+          },
+          {
+            "name": "Google Analytics",
+            "description": "全面的网站分析工具",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "用户分析",
+              "转化跟踪",
+              "实时报告"
+            ]
+          }
+        ]
+      },
+      "gettingStarted": {
+        "title": "快速开始",
+        "subtitle": "只需几个步骤即可集成您需要的服务",
+        "steps": [
+          {
+            "step": "1",
+            "title": "选择集成服务",
+            "description": "浏览我们的集成目录，选择您需要的服务",
+            "code": "# 查看可用集成\\nnpm run list-integrations"
+          },
+          {
+            "step": "2",
+            "title": "配置环境变量",
+            "description": "添加必要的API密钥和配置",
+            "code": "# 配置环境变量\\ncp .env.example .env.local\\n# 编辑 .env.local 文件"
+          },
+          {
+            "step": "3",
+            "title": "安装集成包",
+            "description": "安装对应的集成包和依赖",
+            "code": "# 安装集成包\\npnpm add @rtvox/integrations-stripe"
+          },
+          {
+            "step": "4",
+            "title": "初始化集成",
+            "description": "在您的应用中初始化集成服务",
+            "code": "# 初始化集成\\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\\nconst stripe = new StripeIntegration()"
+          }
+        ]
+      },
+      "cta": {
+        "title": "准备开始集成？",
+        "subtitle": "立即开始使用RTVox的强大集成功能",
+        "primaryButton": "查看文档",
+        "secondaryButton": "联系支持"
+      }
+    },
+    "help": {
+      "title": "帮助中心",
+      "subtitle": "RTVox 文本转语音支持",
+      "description": "这里汇总了音色与层级、语气控制、导出与计费等常见问题。RTVox 基于 Google Cloud Text-to-Speech。",
+      "searchPlaceholder": "搜索帮助文章...",
+      "popularArticles": {
+        "title": "热门文章",
+        "subtitle": "最常被查看的帮助文章",
+        "articles": [
+          {
+            "title": "生成第一段语音",
+            "description": "选择语言与音色，粘贴脚本，几秒即可生成自然语音。",
+            "href": "/podcast-mvp",
+            "tags": [
+              "快速开始",
+              "生成",
+              "试听"
+            ]
+          },
+          {
+            "title": "如何选择音色层级",
+            "description": "理解 Standard 与 WaveNet/Neural2/Studio/Chirp3-HD 等高级层级的区别。",
+            "href": "/pricing",
+            "tags": [
+              "音色",
+              "层级",
+              "价格"
+            ]
+          },
+          {
+            "title": "语气、语速、音量怎么调",
+            "description": "用语气类型快速定风格，再微调语速与音量获得更自然的表达。",
+            "href": "/podcast-mvp",
+            "tags": [
+              "语气",
+              "控制",
+              "工作流"
+            ]
+          },
+          {
+            "title": "SSML 入门（Google 参考）",
+            "description": "了解 SSML 如何影响语速、停顿与发音等细节。",
+            "href": "https://cloud.google.com/text-to-speech/docs/ssml",
+            "tags": [
+              "SSML",
+              "Google",
+              "进阶"
+            ]
+          },
+          {
+            "title": "音频格式与音质",
+            "description": "了解 MP3 等输出格式与获得清晰语音的最佳实践。",
+            "href": "https://cloud.google.com/text-to-speech/docs",
+            "tags": [
+              "MP3",
+              "音频",
+              "音质"
+            ]
+          },
+          {
+            "title": "为什么会提示需要会员/高级权限",
+            "description": "部分高级音色层级需要会员解锁，了解方案与升级方式。",
+            "href": "/pricing",
+            "tags": [
+              "会员",
+              "层级",
+              "限制"
+            ]
+          }
+        ]
+      },
+      "categoriesTitle": "帮助分类",
+      "categoriesSubtitle": "按主题快速定位问题",
+      "categories": [
+        {
+          "title": "开始使用",
+          "description": "从文本到语音的完整流程",
+          "icon": "Rocket",
+          "articles": [
+            {
+              "title": "打开文本转语音",
+              "description": "从页面开始生成语音。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "开始",
+                "生成",
+                "音色"
+              ]
+            },
+            {
+              "title": "导出与分享",
+              "description": "下载 MP3，并通过历史记录复用生成结果。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "MP3",
+                "分享",
+                "历史"
+              ]
+            },
+            {
+              "title": "生成失败怎么办",
+              "description": "常见失败原因与解决方式。",
+              "href": "/help",
+              "tags": [
+                "错误",
+                "限制",
+                "排查"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "音色与语言",
+          "description": "选择音色并理解层级",
+          "icon": "Globe",
+          "articles": [
+            {
+              "title": "Google 音色列表（参考）",
+              "description": "官方音色与语言变体列表。",
+              "href": "https://cloud.google.com/text-to-speech/docs/voices",
+              "tags": [
+                "音色",
+                "语言",
+                "Google"
+              ]
+            },
+            {
+              "title": "高级层级说明",
+              "description": "WaveNet/Neural2/Studio/Chirp3‑HD 与 Standard 的区别。",
+              "href": "/pricing",
+              "tags": [
+                "层级",
+                "价格",
+                "会员"
+              ]
+            },
+            {
+              "title": "语言选择如何影响发音",
+              "description": "不同语言下可用音色与发音会有所不同。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "语言",
+                "发音",
+                "音色"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "语气与 SSML",
+          "description": "控制表达方式与说话风格",
+          "icon": "Code",
+          "articles": [
+            {
+              "title": "语气类型",
+              "description": "在 RTVox 中选择不同的语气并试听对比。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "语气",
+                "风格",
+                "试听"
+              ]
+            },
+            {
+              "title": "SSML 参考",
+              "description": "Google Text-to-Speech 的 SSML 使用说明。",
+              "href": "https://cloud.google.com/text-to-speech/docs/ssml",
+              "tags": [
+                "SSML",
+                "Google",
+                "参考"
+              ]
+            },
+            {
+              "title": "语速与音量建议",
+              "description": "用节奏与响度提升清晰度和自然度。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "语速",
+                "音量",
+                "清晰"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "故障排除",
+          "description": "快速解决常见问题",
+          "icon": "Zap",
+          "articles": [
+            {
+              "title": "提示需要会员怎么办",
+              "description": "为什么某些音色需要会员，以及如何升级。",
+              "href": "/pricing",
+              "tags": [
+                "会员",
+                "层级",
+                "解决"
+              ]
+            },
+            {
+              "title": "听起来不符合预期",
+              "description": "选择正确音色与语气的建议。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "音色",
+                "语气",
+                "试听"
+              ]
+            },
+            {
+              "title": "无法下载或分享音频",
+              "description": "检查历史记录与导出方式。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "下载",
+                "分享",
+                "历史"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "title": "常见问题",
+        "subtitle": "快速找到您需要的答案",
+        "faqs": [
+          {
+            "question": "RTVox 用的是什么模型？",
+            "answer": "RTVox 使用 Google Cloud Text-to-Speech 将文本转换为自然语音。"
+          },
+          {
+            "question": "哪些音色属于高级层级？",
+            "answer": "WaveNet、Neural2、Studio、Chirp3‑HD 属于高级层级；Standard 音色可在免费版使用。"
+          },
+          {
+            "question": "是否支持多语言？",
+            "answer": "支持。你可以选择不同语言并在生成前试听音色。"
+          },
+          {
+            "question": "可以控制语速和语气吗？",
+            "answer": "可以。RTVox 支持语气类型，并可调语速与音量。"
+          },
+          {
+            "question": "RTVox 导出的音频格式是什么？",
+            "answer": "RTVox 生成 MP3，便于分享与后期处理。"
+          },
+          {
+            "question": "如何获得技术支持？",
+            "answer": "你可以通过联系页面获取支持，或先查看文档了解功能细节。"
+          }
+        ]
+      },
+      "contact": {
+        "title": "需要更多帮助？",
+        "subtitle": "联系我们的支持团队",
+        "description": "如果在帮助中心没找到答案，可以联系支持，或查看文档获取更详细的说明。",
+        "emailButton": "联系支持",
+        "discordButton": "打开文档"
+      }
+    },
+    "contact": {
+      "title": "联系 RTVox",
+      "subtitle": "关于文本转语音与我们沟通",
+      "description": "有关 RTVox TTS API、音色、价格或合作？欢迎邮件联系我们，我们会尽快回复。",
+      "contactMethodsTitle": "联系渠道",
+      "contactMethodsSubtitle": "选择最适合您需求的联系渠道。",
+      "teamTitle": "联系对象",
+      "teamSubtitle": "我们会将消息转给对应团队处理。",
+      "responseTimeTitle": "预计响应时间",
+      "responseTimeSubtitle": "工作日（美国时区）。多数请求会在 1–2 个工作日内回复。",
+      "contactMethods": [
+        {
+          "icon": "Zap",
+          "title": "技术支持与集成",
+          "description": "API 使用、接入集成与排障支持。",
+          "action": "邮件联系支持",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Support"
+        },
+        {
+          "icon": "Rocket",
+          "title": "销售与价格",
+          "description": "价格咨询、用量折扣与企业需求。",
+          "action": "联系销售",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Sales"
+        },
+        {
+          "icon": "Users",
+          "title": "合作与媒体",
+          "description": "创作者、工作室与产品合作。",
+          "action": "发起合作",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Partnership"
+        },
+        {
+          "icon": "Shield",
+          "title": "安全反馈",
+          "description": "漏洞或安全问题报告。",
+          "action": "报告安全问题",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+        }
+      ],
+      "team": [
+        {
+          "name": "支持",
+          "email": "stormrobin50@gmail.com",
+          "description": "接入集成与产品问题"
+        },
+        {
+          "name": "销售",
+          "email": "stormrobin50@gmail.com",
+          "description": "价格、企业与用量需求"
+        },
+        {
+          "name": "合作",
+          "email": "stormrobin50@gmail.com",
+          "description": "合作提案与媒体咨询"
+        }
+      ],
+      "responseTimes": [
+        {
+          "time": "1 个工作日内",
+          "title": "邮件",
+          "description": "支持、销售与合作咨询。"
+        },
+        {
+          "time": "2 个工作日内",
+          "title": "企业需求",
+          "description": "复杂需求与定制音色沟通。"
+        },
+        {
+          "time": "72 小时内",
+          "title": "安全反馈",
+          "description": "安全问题的确认与分流处理。"
+        }
+      ]
+    },
+    "status": {
+      "title": "状态",
+      "subtitle": "当前服务健康状况",
+      "description": "查看 RTVox 平台与文本转语音（TTS）API 的实时状态。",
+      "overview": {
+        "title": "系统概览",
+        "subtitle": "实时监控 RTVox 服务",
+        "allSystemsOperational": "所有系统正常运行",
+        "lastUpdated": "最后更新"
+      },
+      "services": {
+        "title": "服务",
+        "subtitle": "RTVox 服务的当前状态",
+        "api": {
+          "name": "TTS API",
+          "description": "文本转语音生成与音色元数据"
+        },
+        "auth": {
+          "name": "控制台与登录",
+          "description": "登录与账号访问"
+        },
+        "payments": {
+          "name": "计费",
+          "description": "订阅、账单与支付处理"
+        },
+        "database": {
+          "name": "存储",
+          "description": "项目数据与生成音频存储"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "音频分发与静态资源加速"
+        },
+        "monitoring": {
+          "name": "监控",
+          "description": "指标、告警与事件检测"
+        },
+        "statusOperational": "正常运行",
+        "statusDegraded": "性能降级",
+        "statusOutage": "服务中断",
+        "uptime": "正常运行时间",
+        "lastIncident": "最后事件",
+        "none": "无"
+      },
+      "subscribe": {
+        "title": "获取状态更新",
+        "subtitle": "通过邮件接收通知或联系支持",
+        "emailSubscribe": "邮件订阅",
+        "rssSubscribe": "联系支持",
+        "description": "通过邮件接收事件通知；如遇紧急问题，请直接联系支持。"
+      }
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "subtitle": "我们如何处理你的数据",
+      "description": "了解 RTXox 如何为文本转语音服务收集、使用和保护信息。",
+      "lastUpdated": "最后更新：2026年1月11日",
+      "introduction": {
+        "title": "介绍",
+        "content": "欢迎使用 RTXox，这是一款 AI 文本转语音（TTS）服务。本隐私政策说明你在使用 RTXox 时，我们如何收集、使用和保护相关信息。"
+      },
+      "informationCollection": {
+        "title": "信息收集和使用",
+        "subtitle": "为了运行 RTXox 并向你提供文本转语音能力，我们会收集以下类型的数据：",
+        "accountInfo": {
+          "title": "账户信息",
+          "whatWeCollect": "你的邮箱、姓名（如你提供）、登录认证信息以及账户偏好设置。",
+          "purpose": "用于创建和管理账户、提供客户支持，并保障账户访问安全。"
+        },
+        "usageDetails": {
+          "title": "文本转语音使用数据",
+          "whatWeCollect": "你用于合成的文本、选择的声音与参数设置、字符数、时间戳，以及基础的错误/诊断日志。",
+          "purpose": "用于生成音频、展示你的用量与额度、排查问题并改进 RTXox。"
+        },
+        "deviceInfo": {
+          "title": "设备信息",
+          "whatWeCollect": "设备标识与技术信息，例如设备类型、操作系统、浏览器类型和 IP 地址。",
+          "purpose": "用于保障服务稳定与安全，并确保在不同设备上的兼容性。"
+        },
+        "cookies": {
+          "title": "Cookie",
+          "whatWeCollect": "存储在你设备上的小型数据文件，用于保持登录状态并记住偏好设置（如语言）。",
+          "purpose": "用于实现核心功能、优化体验并个性化设置。"
+        },
+        "paymentInfo": {
+          "title": "支付和账单信息",
+          "whatWeCollect": "账单联系方式与交易元数据。支付信息（如完整的银行卡号）由我们的支付服务商处理，我们不会在服务器上保存完整的卡信息。",
+          "purpose": "用于处理支付、管理订阅/积分，并帮助防止欺诈。"
+        }
+      },
+      "dataStorage": {
+        "title": "数据存储和安全",
+        "content": "我们认真对待信息安全，并采取合理的管理、技术与物理措施（例如传输加密与访问控制）。如果你生成音频，我们可能会存储生成的音频及相关元数据，以便你下载或查看生成历史。保留时长取决于你的设置、套餐以及法律要求。任何传输或存储方式都无法做到 100% 安全，我们无法保证绝对安全。"
+      },
+      "informationSharing": {
+        "title": "信息共享和披露",
+        "content": "我们不会向外部方出售、交易或以其他方式转让您的个人信息，除非在以下情况下：",
+        "circumstances": [
+          "用于生成语音：我们可能会将你提交的文本和生成设置提供给第三方 TTS 服务商（作为我们的服务提供方）。",
+          "用于提供服务：与帮助我们运行 RTXox 的基础设施、存储与分析服务商共享，并采取适当的保护措施。",
+          "用于支付处理：与支付服务商共享以完成结算并进行风控。",
+          "遵守法律义务或响应公共当局的合法请求。",
+          "保护我们或用户的权利、财产或安全。"
+        ]
+      },
+      "policyChanges": {
+        "title": "政策变更",
+        "content": "我们可能会不时更新此隐私政策。我们将通过在此页面上发布新政策并更新本政策顶部的 生效日期 来通知您任何变更。建议您定期查看此隐私政策以了解任何变更。此隐私政策的变更在发布到此页面时生效。"
+      },
+      "contactUs": {
+        "title": "联系我们",
+        "content": "如果您对此隐私政策或我们的数据实践有任何疑问或担忧，请通过以下方式联系我们：",
+        "copyrightOwner": "版权所有者：rtxox.com",
+        "email": "邮箱：support@rtxox.com"
+      },
+      "consent": {
+        "content": "使用 RTXox 即表示你同意本隐私政策并接受其条款。感谢你信任我们处理你的信息。"
+      }
+    },
+    "terms": {
+      "title": "服务条款",
+      "subtitle": "RTVox 使用条款",
+      "description": "本条款适用于您对 RTVox 及其文本转语音（TTS）服务的访问与使用。",
+      "lastUpdated": "最后更新：2024年1月1日",
+      "introduction": {
+        "title": "条款介绍和接受",
+        "content": "欢迎使用 **RTVox**。本服务条款（“条款”）适用于您对 RTVox 网站、应用与文本转语音（“TTS”）API（统称“服务”）的访问与使用。访问或使用服务即表示您同意遵守本条款；如不同意，请勿使用服务。"
+      },
+      "serviceUse": {
+        "title": "服务使用",
+        "content": "RTVox 提供将文本生成语音、项目管理与 API 调用等能力。您同意遵守所有适用法律法规使用服务，并对您提交的内容（包括文本）以及生成、分发的音频内容承担责任。"
+      },
+      "userAccounts": {
+        "title": "用户账户和注册",
+        "content": "要访问服务的某些功能，您需要创建一个账户。您必须在注册过程中提供准确和完整的信息。您有责任维护账户凭据的机密性，并对您账户下发生的所有活动负责。您同意立即通知我们任何未经授权使用您账户或任何其他安全违规行为。"
+      },
+      "intellectualProperty": {
+        "title": "内容和知识产权",
+        "content": "服务（包括软件、网站、API、音色资源与文档等）由 RTVox 或其许可方拥有，并受相关知识产权法律保护。",
+        "points": [
+          "您保留对您提交文本内容的权利。在遵守本条款的前提下，您可以使用由服务生成的音频输出。",
+          "您不得以侵犯他人权利（包括著作权、商标权、隐私权或肖像/公开权等）的方式使用服务。部分音色或功能可能受第三方许可方的额外限制。"
+        ]
+      },
+      "prohibitedActivities": {
+        "title": "禁止活动",
+        "content": "您同意在使用 RTVox 时不从事以下任何禁止活动：",
+        "activities": [
+          "将服务用于任何违法、有害、欺诈、误导或滥用目的",
+          "冒充他人、语音欺诈，或在未经同意的情况下生成用于误导他人的音频（包括诈骗或深度伪造）",
+          "侵犯他人的知识产权、隐私权或公开权",
+          "试图绕过速率限制、安全控制或访问限制",
+          "逆向工程、抓取数据，或干扰服务的稳定性与性能"
+        ]
+      },
+      "privacyData": {
+        "title": "隐私和数据收集",
+        "content": "RTVox 可能收集以下类型的数据，以提供并改进服务：",
+        "dataTypes": [
+          "账户信息：创建账户时提供的信息",
+          "使用数据：API 调用与功能使用的统计数据",
+          "内容数据：为提供服务所需的文本输入与生成音频",
+          "设备与日志数据：设备信息与访问日志",
+          "计费数据：处理支付所需的信息（如适用）"
+        ],
+        "privacyPolicy": "有关数据收集实践的更多详细信息，请参阅我们单独的隐私政策。"
+      },
+      "pricingPayments": {
+        "title": "定价和支付",
+        "points": [
+          "套餐与价格（包括按量计费）可能会不时调整，并在适用情况下提前通知",
+          "除非法律要求或另有明确说明，费用不予退款",
+          "您需承担账号下产生的全部费用及适用税费",
+          "未能按时支付可能导致服务访问被暂停或终止"
+        ]
+      },
+      "termination": {
+        "title": "终止",
+        "content": "我们保留自行决定终止或暂停您访问服务的权利，无需通知，对于我们认为违反这些条款或对其他服务用户、我们或第三方有害的行为。"
+      },
+      "warranties": {
+        "title": "免责声明",
+        "content": "服务按 现状 和 可用 基础提供。我们对服务的准确性、可靠性或可用性不作任何保证或陈述，并在法律允许的最大范围内免除所有保证。"
+      },
+      "liability": {
+        "title": "责任限制",
+        "content": "在法律允许的最大范围内，RTVox 不对因使用或无法使用服务而产生的任何间接、偶然、特殊、后果性或惩罚性损害承担责任。"
+      },
+      "indemnification": {
+        "title": "赔偿",
+        "content": "您同意赔偿并使 RTVox、其关联公司及其各自的官员、董事、员工和代理免受因您使用服务或违反这些条款而产生的任何索赔、损害、损失、负债和费用（包括律师费）。"
+      },
+      "governingLaw": {
+        "title": "适用法律和争议解决",
+        "content": "本条款受 RTVox 运营所在司法管辖区法律管辖并据其解释（不考虑法律冲突原则）。任何争议将依据适用法律解决。"
+      },
+      "changes": {
+        "title": "条款变更",
+        "content": "我们保留随时更新或修改这些条款的权利。变更将在我们网站上发布后立即生效。您在变更后继续使用服务即表示您接受新条款。"
+      },
+      "contact": {
+        "title": "联系信息",
+        "content": "如果您对这些条款有任何疑问，请通过 stormrobin50@gmail.com 联系我们。"
+      },
+      "acknowledgment": {
+        "content": "通过使用 RTVox，您确认您已阅读、理解并同意受本服务条款的约束。"
+      }
+    },
+    "cookies": {
+      "title": "Cookie政策",
+      "subtitle": "RTVox 如何使用 Cookie",
+      "description": "了解 RTVox 如何使用 Cookie 和类似技术，以保障服务稳定并改善您的使用体验。",
+      "lastUpdated": "最后更新：2024年1月1日",
+      "introduction": {
+        "title": "什么是Cookie",
+        "content": "Cookie是当您访问网站时存储在您设备上的小型文本文件。它们被广泛用于使网站正常工作、提高效率，并为网站所有者提供信息。"
+      },
+      "howWeUseCookies": {
+        "title": "我们如何使用Cookie",
+        "subtitle": "我们使用Cookie来改善您的浏览体验，分析网站流量，并个性化内容和广告。",
+        "essential": {
+          "title": "必要Cookie",
+          "description": "这些Cookie对于网站的正常运行是必需的，无法关闭。它们通常仅响应您所做的操作而设置，相当于请求服务，例如设置隐私偏好、登录或填写表单。",
+          "examples": [
+            "保持您的登录状态",
+            "记住您的语言偏好",
+            "确保网站安全"
+          ]
+        },
+        "analytics": {
+          "title": "分析Cookie",
+          "description": "这些Cookie帮助我们了解访问者如何与网站互动，通过匿名收集和报告信息。",
+          "examples": [
+            "Google Analytics - 分析网站使用情况",
+            "页面访问统计",
+            "用户行为分析"
+          ]
+        },
+        "functional": {
+          "title": "功能Cookie",
+          "description": "这些Cookie使网站能够提供增强的功能和个性化。它们可能由我们或第三方设置。",
+          "examples": [
+            "记住您的偏好设置",
+            "个性化内容推荐",
+            "社交媒体集成"
+          ]
+        },
+        "marketing": {
+          "title": "营销Cookie",
+          "description": "这些Cookie用于跟踪访问者在网站上的活动。目的是显示相关和个性化的广告。",
+          "examples": [
+            "广告个性化",
+            "转化跟踪",
+            "再营销活动"
+          ]
+        }
+      },
+      "cookieTypes": {
+        "title": "我们使用的Cookie类型",
+        "subtitle": "详细了解我们使用的不同类型的Cookie",
+        "sessionCookies": {
+          "title": "会话Cookie",
+          "description": "这些是临时Cookie，在您关闭浏览器时会被删除。它们用于在您浏览网站时保持您的会话状态。"
+        },
+        "persistentCookies": {
+          "title": "持久Cookie",
+          "description": "这些Cookie在您的设备上保留更长时间，直到过期或被删除。它们记住您的偏好设置，以便在您下次访问时提供更好的体验。"
+        },
+        "firstPartyCookies": {
+          "title": "第一方Cookie",
+          "description": "这些Cookie由我们直接设置，用于改善网站功能和用户体验。"
+        },
+        "thirdPartyCookies": {
+          "title": "第三方Cookie",
+          "description": "这些Cookie由其他网站设置，通常用于广告和分析目的。"
+        }
+      },
+      "manageCookies": {
+        "title": "管理您的Cookie偏好",
+        "subtitle": "您可以控制我们使用的Cookie类型",
+        "description": "您可以通过浏览器设置或我们的Cookie偏好中心来管理Cookie。请注意，禁用某些Cookie可能会影响网站的功能。",
+        "browserSettings": {
+          "title": "浏览器设置",
+          "description": "大多数浏览器允许您控制Cookie。您可以在浏览器的设置或首选项中找到Cookie选项。",
+          "instructions": [
+            "Chrome: 设置 > 隐私和安全 > Cookie和其他网站数据",
+            "Firefox: 选项 > 隐私和安全 > Cookie和网站数据",
+            "Safari: 偏好设置 > 隐私 > Cookie和网站数据",
+            "Edge: 设置 > Cookie和网站权限"
+          ]
+        },
+        "optOut": {
+          "title": "选择退出",
+          "description": "您可以选择退出某些第三方Cookie，特别是用于广告目的的Cookie。",
+          "links": [
+            "Google Analytics 选择退出",
+            "Facebook 广告偏好",
+            "其他广告网络选择退出"
+          ]
+        }
+      },
+      "dataRetention": {
+        "title": "数据保留",
+        "content": "我们保留Cookie数据的时间取决于Cookie的类型和目的。会话Cookie在您关闭浏览器时立即删除，而持久Cookie可能保留几个月到几年，具体取决于其用途。"
+      },
+      "updates": {
+        "title": "政策更新",
+        "content": "我们可能会不时更新此Cookie政策。任何更改都将在此页面上发布，并在适当情况下通过其他方式通知您。我们建议您定期查看此政策以了解任何更新。"
+      },
+      "contact": {
+        "title": "联系我们",
+        "content": "如果您对此Cookie政策有任何疑问或需要更多信息，请通过以下方式联系我们：",
+        "email": "stormrobin50@gmail.com"
+      },
+      "consent": {
+        "content": "通过继续使用 RTVox，您同意我们按照此 Cookie 政策使用 Cookie。"
+      }
+    },
+    "login": {
+      "title": "登录",
+      "subtitle": "欢迎回来",
+      "description": "登录您的账户，继续您的ShipBase之旅。"
+    },
+    "signup": {
+      "title": "开始使用",
+      "subtitle": "创建您的账户",
+      "description": "加入数千名开发者，使用ShipBase构建出色的应用程序。"
+    },
+    "profile": {
+      "title": "用户信息 - ShipBase",
+      "subtitle": "查看和管理您的用户信息",
+      "description": "查看和管理您的账户信息",
+      "basicInfo": {
+        "title": "基本信息",
+        "description": "您的个人账户信息",
+        "emailLabel": "邮箱地址",
+        "registrationDate": "注册时间",
+        "unknown": "未知"
+      },
+      "accountStatus": {
+        "title": "账户状态",
+        "description": "您的账户安全状态",
+        "emailVerification": "邮箱验证",
+        "accountStatus": "账户状态",
+        "loginMethod": "登录方式",
+        "verified": "已验证",
+        "unverified": "未验证",
+        "normal": "正常",
+        "oauth": "OAuth",
+        "emailLogin": "邮箱登录"
+      },
+      "actions": {
+        "editProfile": "编辑资料",
+        "changePassword": "修改密码"
+      },
+      "noNameSet": "未设置姓名"
+    },
+    "membership": {
+      "title": "会员中心 - ShipBase",
+      "subtitle": "管理您的会员订阅和权益",
+      "description": "管理您的订阅计划和会员权益",
+      "currentPlan": {
+        "title": "当前计划",
+        "description": "您当前的订阅状态和使用情况",
+        "freeVersion": "免费版",
+        "paidVersion": "付费版"
+      },
+      "usage": {
+        "apiCalls": "API 调用",
+        "projectCount": "项目数量",
+        "supportLevel": "支持级别",
+        "remainingThisMonth": "本月剩余",
+        "maxLimit": "最大限制",
+        "responseTime": "响应时间",
+        "priority": "优先",
+        "standard": "标准"
+      },
+      "upgradePlan": {
+        "title": "升级您的计划",
+        "currentPlan": "当前计划",
+        "freeUse": "免费使用",
+        "upgradePlan": "升级计划"
+      },
+      "billingHistory": {
+        "title": "账单历史",
+        "description": "查看您的订阅和付款记录",
+        "noRecords": "暂无账单记录",
+        "upgradeMessage": "升级到付费计划后，您将看到详细的账单信息",
+        "table": {
+          "date": "日期",
+          "description": "描述",
+          "amount": "金额",
+          "status": "状态",
+          "action": "操作",
+          "view": "查看"
+        },
+        "status": {
+          "pending": "待支付",
+          "paid": "已支付",
+          "failed": "支付失败",
+          "cancelled": "已取消",
+          "refunded": "已退款"
+        }
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": "免费版",
+          "price": 0,
+          "period": "永久",
+          "description": "适合个人用户和小型项目",
+          "features": [
+            "每月 1,000 次 API 调用",
+            "最多 3 个项目",
+            "基础支持",
+            "标准模板库"
+          ],
+          "current": false
+        },
+        {
+          "id": "pro",
+          "name": "专业版",
+          "price": 29,
+          "period": "每月",
+          "description": "适合中小型团队",
+          "features": [
+            "每月 50,000 次 API 调用",
+            "无限项目",
+            "优先支持",
+            "高级模板库",
+            "高级分析",
+            "团队协作"
+          ],
+          "current": false
+        },
+        {
+          "id": "enterprise",
+          "name": "企业版",
+          "price": 99,
+          "period": "每月",
+          "description": "适合大型企业",
+          "features": [
+            "无限 API 调用",
+            "无限项目",
+            "24/7 专属支持",
+            "所有模板库",
+            "企业级分析",
+            "自定义集成",
+            "SLA 保证"
+          ],
+          "current": false
+        }
+      ]
+    },
+    "orders": {
+      "title": "订单中心",
+      "subtitle": "管理您的所有订单",
+      "description": "查看和管理您的订单历史记录",
+      "ordersList": {
+        "title": "订单列表",
+        "subtitle": "您的所有订单",
+        "noOrders": "暂无订单",
+        "loading": "加载中...",
+        "error": "加载订单失败",
+        "retry": "重试"
+      },
+      "orderCard": {
+        "orderNumber": "订单号",
+        "status": "状态",
+        "amount": "金额",
+        "product": "产品",
+        "createdAt": "创建时间",
+        "paidAt": "支付时间",
+        "actions": "操作",
+        "viewDetails": "查看详情",
+        "refreshStatus": "刷新状态"
+      },
+      "status": {
+        "pending": "待支付",
+        "paid": "已支付",
+        "failed": "支付失败",
+        "cancelled": "已取消",
+        "refunded": "已退款"
+      },
+      "filters": {
+        "title": "筛选和搜索",
+        "all": "全部",
+        "pending": "待支付",
+        "paid": "已支付",
+        "failed": "支付失败",
+        "cancelled": "已取消",
+        "refunded": "已退款"
+      },
+      "search": {
+        "placeholder": "搜索订单号或产品名称..."
+      },
+      "refresh": "刷新",
+      "pagination": {
+        "previous": "上一页",
+        "next": "下一页",
+        "showing": "显示",
+        "of": "共",
+        "results": "条结果"
+      },
+      "orderDetails": {
+        "title": "订单详情",
+        "subtitle": "查看订单的详细信息",
+        "orderInfo": {
+          "orderNumber": "订单号",
+          "status": "状态",
+          "createdAt": "创建时间",
+          "paidAt": "支付时间",
+          "cancelledAt": "取消时间",
+          "amount": "金额",
+          "currency": "货币",
+          "paymentProvider": "支付提供商",
+          "customerEmail": "客户邮箱"
+        },
+        "productInfo": {
+          "title": "产品信息",
+          "productName": "产品名称",
+          "productType": "产品类型",
+          "productId": "产品ID"
+        },
+        "paymentInfo": {
+          "title": "支付信息",
+          "provider": "支付提供商",
+          "requestId": "支付请求ID",
+          "sessionId": "支付会话ID"
+        },
+        "customerInfo": {
+          "title": "客户信息",
+          "email": "邮箱地址"
+        },
+        "orderItems": {
+          "title": "订单项",
+          "productName": "产品名称",
+          "description": "描述",
+          "unitPrice": "单价",
+          "quantity": "数量",
+          "totalPrice": "总价"
+        },
+        "actions": {
+          "back": "返回",
+          "refreshStatus": "刷新状态"
+        },
+        "status": {
+          "pending": "待支付",
+          "paid": "已支付",
+          "failed": "支付失败",
+          "cancelled": "已取消",
+          "refunded": "已退款"
+        },
+        "loading": "加载中...",
+        "error": "加载订单详情失败",
+        "retry": "重试",
+        "notFound": "订单未找到"
+      }
+    },
+    "dashboard": {
+      "title": "仪表板",
+      "subtitle": "概览",
+      "description": "快速访问您的账户信息和操作",
+      "welcomeMessage": "欢迎回来！",
+      "stats": {
+        "title": "统计概览",
+        "subtitle": "您的账户数据",
+        "cards": [
+          {
+            "title": "总订单",
+            "value": "0",
+            "change": "0% 与上月相比",
+            "trend": "neutral"
+          },
+          {
+            "title": "总收入",
+            "value": "¥0",
+            "change": "0% 与上月相比",
+            "trend": "neutral"
+          },
+          {
+            "title": "待处理订单",
+            "value": "0",
+            "change": "查看详情",
+            "trend": "neutral"
+          },
+          {
+            "title": "账户状态",
+            "value": "活跃",
+            "change": "正常使用",
+            "trend": "up"
+          }
+        ]
+      },
+      "recentActivity": {
+        "title": "最近活动",
+        "subtitle": "您的账户动态",
+        "noActivity": "暂无活动记录",
+        "activities": [
+          {
+            "action": "账户已创建",
+            "time": "刚刚",
+            "icon": "UserPlus"
+          }
+        ]
+      },
+      "quickActions": {
+        "title": "快速操作",
+        "subtitle": "常用功能入口",
+        "actions": [
+          {
+            "title": "创建订单",
+            "description": "立即创建新订单",
+            "icon": "ShoppingCart",
+            "href": "/pricing"
+          },
+          {
+            "title": "查看订单",
+            "description": "管理您的订单",
+            "icon": "Package",
+            "href": "/orders"
+          },
+          {
+            "title": "账户设置",
+            "description": "编辑个人信息",
+            "icon": "Settings",
+            "href": "/profile"
+          },
+          {
+            "title": "查看会员",
+            "description": "升级您的计划",
+            "icon": "Crown",
+            "href": "/membership"
+          }
+        ]
+      }
+    },
+    "blogs": {
+      "title": "博客",
+      "subtitle": "探索我们的最新文章",
+      "description": "阅读我们的技术博客和最新资讯",
+      "filters": {
+        "all": "全部",
+        "growthHacking": "增长黑客",
+        "marketing": "营销",
+        "nextjsTechniques": "Next.js 技巧"
+      },
+      "endOfPosts": "您已查看所有文章",
+      "readMore": "阅读更多",
+      "postedOn": "发布于"
+    },
+    "adminBlogs": {
+      "title": "博客管理",
+      "subtitle": "管理博客文章（仅管理员）",
+      "description": "创建、编辑和管理博客文章",
+      "list": {
+        "title": "博客列表",
+        "subtitle": "所有博客文章",
+        "noBlogs": "暂无博客文章",
+        "createNew": "创建新文章"
+      },
+      "table": {
+        "title": "标题",
+        "author": "作者",
+        "status": "状态",
+        "visibility": "可见性",
+        "featured": "置顶",
+        "createdAt": "创建时间",
+        "actions": "操作",
+        "edit": "编辑",
+        "delete": "删除"
+      },
+      "edit": {
+        "title": "编辑博客",
+        "subtitle": "编辑博客文章（仅管理员）",
+        "form": {
+          "language": "博客语言",
+          "title": "标题",
+          "slug": "Slug",
+          "description": "描述",
+          "tags": "标签",
+          "status": "状态",
+          "visibility": "可见性",
+          "featured": "置顶",
+          "featuredDescription": "将此文章置顶",
+          "generateSlug": "生成 slug",
+          "slugHelper": "自动从英文标题生成 slug。对于其他语言，请手动输入。",
+          "titleHelper": "推荐长度 60 个字符",
+          "descriptionHelper": "推荐长度 160 个字符"
+        },
+        "actions": {
+          "cancel": "取消",
+          "update": "更新博客",
+          "create": "创建博客"
+        },
+        "status": {
+          "draft": "草稿",
+          "published": "已发布"
+        },
+        "visibility": {
+          "public": "公开",
+          "private": "私有",
+          "subscribers": "订阅者"
+        }
+      }
+    }
+  }
+}

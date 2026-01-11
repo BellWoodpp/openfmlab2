@@ -1,0 +1,2170 @@
+{
+  "home": {
+    "badgeLabel": "2025🚀 Ship Now",
+    "heroTitle": "RTVox, Speak More.",
+    "heroDescription": "RTVox is an AI text-to-speech studio powered by Google voices. Paste a script, pick a voice, and generate natural audio in seconds.",
+    "ctaPrimary": "AI Text to Speech Now",
+    "ctaSecondary": "Read Document",
+    "watchDemo": "Watch Demo",
+    "viewDetails": "View Details",
+    "promotionText": "🎁 $100 off for the first 1000 customers",
+    "userCount": "from 250+ happy users",
+    "heroHighlightFidelity": "High Fidelity Audio",
+    "heroHighlightNoCard": "No Credit Card Required",
+    "heroHighlightManyVoices": "200+ voices to choose from",
+    "sampleVoicesTitle": "Sample Voices",
+    "sampleVoicesSubtitle": "Listen to the difference. Our AI captures every nuance, breath, and emotion.",
+    "sampleVoicesOriginalLabel": "ORIGINAL",
+    "sampleVoicesCloneLabel": "AI CLONE",
+    "sampleVoicesOriginalName": "Brian",
+    "sampleVoicesCloneName": "Brian (AI)",
+    "sampleOriginalAvatarText": "B",
+    "sampleCloneAvatarText": "AI",
+    "sampleVoicesPlayAriaLabel": "Play sample",
+    "sampleVoicesPrevAriaLabel": "Previous sample",
+    "sampleVoicesNextAriaLabel": "Next sample",
+    "sampleVoicesSets": [
+      {
+        "originalName": "Brian",
+        "cloneName": "Brian (AI)",
+        "originalAvatarText": "B",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Alice",
+        "cloneName": "Alice (AI)",
+        "originalAvatarText": "A",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Sophia",
+        "cloneName": "Sophia (AI)",
+        "originalAvatarText": "S",
+        "cloneAvatarText": "AI"
+      }
+    ],
+    "voiceCloningKicker": "AI VOICE CLONING",
+    "voiceCloningTitle": "AI Voice Cloning\nCreate Your Unique AI Voice in Seconds",
+    "voiceCloningDescription": "With instant voice cloning, recreate your and any of your favorite sounds in just a few seconds.",
+    "voiceCloningPrimaryCta": "AI Voice Cloning Now",
+    "voiceCloningSecondaryCta": "View Pricing Plans",
+    "voiceCloningHighlights": [
+      {
+        "title": "High-Quality Voice Synthesis",
+        "description": "Experience the next level of voice cloning technology that perfectly captures every detail of the original voice. Our advanced AI ensures your cloned voice maintains natural expressiveness, emotional depth, and personal speaking style."
+      },
+      {
+        "title": "Multi-Language Support",
+        "description": "Take your voice cloning global with support for 8 major languages. Whether it's English, Japanese, Korean, Chinese, French, German, Arabic, or Spanish, our AI voice cloning technology preserves the authentic accent and linguistic nuances of each language."
+      }
+    ],
+    "voiceCloningDemoOriginalLabel": "ORIGINAL",
+    "voiceCloningDemoCloneLabel": "CLONE",
+    "techStackTitle": "ShipBase is built on the shoulders of giants",
+    "techStackItems": [
+      {
+        "name": "Next.js",
+        "description": "React Full-stack Framework"
+      },
+      {
+        "name": "React",
+        "description": "User Interface Library"
+      },
+      {
+        "name": "TailwindCSS",
+        "description": "Utility-first CSS Framework"
+      },
+      {
+        "name": "Shadcn/UI",
+        "description": "Modern Component Library"
+      },
+      {
+        "name": "Vercel",
+        "description": "Deployment Platform"
+      }
+    ],
+    "featuresTitle": "What is ShipBase",
+    "featuresSubtitle": "ShipBase is a NextJS boilerplate for building AI SaaS startups. Built in a variety of templates and components.",
+    "features": [
+      {
+        "title": "Ready-to-use Templates",
+        "description": "Choose from dozens of production-ready AI SaaS templates to quickly start your project."
+      },
+      {
+        "title": "Infrastructure Setup",
+        "description": "Get instant access to scalable infrastructure with best practices built-in."
+      },
+      {
+        "title": "Quick Deployment",
+        "description": "Deploy your AI SaaS application to production in hours, not days."
+      }
+    ],
+    "benefitsTitle": "Why Choose ShipBase",
+    "benefitsSubtitle": "Get everything you need to launch your AI startup - from ready-to-use templates to technical support.",
+    "benefits": [
+      {
+        "title": "Complete Framework",
+        "description": "Built on Next.js with authentication, payments, and AI integration - everything works out of the box."
+      },
+      {
+        "title": "Rich Templates Library",
+        "description": "Choose from templates that fit your needs and start building quickly."
+      },
+      {
+        "title": "Technical Guidance",
+        "description": "Get professional technical support to help you get started quickly."
+      }
+    ],
+    "launchStepsTitle": "How to Create Audio with RTVox",
+    "launchStepsSubtitle": "Turn text into natural speech in four simple steps:",
+    "launchSteps": [
+      {
+        "step": "1",
+        "title": "Pick a Voice",
+        "description": "Browse voices by language and style, then choose the one that fits your content."
+      },
+      {
+        "step": "2",
+        "title": "Paste Your Script",
+        "description": "Paste or type your text. RTVox works great for voiceovers, podcasts, and reading."
+      },
+      {
+        "step": "3",
+        "title": "Tune the Style",
+        "description": "Adjust tone, speed, and volume to match the mood and pacing you want."
+      },
+      {
+        "step": "4",
+        "title": "Generate & Export",
+        "description": "Generate audio in seconds, then download or share it whenever you need."
+      }
+    ],
+    "keyFeaturesTitle": "Key Features of RTVox",
+    "keyFeaturesSubtitle": "Everything you need to turn text into natural speech—fast.",
+    "keyFeatures": [
+      {
+        "title": "High-Quality Voices",
+        "description": "Natural, clear audio for voiceovers, podcasts, narration, and scripts."
+      },
+      {
+        "title": "Multi-Language Support",
+        "description": "Generate speech in English, Chinese, Japanese, and more with consistent quality."
+      },
+      {
+        "title": "Style Controls",
+        "description": "Tune tone, speed, and volume to match the exact delivery you want."
+      },
+      {
+        "title": "Instant Preview",
+        "description": "Quickly preview voices and iterate before you generate your final audio."
+      },
+      {
+        "title": "Download & Share",
+        "description": "Export audio and share it with a link whenever you need."
+      },
+      {
+        "title": "Credits & History",
+        "description": "Track usage with transparent credits and keep a history of generated audio."
+      }
+    ],
+    "testimonialsTitle": "",
+    "testimonialsSubtitle": "",
+    "testimonials": [],
+    "productShowcaseTitle": "AI SaaS Startups built with ShipBase",
+    "productShowcaseSubtitle": "See amazing AI SaaS applications built with ShipBase",
+    "showcaseItems": [
+      {
+        "name": "Raphael AI",
+        "description": "Create stunning AI-generated images in seconds",
+        "image": "/api/placeholder/400/300",
+        "category": "AI Image Generation"
+      },
+      {
+        "name": "SiteSnapper",
+        "description": "Capture Any Website in One Click",
+        "image": "/api/placeholder/400/300",
+        "category": "Website Tools"
+      },
+      {
+        "name": "SEO Combine",
+        "description": "All SEO Tools Combined in One Place",
+        "image": "/api/placeholder/400/300",
+        "category": "SEO Tools"
+      },
+      {
+        "name": "TrendsBar",
+        "description": "Google Trends Analysis Tool",
+        "image": "/api/placeholder/400/300",
+        "category": "Data Analytics"
+      },
+      {
+        "name": "Deepseek Artifacts",
+        "description": "Create React Apps Using the World's Leading Open-Source Model",
+        "image": "/api/placeholder/400/300",
+        "category": "AI Development"
+      },
+      {
+        "name": "Rednote Club",
+        "description": "Share Your Life's Beautiful Moments in Rednote",
+        "image": "/api/placeholder/400/300",
+        "category": "Social Platform"
+      }
+    ],
+    "statsTitle": "People Love ShipBase",
+    "statsSubtitle": "for it's easy to use and fast to ship",
+    "stats": [
+      {
+        "number": "250+",
+        "label": "Customers",
+        "description": "Trust us"
+      },
+      {
+        "number": "30+",
+        "label": "Components",
+        "description": "Built in"
+      },
+      {
+        "number": "5",
+        "label": "Minutes",
+        "description": "Ship Fast in"
+      }
+    ],
+    "faqTitle": "Frequently Asked Questions About RTVox",
+    "faqSubtitle": "Have another question? Email us at support@rtvox.com.",
+    "faqs": [
+      {
+        "question": "What is RTVox and how does it work?",
+        "answer": "RTVox turns text into natural-sounding speech. Pick a voice, paste your script, adjust the style, and generate audio you can download or share."
+      },
+      {
+        "question": "Which languages and voices are supported?",
+        "answer": "RTVox supports multiple languages (including English, Chinese, and Japanese) and a growing set of high-quality voices. The available voices depend on the provider and your selected language."
+      },
+      {
+        "question": "How are credits calculated?",
+        "answer": "Credits are estimated from character count and the voice you choose. You’ll see an estimate before generating, and your balance updates after each generation."
+      },
+      {
+        "question": "What audio formats can I export?",
+        "answer": "You can export audio as MP3 or WAV (depending on the voice/provider and playback environment). Use Download to save the file locally."
+      },
+      {
+        "question": "Is my text private?",
+        "answer": "Your text is processed to generate audio and is not publicly accessible unless you choose to share it. Avoid submitting sensitive personal information."
+      },
+      {
+        "question": "Is there a text limit per generation?",
+        "answer": "Yes. To keep generation fast and reliable, each request has a character limit. If you have longer content, split it into multiple parts."
+      }
+    ],
+    "finalCtaTitle": "Generate your first voice with RTVox",
+    "finalCtaSubtitle": "Start from here—turn your text into natural speech in seconds.",
+    "finalCtaButton": "Try Text to Speech",
+    "finalCtaSecondary": "View Pricing"
+  },
+  "authPanel": {
+    "title": "Sign in to Shipbase",
+    "description": "Authenticate with Google, GitHub, or a Magic Link powered by Better Auth.",
+    "signedInAs": "Signed in as {name}",
+    "sessionLabel": "Session ID: {id}",
+    "signOut": "Sign out",
+    "googleButton": {
+      "default": "Sign in with Google",
+      "loading": "Redirecting to Google…"
+    },
+    "githubButton": {
+      "default": "Sign in with GitHub",
+      "loading": "Redirecting to GitHub…"
+    },
+    "magicLinkHeading": "Or send a magic link",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "magicLinkButton": {
+      "default": "Send login link",
+      "loading": "Sending…"
+    },
+    "messages": {
+      "emptyEmail": "Please enter an email address.",
+      "responseError": "Failed to send the email. Please try again.",
+      "requestError": "Something went wrong. Please try again later.",
+      "success": "Magic link sent. If an email service is not configured, check the server logs for the link."
+    },
+    "footer": [
+      {
+        "type": "text",
+        "value": "After sign-in Better Auth issues a session on the server and stores an HTTP-only cookie. Combine "
+      },
+      {
+        "type": "code",
+        "value": "authClient.useSession()"
+      },
+      {
+        "type": "text",
+        "value": " to access the current user in any client component."
+      }
+    ]
+  },
+  "header": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "docs": "Docs",
+    "login": "Login",
+    "signup": "Free Trial",
+    "languageSwitch": "Language",
+    "themeSwitch": "Theme",
+    "lightTheme": "Light",
+    "darkTheme": "Dark",
+    "systemTheme": "System",
+    "userMenu": {
+      "dashboard": "Dashboard",
+      "profile": "Profile",
+      "membership": "Membership",
+      "orders": "Orders",
+      "adminMenu": "Admin Panel",
+      "signOut": "Sign Out"
+    }
+  },
+  "footer": {
+    "description": "RTVox turns text into natural speech in seconds—perfect for voiceovers, podcasts, and everyday listening.",
+    "product": "Product",
+    "features": "Features",
+    "pricing": "Pricing",
+    "integrations": "Integrations",
+    "support": "Support",
+    "docs": "Documentation",
+    "helpCenter": "Help Center",
+    "contactUs": "Contact Us",
+    "serviceStatus": "Service Status",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "cookiePolicy": "Cookie Policy",
+    "copyright": "© 2026 RTVox. All rights reserved."
+  },
+  "pages": {
+    "features": {
+      "title": "Features",
+      "subtitle": "Text to speech that sounds real",
+      "description": "Generate natural speech with premium voices, tone controls, and fast exports—built for creators, teams, and everyday listening.",
+      "coreFeatures": {
+        "title": "Core Features",
+        "subtitle": "Everything you need to turn scripts into natural speech.",
+        "features": [
+          {
+            "icon": "Bot",
+            "title": "Natural Voices",
+            "description": "Choose from high-quality voices designed for voiceovers, narration, and podcasts.",
+            "highlights": [
+              "Clear & expressive",
+              "Instant preview",
+              "Consistent output"
+            ]
+          },
+          {
+            "icon": "Globe",
+            "title": "Multi-Language Support",
+            "description": "Generate speech in multiple languages with stable quality and natural pacing.",
+            "highlights": [
+              "English",
+              "Chinese",
+              "Japanese",
+              "More"
+            ]
+          },
+          {
+            "icon": "BarChart3",
+            "title": "Tone & Speed Controls",
+            "description": "Tune tone, speed, and volume to match the mood you want—then preview instantly.",
+            "highlights": [
+              "Tone presets",
+              "Speed",
+              "Volume",
+              "Quick iteration"
+            ]
+          },
+          {
+            "icon": "Rocket",
+            "title": "Fast Generation",
+            "description": "Turn text into audio in seconds, so you can iterate quickly and ship faster.",
+            "highlights": [
+              "Seconds to audio",
+              "Reliable output",
+              "Preview-first workflow"
+            ]
+          },
+          {
+            "icon": "Database",
+            "title": "Export & History",
+            "description": "Download and reuse your generated audio with a clear history and simple sharing.",
+            "highlights": [
+              "MP3 export",
+              "Share links",
+              "Generation history"
+            ]
+          },
+          {
+            "icon": "Shield",
+            "title": "Secure & Private",
+            "description": "Your content stays protected with secure transport and privacy-first defaults.",
+            "highlights": [
+              "Encrypted transport",
+              "Access control",
+              "You control your data"
+            ]
+          }
+        ]
+      },
+      "techStack": {
+        "title": "Voices & Output",
+        "subtitle": "Pick a voice, dial in the style, and export audio you can use anywhere.",
+        "technologies": [
+          {
+            "name": "English Voices",
+            "description": "Clean, natural voices for narration and scripts."
+          },
+          {
+            "name": "Chinese Voices",
+            "description": "Natural Mandarin voices for narration and everyday listening."
+          },
+          {
+            "name": "Japanese Voices",
+            "description": "Smooth, easy-to-understand voices with natural intonation."
+          },
+          {
+            "name": "Tone Presets",
+            "description": "Choose different delivery styles for different scenes."
+          },
+          {
+            "name": "Speed & Volume",
+            "description": "Adjust pacing and loudness to match your content."
+          },
+          {
+            "name": "Instant Preview",
+            "description": "Compare voices quickly before final generation."
+          },
+          {
+            "name": "MP3 Export",
+            "description": "Download audio you can drop into your workflow."
+          },
+          {
+            "name": "History",
+            "description": "Keep track of what you generated and reuse it anytime."
+          }
+        ]
+      },
+      "comparison": {
+        "title": "Why RTVox",
+        "subtitle": "Skip the re-recording loop and ship audio faster.",
+        "traditional": {
+          "title": "Traditional Recording",
+          "items": [
+            {
+              "text": "Requires a quiet room, mic, and multiple takes"
+            },
+            {
+              "text": "Time-consuming editing and re-recording"
+            },
+            {
+              "text": "Hard to iterate on tone and pacing"
+            },
+            {
+              "text": "Difficult to localize into multiple languages"
+            },
+            {
+              "text": "Inconsistent output across sessions"
+            }
+          ]
+        },
+        "shipbase": {
+          "title": "With RTVox",
+          "items": [
+            {
+              "text": "Pick a voice and generate speech in seconds"
+            },
+            {
+              "text": "Preview, tweak tone/speed, and iterate fast"
+            },
+            {
+              "text": "Create consistent audio for any script"
+            },
+            {
+              "text": "Generate in multiple languages when needed"
+            },
+            {
+              "text": "Export MP3 and reuse with history"
+            }
+          ]
+        }
+      },
+      "cta": {
+        "title": "Ready to generate speech?",
+        "subtitle": "Try RTVox text to speech now.",
+        "primaryButton": "Open Text to Speech",
+        "secondaryButton": "View Pricing"
+      }
+    },
+    "pricing": {
+      "title": "Pricing",
+      "subtitle": "Unlock premium voices when you need them",
+      "description": "Start free with Standard voices, then upgrade to access premium tiers like WaveNet, Neural2, Studio, and Chirp3-HD.",
+      "plansTitle": "Choose Your Plan",
+      "plansSubtitle": "Start with Standard voices, then unlock premium voice tiers for higher quality.",
+      "billingCycles": {
+        "one-time": {
+          "label": "One-time Payment",
+          "description": "Pay once, use forever"
+        },
+        "monthly": {
+          "label": "Monthly",
+          "description": "Flexible billing, cancel anytime"
+        },
+        "yearly": {
+          "label": "Yearly",
+          "description": "Save 20% with annual billing"
+        }
+      },
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "Forever",
+          "description": "Try RTVox with Standard voices and essential controls",
+          "features": [
+            "Standard voice tier",
+            "Tone/speed/volume basics",
+            "MP3 export & sharing",
+            "Generation history"
+          ],
+          "limitations": [
+            "Premium tiers require paid membership",
+            "Voice cloning is paid-only (when enabled)"
+          ],
+          "cta": "Get Started",
+          "popular": false
+        },
+        {
+          "name": "Professional",
+          "price": "$49",
+          "period": "One-time payment",
+          "description": "Unlock premium voice tiers for creators and teams",
+          "features": [
+            "Everything in Free",
+            "Premium tiers: WaveNet / Neural2 / Chirp3-HD / Studio",
+            "Commercial use",
+            "Priority email support"
+          ],
+          "limitations": [],
+          "cta": "Buy Now",
+          "popular": true
+        }
+      ],
+      "cta": {
+        "getStarted": "Currently using",
+        "buyNow": "Buy Now",
+        "contactSales": "Contact Sales",
+        "currentPlan": "Current Plan"
+      },
+      "features": {
+        "included": "Included Features",
+        "limitations": "Limitations"
+      },
+      "pricing": {
+        "free": "Free",
+        "popular": "Popular",
+        "discount": "Discount",
+        "save": "Save",
+        "perMonth": "per month",
+        "perYear": "per year",
+        "oneTime": "one-time",
+        "forever": "forever"
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqSubtitle": "Have more questions? We're happy to help.",
+      "faqs": [
+        {
+          "question": "What’s the difference between Free and paid plans?",
+          "answer": "Free supports Standard voices and core controls. Paid plans unlock premium voice tiers (WaveNet, Neural2, Studio, Chirp3-HD) and advanced access."
+        },
+        {
+          "question": "Which voices are premium?",
+          "answer": "WaveNet, Neural2, Studio, and Chirp3-HD are premium tiers. Standard voices are available on Free."
+        },
+        {
+          "question": "Do you offer refunds?",
+          "answer": "If you have billing issues, contact support and we’ll help you resolve them as quickly as possible."
+        },
+        {
+          "question": "Can I use the generated audio commercially?",
+          "answer": "Paid plans are designed for commercial use. Always ensure your content complies with applicable laws and third‑party rights."
+        },
+        {
+          "question": "Does RTVox support multiple languages?",
+          "answer": "Yes. RTVox supports multiple languages and lets you preview voices quickly before generating your final audio."
+        },
+        {
+          "question": "How do I upgrade?",
+          "answer": "Choose a paid plan on this page and complete checkout. Premium voice tiers will be available for your account after payment."
+        }
+      ]
+    },
+    "docs": {
+      "title": "Docs",
+      "subtitle": "RTVox + Google Text-to-Speech",
+      "description": "Learn how RTVox turns text into natural speech using Google Cloud Text-to-Speech—voices, tiers, formats, and best practices.",
+      "quickStart": {
+        "title": "Quick Start",
+        "subtitle": "Generate your first audio in minutes",
+        "steps": [
+          {
+            "step": "1",
+            "title": "Open Text to Speech",
+            "description": "Go to RTVox Text to Speech and choose a language + voice.",
+            "code": "Open: /podcast-mvp\\nPick a language\\nPick a voice"
+          },
+          {
+            "step": "2",
+            "title": "Paste Your Script",
+            "description": "Paste your text. RTVox works well for voiceovers, podcasts, and narration.",
+            "code": "Paste your script into the editor\\nPreview voices before generating"
+          },
+          {
+            "step": "3",
+            "title": "Tune the Style",
+            "description": "Adjust tone, speed, and volume to match the delivery you want.",
+            "code": "Tone: serious (or neutral)\\nSpeed: 1.0\\nVolume: 0 dB"
+          },
+          {
+            "step": "4",
+            "title": "Generate & Export",
+            "description": "Generate the audio and download/share it.",
+            "code": "Click: Generate\\nDownload MP3\\nOr share a link"
+          }
+        ]
+      },
+      "navigation": {
+        "title": "Guides",
+        "subtitle": "Key topics for getting the best results with RTVox",
+        "sections": [
+          {
+            "title": "Getting Started",
+            "description": "Start generating speech from text",
+            "icon": "Rocket",
+            "links": [
+              {
+                "name": "Open Text to Speech",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "View Pricing",
+                "href": "/pricing"
+              },
+              {
+                "name": "Help Center",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "Voices & Languages",
+            "description": "Pick the right voice tier and language",
+            "icon": "Globe",
+            "links": [
+              {
+                "name": "Browse voices (in-app)",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "Google voice catalog (reference)",
+                "href": "https://cloud.google.com/text-to-speech/docs/voices"
+              },
+              {
+                "name": "Supported languages (reference)",
+                "href": "https://cloud.google.com/text-to-speech/docs/voices"
+              },
+              {
+                "name": "Voice tiers: Standard/WaveNet/Neural2/Studio/Chirp3-HD",
+                "href": "/pricing"
+              }
+            ]
+          },
+          {
+            "title": "Audio Output",
+            "description": "Export formats and audio quality tips",
+            "icon": "Database",
+            "links": [
+              {
+                "name": "Export MP3",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "Audio formats (Google reference)",
+                "href": "https://cloud.google.com/text-to-speech/docs"
+              },
+              {
+                "name": "Long scripts: split and preview",
+                "href": "/help"
+              },
+              {
+                "name": "Share links & history",
+                "href": "/podcast-mvp"
+              }
+            ]
+          },
+          {
+            "title": "Tone & SSML",
+            "description": "Control delivery with tone and speech markup",
+            "icon": "Code",
+            "links": [
+              {
+                "name": "Tone presets",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "How tones work (SSML)",
+                "href": "https://cloud.google.com/text-to-speech/docs/ssml"
+              },
+              {
+                "name": "Speed & volume controls",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "Best practices",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "Billing & Limits",
+            "description": "Understand tiers, characters, and usage",
+            "icon": "CreditCard",
+            "links": [
+              {
+                "name": "Pricing & plans",
+                "href": "/pricing"
+              },
+              {
+                "name": "Google pricing (reference)",
+                "href": "https://cloud.google.com/text-to-speech/pricing"
+              },
+              {
+                "name": "Why premium tiers require membership",
+                "href": "/pricing"
+              },
+              {
+                "name": "Usage troubleshooting",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "Troubleshooting",
+            "description": "Common issues and solutions",
+            "icon": "Zap",
+            "links": [
+              {
+                "name": "Help Center",
+                "href": "/help"
+              },
+              {
+                "name": "Contact support",
+                "href": "/contact"
+              },
+              {
+                "name": "Billing issues",
+                "href": "/pricing"
+              },
+              {
+                "name": "Google Text-to-Speech docs (reference)",
+                "href": "https://cloud.google.com/text-to-speech/docs"
+              }
+            ]
+          }
+        ]
+      },
+      "support": {
+        "title": "Need Help?",
+        "subtitle": "We’re here to help you get great audio",
+        "description": "Check the Help Center for common questions, or contact us for support.",
+        "discordButton": "Contact Support",
+        "faqButton": "Open Help Center"
+      }
+    },
+    "integrations": {
+      "title": "Integrations",
+      "subtitle": "Connect with your favorite tools",
+      "description": "Seamlessly integrate RTVox with your existing workflow and third-party services.",
+      "categories": [
+        {
+          "name": "Authentication & Security",
+          "description": "Secure and reliable user authentication solutions",
+          "icon": "Shield",
+          "integrations": [
+            {
+              "name": "Google OAuth",
+              "description": "Quick login with Google accounts",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "One-click login",
+                "User info sync",
+                "Secure & reliable"
+              ],
+              "documentation": "/docs/auth/google"
+            },
+            {
+              "name": "GitHub OAuth",
+              "description": "Developer-friendly GitHub login",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Developer auth",
+                "Repository access",
+                "Team collaboration"
+              ],
+              "documentation": "/docs/auth/github"
+            },
+            {
+              "name": "Magic Link",
+              "description": "Passwordless login experience",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Email verification",
+                "Passwordless login",
+                "Secure & convenient"
+              ],
+              "documentation": "/docs/auth/magic-link"
+            }
+          ]
+        },
+        {
+          "name": "Payments & Billing",
+          "description": "Complete payment and subscription management solutions",
+          "icon": "CreditCard",
+          "integrations": [
+            {
+              "name": "Stripe",
+              "description": "Global leading payment processing platform",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Subscription management",
+                "One-time payments",
+                "Invoice system",
+                "Webhook support"
+              ],
+              "documentation": "/docs/payments/stripe"
+            },
+            {
+              "name": "PayPal",
+              "description": "Trusted payment method by global users",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "PayPal payments",
+                "Subscription management",
+                "Refund processing"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Database & Storage",
+          "description": "Reliable data storage and management services",
+          "icon": "Database",
+          "integrations": [
+            {
+              "name": "Supabase",
+              "description": "Open-source Firebase alternative",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "PostgreSQL database",
+                "Real-time subscriptions",
+                "File storage",
+                "Row Level Security"
+              ],
+              "documentation": "/docs/database/supabase"
+            },
+            {
+              "name": "PlanetScale",
+              "description": "Serverless MySQL database",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Serverless architecture",
+                "Branch management",
+                "Auto-scaling"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AI & Machine Learning",
+          "description": "Powerful AI service integrations",
+          "icon": "Bot",
+          "integrations": [
+            {
+              "name": "OpenAI",
+              "description": "Leading AI language model service",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "GPT models",
+                "Embeddings",
+                "Image generation",
+                "API management"
+              ],
+              "documentation": "/docs/ai/openai"
+            },
+            {
+              "name": "Anthropic",
+              "description": "Claude AI model service",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Claude models",
+                "Long text processing",
+                "Safe conversations"
+              ],
+              "documentation": "/docs/ai/anthropic"
+            },
+            {
+              "name": "Hugging Face",
+              "description": "Open-source AI model platform",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Open-source models",
+                "Model hosting",
+                "Inference API"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Analytics & Monitoring",
+          "description": "Deep insights into user behavior and system performance",
+          "icon": "BarChart3",
+          "integrations": [
+            {
+              "name": "Google Analytics",
+              "description": "Comprehensive website analytics tool",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "User behavior analysis",
+                "Conversion tracking",
+                "Real-time reports",
+                "Custom events"
+              ],
+              "documentation": "/docs/analytics/google"
+            },
+            {
+              "name": "Mixpanel",
+              "description": "Product analytics platform",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "Event tracking",
+                "User profiles",
+                "Funnel analysis"
+              ]
+            },
+            {
+              "name": "Sentry",
+              "description": "Error monitoring and performance tracking",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Error monitoring",
+                "Performance tracking",
+                "Release tracking"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Communication & Notifications",
+          "description": "Multi-channel user communication solutions",
+          "icon": "Mail",
+          "integrations": [
+            {
+              "name": "SendGrid",
+              "description": "Reliable email delivery service",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Email sending",
+                "Template management",
+                "Delivery stats",
+                "Webhook support"
+              ],
+              "documentation": "/docs/email/sendgrid"
+            },
+            {
+              "name": "Twilio",
+              "description": "Global communication platform",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "SMS sending",
+                "Voice calls",
+                "Video calls"
+              ]
+            },
+            {
+              "name": "Slack",
+              "description": "Team collaboration and notifications",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Message sending",
+                "Channel integration",
+                "Workflow automation"
+              ]
+            }
+          ]
+        }
+      ],
+      "popularIntegrations": {
+        "title": "Popular Integrations",
+        "subtitle": "Most loved integration services by developers",
+        "items": [
+          {
+            "name": "Stripe",
+            "description": "Global leading payment processing platform",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "Subscription management",
+              "One-time payments",
+              "Invoice system"
+            ]
+          },
+          {
+            "name": "OpenAI",
+            "description": "Leading AI language model service",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "GPT models",
+              "Embeddings",
+              "Image generation"
+            ]
+          },
+          {
+            "name": "Supabase",
+            "description": "Open-source Firebase alternative",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "PostgreSQL",
+              "Real-time subscriptions",
+              "File storage"
+            ]
+          },
+          {
+            "name": "Google Analytics",
+            "description": "Comprehensive website analytics tool",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "User analytics",
+              "Conversion tracking",
+              "Real-time reports"
+            ]
+          }
+        ]
+      },
+      "gettingStarted": {
+        "title": "Getting Started",
+        "subtitle": "Integrate the services you need in just a few steps",
+        "steps": [
+          {
+            "step": "1",
+            "title": "Choose Integration Service",
+            "description": "Browse our integration catalog and select the service you need",
+            "code": "# View available integrations\\nnpm run list-integrations"
+          },
+          {
+            "step": "2",
+            "title": "Configure Environment Variables",
+            "description": "Add necessary API keys and configuration",
+            "code": "# Configure environment variables\\ncp .env.example .env.local\\n# Edit .env.local file"
+          },
+          {
+            "step": "3",
+            "title": "Install Integration Package",
+            "description": "Install the corresponding integration package and dependencies",
+            "code": "# Install integration package\\npnpm add @rtvox/integrations-stripe"
+          },
+          {
+            "step": "4",
+            "title": "Initialize Integration",
+            "description": "Initialize the integration service in your application",
+            "code": "# Initialize integration\\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\\nconst stripe = new StripeIntegration()"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to Start Integrating?",
+        "subtitle": "Start using RTVox's powerful integration features right away",
+        "primaryButton": "View Documentation",
+        "secondaryButton": "Contact Support"
+      }
+    },
+    "help": {
+      "title": "Help Center",
+      "subtitle": "Support for RTVox text to speech",
+      "description": "Find answers about voices, tiers, tone controls, exports, and billing. RTVox is powered by Google Cloud Text-to-Speech.",
+      "searchPlaceholder": "Search help articles...",
+      "popularArticles": {
+        "title": "Popular Articles",
+        "subtitle": "Most viewed help articles",
+        "articles": [
+          {
+            "title": "Generate your first audio",
+            "description": "Pick a language and voice, paste a script, and generate natural speech in seconds.",
+            "href": "/podcast-mvp",
+            "tags": [
+              "Getting Started",
+              "Generate",
+              "Preview"
+            ]
+          },
+          {
+            "title": "Choosing the right voice tier",
+            "description": "Understand Standard vs premium tiers like WaveNet, Neural2, Studio, and Chirp3-HD.",
+            "href": "/pricing",
+            "tags": [
+              "Voices",
+              "Tiers",
+              "Pricing"
+            ]
+          },
+          {
+            "title": "Tone, speed, and volume controls",
+            "description": "Use tone presets and fine‑tune delivery for voiceovers and narration.",
+            "href": "/podcast-mvp",
+            "tags": [
+              "Tone",
+              "Controls",
+              "Workflow"
+            ]
+          },
+          {
+            "title": "SSML basics (Google reference)",
+            "description": "Learn how Speech Synthesis Markup Language affects speaking style and pronunciation.",
+            "href": "https://cloud.google.com/text-to-speech/docs/ssml",
+            "tags": [
+              "SSML",
+              "Google",
+              "Advanced"
+            ]
+          },
+          {
+            "title": "Audio formats & quality",
+            "description": "Choose output formats like MP3 and learn best practices for clear speech.",
+            "href": "https://cloud.google.com/text-to-speech/docs",
+            "tags": [
+              "MP3",
+              "Audio",
+              "Quality"
+            ]
+          },
+          {
+            "title": "Premium required: why you may see limits",
+            "description": "Premium voice tiers require membership. Learn what’s included and how to upgrade.",
+            "href": "/pricing",
+            "tags": [
+              "Premium",
+              "Membership",
+              "Limits"
+            ]
+          }
+        ]
+      },
+      "categoriesTitle": "Help Categories",
+      "categoriesSubtitle": "Browse help articles by category",
+      "categories": [
+        {
+          "title": "Getting Started",
+          "description": "From text to audio in a simple flow",
+          "icon": "Rocket",
+          "articles": [
+            {
+              "title": "Open Text to Speech",
+              "description": "Start generating speech from text.",
+              "href": "/podcast-mvp",
+              "tags": [
+                "Start",
+                "Generate",
+                "Voices"
+              ]
+            },
+            {
+              "title": "Export & share",
+              "description": "Download MP3 and reuse results from your history.",
+              "href": "/podcast-mvp",
+              "tags": [
+                "MP3",
+                "Share",
+                "History"
+              ]
+            },
+            {
+              "title": "Trouble generating?",
+              "description": "Common reasons generation fails and how to fix them.",
+              "href": "/help",
+              "tags": [
+                "Errors",
+                "Limits",
+                "Tips"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Voices & Languages",
+          "description": "Choose voices and understand tiers",
+          "icon": "Globe",
+          "articles": [
+            {
+              "title": "Google voice catalog (reference)",
+              "description": "Official list of voices and language variants.",
+              "href": "https://cloud.google.com/text-to-speech/docs/voices",
+              "tags": [
+                "Voices",
+                "Languages",
+                "Google"
+              ]
+            },
+            {
+              "title": "Premium tiers explained",
+              "description": "WaveNet, Neural2, Studio, and Chirp3-HD vs Standard.",
+              "href": "/pricing",
+              "tags": [
+                "Tiers",
+                "Pricing",
+                "Premium"
+              ]
+            },
+            {
+              "title": "Language selection in RTVox",
+              "description": "How language affects available voices and pronunciation.",
+              "href": "/podcast-mvp",
+              "tags": [
+                "Language",
+                "Pronunciation",
+                "Voices"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tone & SSML",
+          "description": "Control delivery and speaking style",
+          "icon": "Code",
+          "articles": [
+            {
+              "title": "Tone presets",
+              "description": "Pick a tone for serious, cheerful, excited, and more.",
+              "href": "/podcast-mvp",
+              "tags": [
+                "Tone",
+                "Style",
+                "Preview"
+              ]
+            },
+            {
+              "title": "SSML reference",
+              "description": "How SSML works in Google Text-to-Speech.",
+              "href": "https://cloud.google.com/text-to-speech/docs/ssml",
+              "tags": [
+                "SSML",
+                "Google",
+                "Reference"
+              ]
+            },
+            {
+              "title": "Speed & volume tips",
+              "description": "Make speech clearer with pacing and volume adjustments.",
+              "href": "/podcast-mvp",
+              "tags": [
+                "Speed",
+                "Volume",
+                "Clarity"
+              ]
+            },
+            {
+              "title": "Billing tiers & characters",
+              "description": "How character counts relate to pricing tiers.",
+              "href": "https://cloud.google.com/text-to-speech/pricing",
+              "tags": [
+                "Pricing",
+                "Characters",
+                "Google"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Troubleshooting",
+          "description": "Fix common problems quickly",
+          "icon": "Zap",
+          "articles": [
+            {
+              "title": "Premium required errors",
+              "description": "Why some voices require a paid plan and how to upgrade.",
+              "href": "/pricing",
+              "tags": [
+                "Premium",
+                "Tiers",
+                "Fix"
+              ]
+            },
+            {
+              "title": "Voice sounds different than expected",
+              "description": "Tips for choosing the right voice and tone.",
+              "href": "/podcast-mvp",
+              "tags": [
+                "Voices",
+                "Tone",
+                "Preview"
+              ]
+            },
+            {
+              "title": "Can’t download or share audio",
+              "description": "Check your generation history and export options.",
+              "href": "/podcast-mvp",
+              "tags": [
+                "Download",
+                "Share",
+                "History"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "subtitle": "Quickly find the answers you need",
+        "faqs": [
+          {
+            "question": "What powers RTVox?",
+            "answer": "RTVox uses Google Cloud Text-to-Speech to generate natural‑sounding speech from text."
+          },
+          {
+            "question": "Which voice tiers are premium?",
+            "answer": "WaveNet, Neural2, Studio, and Chirp3‑HD are premium tiers. Standard voices are available on Free."
+          },
+          {
+            "question": "Does RTVox support multiple languages?",
+            "answer": "Yes. You can generate speech in multiple languages and preview voices before generating."
+          },
+          {
+            "question": "Can I control speaking style?",
+            "answer": "Yes. RTVox supports tone presets and lets you adjust speed and volume for better delivery."
+          },
+          {
+            "question": "What audio formats does RTVox export?",
+            "answer": "RTVox generates MP3 for easy sharing and editing."
+          },
+          {
+            "question": "How can I get technical support?",
+            "answer": "Use the Contact page to reach support, or review the Docs for product details."
+          }
+        ]
+      },
+      "contact": {
+        "title": "Need More Help?",
+        "subtitle": "Contact our support team",
+        "description": "If you can't find an answer, contact support or review the docs for detailed guidance.",
+        "emailButton": "Contact Support",
+        "discordButton": "Open Docs"
+      }
+    },
+    "contact": {
+      "title": "Contact RTVox",
+      "subtitle": "Talk to our team about Text-to-Speech",
+      "description": "Questions about the RTVox TTS API, voices, pricing, or partnerships? Email us and we’ll get back as quickly as possible.",
+      "contactMethodsTitle": "Ways to reach us",
+      "contactMethodsSubtitle": "Pick the channel that matches your request.",
+      "teamTitle": "Who you’ll reach",
+      "teamSubtitle": "We route every message to the right person.",
+      "responseTimeTitle": "Typical response times",
+      "responseTimeSubtitle": "Mon–Fri (US time zones). Most requests are answered within 1–2 business days.",
+      "contactMethods": [
+        {
+          "icon": "Zap",
+          "title": "Support & technical questions",
+          "description": "API usage, integration help, and troubleshooting.",
+          "action": "Email support",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Support"
+        },
+        {
+          "icon": "Rocket",
+          "title": "Sales & pricing",
+          "description": "Usage-based pricing, volume discounts, and enterprise needs.",
+          "action": "Contact sales",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Sales"
+        },
+        {
+          "icon": "Users",
+          "title": "Partnerships",
+          "description": "Creators, studios, and product partnerships.",
+          "action": "Reach out",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Partnership"
+        },
+        {
+          "icon": "Shield",
+          "title": "Security",
+          "description": "Report a vulnerability or a security concern.",
+          "action": "Report security",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+        }
+      ],
+      "team": [
+        {
+          "name": "Support",
+          "email": "stormrobin50@gmail.com",
+          "description": "Integration help and product questions"
+        },
+        {
+          "name": "Sales",
+          "email": "stormrobin50@gmail.com",
+          "description": "Pricing, enterprise, and volume requests"
+        },
+        {
+          "name": "Partnerships",
+          "email": "stormrobin50@gmail.com",
+          "description": "Partnership proposals and media inquiries"
+        }
+      ],
+      "responseTimes": [
+        {
+          "time": "Within 1 business day",
+          "title": "Email",
+          "description": "Support, sales, and partnership requests."
+        },
+        {
+          "time": "Within 2 business days",
+          "title": "Enterprise",
+          "description": "Complex requirements and custom voice discussions."
+        },
+        {
+          "time": "Within 72 hours",
+          "title": "Security",
+          "description": "Acknowledgement and triage of security reports."
+        }
+      ]
+    },
+    "status": {
+      "title": "Status",
+      "subtitle": "Current service health",
+      "description": "Live status for the RTVox platform and Text-to-Speech APIs.",
+      "overview": {
+        "title": "System Overview",
+        "subtitle": "Real-time monitoring of RTVox services",
+        "allSystemsOperational": "All Systems Operational",
+        "lastUpdated": "Last updated"
+      },
+      "services": {
+        "title": "Services",
+        "subtitle": "Current status of RTVox services",
+        "api": {
+          "name": "TTS API",
+          "description": "Text-to-Speech generation and voice metadata"
+        },
+        "auth": {
+          "name": "Console & Authentication",
+          "description": "Sign-in and account access"
+        },
+        "payments": {
+          "name": "Billing",
+          "description": "Subscriptions, invoices, and payment processing"
+        },
+        "database": {
+          "name": "Storage",
+          "description": "Project data and generated audio storage"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "Audio delivery and static assets"
+        },
+        "monitoring": {
+          "name": "Monitoring",
+          "description": "Metrics, alerting, and incident detection"
+        },
+        "statusOperational": "Operational",
+        "statusDegraded": "Degraded Performance",
+        "statusOutage": "Service Outage",
+        "uptime": "Uptime",
+        "lastIncident": "Last Incident",
+        "none": "None"
+      },
+      "subscribe": {
+        "title": "Get status updates",
+        "subtitle": "Get notified by email or reach support",
+        "emailSubscribe": "Email updates",
+        "rssSubscribe": "Contact support",
+        "description": "Subscribe by email for incident notifications, or contact support for urgent issues."
+      }
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "subtitle": "How we handle your data",
+      "description": "Learn how RTXox collects, uses, and protects information for our text-to-speech service.",
+      "lastUpdated": "Last updated: January 11, 2026",
+      "introduction": {
+        "title": "Introduction",
+        "content": "Welcome to RTXox, an AI text-to-speech (TTS) service. This Privacy Policy explains how we collect, use, and protect information when you use RTXox."
+      },
+      "informationCollection": {
+        "title": "Information Collection and Use",
+        "subtitle": "We collect the following types of data to operate RTXox and provide text-to-speech:",
+        "accountInfo": {
+          "title": "Account Information",
+          "whatWeCollect": "Your email address, name (if provided), authentication details, and account preferences.",
+          "purpose": "To create and manage your account, provide customer support, and secure access to RTXox."
+        },
+        "usageDetails": {
+          "title": "Text-to-Speech Usage Data",
+          "whatWeCollect": "Text you submit for synthesis, selected voices and settings, character counts, timestamps, and basic error/diagnostic logs.",
+          "purpose": "To generate audio, display usage and quotas, troubleshoot issues, and improve RTXox."
+        },
+        "deviceInfo": {
+          "title": "Device Information",
+          "whatWeCollect": "Device identifiers and technical data such as device type, operating system, browser type, and IP address.",
+          "purpose": "To keep RTXox reliable and secure, and to ensure compatibility across devices."
+        },
+        "cookies": {
+          "title": "Cookies",
+          "whatWeCollect": "Small data files stored on your device to keep you signed in and remember preferences (such as language).",
+          "purpose": "To enable core functionality, improve user experience, and personalize settings."
+        },
+        "paymentInfo": {
+          "title": "Payment and Billing Information",
+          "whatWeCollect": "Billing contact details and transaction metadata. Payment details (such as full card numbers) are processed by our payment providers and are not stored on our servers.",
+          "purpose": "To process payments, manage subscriptions/credits, and help prevent fraud."
+        }
+      },
+      "dataStorage": {
+        "title": "Data Storage and Security",
+        "content": "We take the security of your information seriously. We use reasonable administrative, technical, and physical safeguards such as encryption in transit and access controls. If you generate audio, we may store generated audio and related metadata to provide downloads and generation history. Retention depends on your settings, plan, and legal obligations. No method of transmission or storage is 100% secure, and we cannot guarantee absolute security."
+      },
+      "informationSharing": {
+        "title": "Information Sharing and Disclosure",
+        "content": "We do not sell, trade, or otherwise transfer your personal information to outside parties, except in the following circumstances:",
+        "circumstances": [
+          "To generate speech: we may share your submitted text and generation settings with third-party text-to-speech providers acting as our service providers.",
+          "To provide the service: with infrastructure, storage, and analytics providers who help us operate RTXox under appropriate safeguards.",
+          "To process payments: with payment processors to handle billing and fraud prevention.",
+          "To comply with legal obligations or respond to lawful requests from public authorities.",
+          "To protect our rights, property, or safety, or that of our users or others."
+        ]
+      },
+      "policyChanges": {
+        "title": "Changes to This Policy",
+        "content": "We may update this privacy policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the effective date at the top of this policy. You are advised to review this privacy policy periodically for any changes. Changes to this privacy policy are effective when they are posted on this page."
+      },
+      "contactUs": {
+        "title": "Contact Us",
+        "content": "If you have any questions or concerns about this privacy policy or our data practices, please contact us at:",
+        "copyrightOwner": "Copyright Owner: rtxox.com",
+        "email": "Email: support@rtxox.com"
+      },
+      "consent": {
+        "content": "By using RTXox, you consent to this Privacy Policy and agree to its terms. Thank you for trusting us with your information."
+      }
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "subtitle": "Terms for using RTVox",
+      "description": "These Terms govern your access to and use of RTVox and our Text-to-Speech services.",
+      "lastUpdated": "Last updated: January 1, 2024",
+      "introduction": {
+        "title": "Introduction and Acceptance of Terms",
+        "content": "Welcome to **RTVox**. These Terms of Service (\"Terms\") govern your access to and use of the RTVox website, applications, and Text-to-Speech (\"TTS\") APIs (collectively, the \"Service\"). By accessing or using the Service, you agree to these Terms. If you do not agree, do not use the Service."
+      },
+      "serviceUse": {
+        "title": "Use of the Service",
+        "content": "RTVox provides tools to generate speech from text, manage projects, and access TTS features via API. You agree to use the Service in compliance with applicable laws and regulations, and you are responsible for all content you submit (including text prompts) and any audio you generate or distribute."
+      },
+      "userAccounts": {
+        "title": "User Accounts and Registration",
+        "content": "To access certain features of the service, you need to create an account. You must provide accurate and complete information during the registration process. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You agree to notify us immediately of any unauthorized use of your account or any other breach of security."
+      },
+      "intellectualProperty": {
+        "title": "Content and Intellectual Property Rights",
+        "content": "The Service (including our software, website, APIs, voice catalog, and documentation) is owned by RTVox or its licensors and is protected by intellectual property laws.",
+        "points": [
+          "You retain any rights you have in the text you submit to the Service. Subject to these Terms, you may use the audio output you generate.",
+          "You must not use the Service in a way that infringes the rights of others (including copyright, trademark, privacy, or publicity rights). Some voices or features may be subject to additional restrictions from third-party licensors."
+        ]
+      },
+      "prohibitedActivities": {
+        "title": "Prohibited Activities",
+        "content": "You agree not to engage in any of the following prohibited activities while using RTVox:",
+        "activities": [
+          "Using the Service for illegal, harmful, deceptive, or abusive purposes",
+          "Impersonation, voice fraud, or generating audio intended to mislead others (including scams or deepfakes without consent)",
+          "Violating intellectual property, privacy, or publicity rights of others",
+          "Attempting to bypass rate limits, security controls, or access restrictions",
+          "Reverse engineering, scraping, or interfering with the stability or performance of the Service"
+        ]
+      },
+      "privacyData": {
+        "title": "Privacy and Data Collection",
+        "content": "RTVox may collect the following types of data to operate and improve the Service:",
+        "dataTypes": [
+          "Account information: details you provide when creating an account",
+          "Usage data: API usage metrics and feature interaction data",
+          "Content data: text you submit and audio you generate (as needed to provide the Service)",
+          "Device and log data: information about your device and access logs",
+          "Billing data: information required to process payments (if applicable)"
+        ],
+        "privacyPolicy": "For more details on data collection practices, please refer to our separate Privacy Policy."
+      },
+      "pricingPayments": {
+        "title": "Pricing and Payments",
+        "points": [
+          "Plans and pricing (including usage-based billing) may change from time to time with notice where required",
+          "All fees are non-refundable except where required by law or explicitly stated otherwise",
+          "You are responsible for all charges incurred under your account, including applicable taxes",
+          "Failure to pay may result in suspension or termination of access to the Service"
+        ]
+      },
+      "termination": {
+        "title": "Termination",
+        "content": "We reserve the right to terminate or suspend your access to the service at our sole discretion, without notice, for conduct that we believe violates these Terms or is harmful to other users of the service, us, or third parties."
+      },
+      "warranties": {
+        "title": "Disclaimer of Warranties",
+        "content": "The service is provided on an as is and  as available basis. We make no warranties or representations about the accuracy, reliability, or availability of the service and disclaim all warranties to the fullest extent permitted by law."
+      },
+      "liability": {
+        "title": "Limitation of Liability",
+        "content": "To the fullest extent permitted by law, RTVox will not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of (or inability to use) the Service."
+      },
+      "indemnification": {
+        "title": "Indemnification",
+        "content": "You agree to indemnify and hold harmless RTVox and its affiliates, officers, directors, employees, and agents from any claims, damages, losses, liabilities, and expenses (including attorneys' fees) arising from your use of the Service or violation of these Terms."
+      },
+      "governingLaw": {
+        "title": "Governing Law and Dispute Resolution",
+        "content": "These Terms are governed by the laws of the jurisdiction in which RTVox operates, without regard to conflict of law principles. Any disputes will be resolved in accordance with applicable law."
+      },
+      "changes": {
+        "title": "Changes to These Terms",
+        "content": "We reserve the right to update or modify these Terms at any time. Changes will be effective immediately upon posting on our website. Your continued use of the service after any changes signifies your acceptance of the new terms."
+      },
+      "contact": {
+        "title": "Contact Information",
+        "content": "If you have any questions about these Terms, please contact us at stormrobin50@gmail.com."
+      },
+      "acknowledgment": {
+        "content": "By using RTVox, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service."
+      }
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "subtitle": "How RTVox uses cookies",
+      "description": "Learn how RTVox uses cookies and similar technologies to keep the service reliable and improve your experience.",
+      "lastUpdated": "Last updated: January 1, 2024",
+      "introduction": {
+        "title": "What are Cookies",
+        "content": "Cookies are small text files that are stored on your device when you visit a website. They are widely used to make websites work more efficiently and to provide information to website owners."
+      },
+      "howWeUseCookies": {
+        "title": "How We Use Cookies",
+        "subtitle": "We use cookies to improve your browsing experience, analyze website traffic, and personalize content and advertisements.",
+        "essential": {
+          "title": "Essential Cookies",
+          "description": "These cookies are necessary for the website to function properly and cannot be switched off. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms.",
+          "examples": [
+            "Keep you logged in",
+            "Remember your language preferences",
+            "Ensure website security"
+          ]
+        },
+        "analytics": {
+          "title": "Analytics Cookies",
+          "description": "These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously.",
+          "examples": [
+            "Google Analytics - Website usage analysis",
+            "Page visit statistics",
+            "User behavior analysis"
+          ]
+        },
+        "functional": {
+          "title": "Functional Cookies",
+          "description": "These cookies enable the website to provide enhanced functionality and personalization. They may be set by us or by third parties.",
+          "examples": [
+            "Remember your preference settings",
+            "Personalized content recommendations",
+            "Social media integration"
+          ]
+        },
+        "marketing": {
+          "title": "Marketing Cookies",
+          "description": "These cookies are used to track visitors across websites. The intention is to display ads that are relevant and engaging.",
+          "examples": [
+            "Ad personalization",
+            "Conversion tracking",
+            "Remarketing campaigns"
+          ]
+        }
+      },
+      "cookieTypes": {
+        "title": "Types of Cookies We Use",
+        "subtitle": "Learn more about the different types of cookies we use",
+        "sessionCookies": {
+          "title": "Session Cookies",
+          "description": "These are temporary cookies that are deleted when you close your browser. They are used to maintain your session state while browsing the website."
+        },
+        "persistentCookies": {
+          "title": "Persistent Cookies",
+          "description": "These cookies remain on your device for a longer period until they expire or are deleted. They remember your preferences to provide a better experience on your next visit."
+        },
+        "firstPartyCookies": {
+          "title": "First-Party Cookies",
+          "description": "These cookies are set directly by us and are used to improve website functionality and user experience."
+        },
+        "thirdPartyCookies": {
+          "title": "Third-Party Cookies",
+          "description": "These cookies are set by other websites, typically for advertising and analytics purposes."
+        }
+      },
+      "manageCookies": {
+        "title": "Manage Your Cookie Preferences",
+        "subtitle": "You can control the types of cookies we use",
+        "description": "You can manage cookies through your browser settings or our cookie preference center. Please note that disabling certain cookies may affect website functionality.",
+        "browserSettings": {
+          "title": "Browser Settings",
+          "description": "Most browsers allow you to control cookies. You can find cookie options in your browser's settings or preferences.",
+          "instructions": [
+            "Chrome: Settings > Privacy and security > Cookies and other site data",
+            "Firefox: Options > Privacy & Security > Cookies and Site Data",
+            "Safari: Preferences > Privacy > Cookies and website data",
+            "Edge: Settings > Cookies and site permissions"
+          ]
+        },
+        "optOut": {
+          "title": "Opt Out",
+          "description": "You can opt out of certain third-party cookies, particularly those used for advertising purposes.",
+          "links": [
+            "Google Analytics Opt-out",
+            "Facebook Ad Preferences",
+            "Other Ad Network Opt-outs"
+          ]
+        }
+      },
+      "dataRetention": {
+        "title": "Data Retention",
+        "content": "We retain cookie data for different periods depending on the type and purpose of the cookie. Session cookies are deleted immediately when you close your browser, while persistent cookies may be retained for months to years depending on their purpose."
+      },
+      "updates": {
+        "title": "Policy Updates",
+        "content": "We may update this Cookie Policy from time to time. Any changes will be posted on this page and, where appropriate, notified to you by other means. We recommend that you review this policy periodically to be aware of any updates."
+      },
+      "contact": {
+        "title": "Contact Us",
+        "content": "If you have any questions about this Cookie Policy or need more information, please contact us at:",
+        "email": "stormrobin50@gmail.com"
+      },
+      "consent": {
+        "content": "By continuing to use RTVox, you consent to our use of cookies in accordance with this Cookie Policy."
+      }
+    },
+    "login": {
+      "title": "Sign In",
+      "subtitle": "Welcome back",
+      "description": "Sign in to your account to continue your journey with ShipBase."
+    },
+    "signup": {
+      "title": "Get Started",
+      "subtitle": "Create your account",
+      "description": "Join thousands of developers building amazing applications with ShipBase."
+    },
+    "profile": {
+      "title": "User Profile - ShipBase",
+      "subtitle": "View and manage your user information",
+      "description": "View and manage your account information",
+      "basicInfo": {
+        "title": "Basic Information",
+        "description": "Your personal account information",
+        "emailLabel": "Email Address",
+        "registrationDate": "Registration Date",
+        "unknown": "Unknown"
+      },
+      "accountStatus": {
+        "title": "Account Status",
+        "description": "Your account security status",
+        "emailVerification": "Email Verification",
+        "accountStatus": "Account Status",
+        "loginMethod": "Login Method",
+        "verified": "Verified",
+        "unverified": "Unverified",
+        "normal": "Normal",
+        "oauth": "OAuth",
+        "emailLogin": "Email Login"
+      },
+      "actions": {
+        "editProfile": "Edit Profile",
+        "changePassword": "Change Password"
+      },
+      "noNameSet": "No name set"
+    },
+    "membership": {
+      "title": "Membership Center - ShipBase",
+      "subtitle": "Manage your membership subscription and benefits",
+      "description": "Manage your subscription plan and membership benefits",
+      "currentPlan": {
+        "title": "Current Plan",
+        "description": "Your current subscription status and usage",
+        "freeVersion": "Free Version",
+        "paidVersion": "Paid Version"
+      },
+      "usage": {
+        "apiCalls": "API Calls",
+        "projectCount": "Project Count",
+        "supportLevel": "Support Level",
+        "remainingThisMonth": "Remaining this month",
+        "maxLimit": "Maximum limit",
+        "responseTime": "Response time",
+        "priority": "Priority",
+        "standard": "Standard"
+      },
+      "upgradePlan": {
+        "title": "Upgrade Your Plan",
+        "currentPlan": "Current Plan",
+        "freeUse": "Free Use",
+        "upgradePlan": "Upgrade Plan"
+      },
+      "billingHistory": {
+        "title": "Billing History",
+        "description": "View your subscription and payment records",
+        "noRecords": "No billing records",
+        "upgradeMessage": "After upgrading to a paid plan, you will see detailed billing information",
+        "table": {
+          "date": "Date",
+          "description": "Description",
+          "amount": "Amount",
+          "status": "Status",
+          "action": "Action",
+          "view": "View"
+        },
+        "status": {
+          "pending": "Pending",
+          "paid": "Paid",
+          "failed": "Failed",
+          "cancelled": "Cancelled",
+          "refunded": "Refunded"
+        }
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": "Free",
+          "price": 0,
+          "period": "Forever",
+          "description": "Perfect for individual users and small projects",
+          "features": [
+            "1,000 API calls per month",
+            "Up to 3 projects",
+            "Basic support",
+            "Standard template library"
+          ],
+          "current": false
+        },
+        {
+          "id": "pro",
+          "name": "Professional",
+          "price": 29,
+          "period": "per month",
+          "description": "Perfect for small and medium teams",
+          "features": [
+            "50,000 API calls per month",
+            "Unlimited projects",
+            "Priority support",
+            "Advanced template library",
+            "Advanced analytics",
+            "Team collaboration"
+          ],
+          "current": false
+        },
+        {
+          "id": "enterprise",
+          "name": "Enterprise",
+          "price": 99,
+          "period": "per month",
+          "description": "Perfect for large enterprises",
+          "features": [
+            "Unlimited API calls",
+            "Unlimited projects",
+            "24/7 dedicated support",
+            "All template libraries",
+            "Enterprise-level analytics",
+            "Custom integrations",
+            "SLA guarantee"
+          ],
+          "current": false
+        }
+      ]
+    },
+    "orders": {
+      "title": "Order Center",
+      "subtitle": "Manage all your orders",
+      "description": "View and manage your order history",
+      "ordersList": {
+        "title": "Order List",
+        "subtitle": "All your orders",
+        "noOrders": "No orders found",
+        "loading": "Loading...",
+        "error": "Failed to load orders",
+        "retry": "Retry"
+      },
+      "orderCard": {
+        "orderNumber": "Order Number",
+        "status": "Status",
+        "amount": "Amount",
+        "product": "Product",
+        "createdAt": "Created At",
+        "paidAt": "Paid At",
+        "actions": "Actions",
+        "viewDetails": "View Details",
+        "refreshStatus": "Refresh Status"
+      },
+      "status": {
+        "pending": "Pending",
+        "paid": "Paid",
+        "failed": "Failed",
+        "cancelled": "Cancelled",
+        "refunded": "Refunded"
+      },
+      "filters": {
+        "title": "Filter and Search",
+        "all": "All",
+        "pending": "Pending",
+        "paid": "Paid",
+        "failed": "Failed",
+        "cancelled": "Cancelled",
+        "refunded": "Refunded"
+      },
+      "search": {
+        "placeholder": "Search order number or product name..."
+      },
+      "refresh": "Refresh",
+      "pagination": {
+        "previous": "Previous",
+        "next": "Next",
+        "showing": "Showing",
+        "of": "of",
+        "results": "results"
+      },
+      "orderDetails": {
+        "title": "Order Details",
+        "subtitle": "View detailed information about your order",
+        "orderInfo": {
+          "orderNumber": "Order Number",
+          "status": "Status",
+          "createdAt": "Created At",
+          "paidAt": "Paid At",
+          "cancelledAt": "Cancelled At",
+          "amount": "Amount",
+          "currency": "Currency",
+          "paymentProvider": "Payment Provider",
+          "customerEmail": "Customer Email"
+        },
+        "productInfo": {
+          "title": "Product Information",
+          "productName": "Product Name",
+          "productType": "Product Type",
+          "productId": "Product ID"
+        },
+        "paymentInfo": {
+          "title": "Payment Information",
+          "provider": "Provider",
+          "requestId": "Payment Request ID",
+          "sessionId": "Payment Session ID"
+        },
+        "customerInfo": {
+          "title": "Customer Information",
+          "email": "Email Address"
+        },
+        "orderItems": {
+          "title": "Order Items",
+          "productName": "Product Name",
+          "description": "Description",
+          "unitPrice": "Unit Price",
+          "quantity": "Quantity",
+          "totalPrice": "Total Price"
+        },
+        "actions": {
+          "back": "Back",
+          "refreshStatus": "Refresh Status"
+        },
+        "status": {
+          "pending": "Pending",
+          "paid": "Paid",
+          "failed": "Failed",
+          "cancelled": "Cancelled",
+          "refunded": "Refunded"
+        },
+        "loading": "Loading...",
+        "error": "Failed to load order details",
+        "retry": "Retry",
+        "notFound": "Order not found"
+      }
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Overview",
+      "description": "Quick access to your account information and actions",
+      "welcomeMessage": "Welcome back!",
+      "stats": {
+        "title": "Statistics Overview",
+        "subtitle": "Your account data",
+        "cards": [
+          {
+            "title": "Total Orders",
+            "value": "0",
+            "change": "0% from last month",
+            "trend": "neutral"
+          },
+          {
+            "title": "Total Revenue",
+            "value": "$0",
+            "change": "0% from last month",
+            "trend": "neutral"
+          },
+          {
+            "title": "Pending Orders",
+            "value": "0",
+            "change": "View details",
+            "trend": "neutral"
+          },
+          {
+            "title": "Account Status",
+            "value": "Active",
+            "change": "Normal operation",
+            "trend": "up"
+          }
+        ]
+      },
+      "recentActivity": {
+        "title": "Recent Activity",
+        "subtitle": "Your account activity",
+        "noActivity": "No activity records",
+        "activities": [
+          {
+            "action": "Account created",
+            "time": "Just now",
+            "icon": "UserPlus"
+          }
+        ]
+      },
+      "quickActions": {
+        "title": "Quick Actions",
+        "subtitle": "Common features",
+        "actions": [
+          {
+            "title": "Create Order",
+            "description": "Create a new order now",
+            "icon": "ShoppingCart",
+            "href": "/pricing"
+          },
+          {
+            "title": "View Orders",
+            "description": "Manage your orders",
+            "icon": "Package",
+            "href": "/orders"
+          },
+          {
+            "title": "Account Settings",
+            "description": "Edit your profile",
+            "icon": "Settings",
+            "href": "/profile"
+          },
+          {
+            "title": "View Membership",
+            "description": "Upgrade your plan",
+            "icon": "Crown",
+            "href": "/membership"
+          }
+        ]
+      }
+    },
+    "blogs": {
+      "title": "Blog",
+      "subtitle": "Explore our latest articles",
+      "description": "Read our tech blog and latest updates",
+      "filters": {
+        "all": "All",
+        "growthHacking": "Growth Hacking",
+        "marketing": "Marketing",
+        "nextjsTechniques": "Next.js Techniques"
+      },
+      "endOfPosts": "You've reached the end of all posts",
+      "readMore": "Read More",
+      "postedOn": "Posted on"
+    },
+    "adminBlogs": {
+      "title": "Blog Management",
+      "subtitle": "Manage blog posts (Admin only)",
+      "description": "Create, edit and manage blog posts",
+      "list": {
+        "title": "Blog List",
+        "subtitle": "All blog posts",
+        "noBlogs": "No blog posts found",
+        "createNew": "Create New Post"
+      },
+      "table": {
+        "title": "Title",
+        "author": "Author",
+        "status": "Status",
+        "visibility": "Visibility",
+        "featured": "Featured",
+        "createdAt": "Created At",
+        "actions": "Actions",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "edit": {
+        "title": "Edit Blog",
+        "subtitle": "Edit blog post (Admin only)",
+        "form": {
+          "language": "Blog Language",
+          "title": "Title",
+          "slug": "Slug",
+          "description": "Description",
+          "tags": "Tags",
+          "status": "Status",
+          "visibility": "Visibility",
+          "featured": "Featured",
+          "featuredDescription": "Pin this post to the top",
+          "generateSlug": "Generate slug",
+          "slugHelper": "Auto-generates slug from English titles only. For other languages, please enter manually.",
+          "titleHelper": "Recommended length 60 characters",
+          "descriptionHelper": "Recommended length 160 characters"
+        },
+        "actions": {
+          "cancel": "Cancel",
+          "update": "Update Blog",
+          "create": "Create Blog"
+        },
+        "status": {
+          "draft": "Draft",
+          "published": "Published"
+        },
+        "visibility": {
+          "public": "Public",
+          "private": "Private",
+          "subscribers": "Subscribers"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2254 @@
+{
+  "home": {
+    "badgeLabel": "2025🚀 Запускаем сейчас",
+    "heroTitle": "RTVox — озвучивайте текст.",
+    "heroDescription": "RTVox — это AI text-to-speech студия с голосами Google. Вставьте сценарий, выберите голос и получите естественное аудио за секунды.",
+    "ctaPrimary": "Озвучить текст",
+    "ctaSecondary": "Читать документацию",
+    "watchDemo": "Смотреть демо",
+    "viewDetails": "Подробнее",
+    "promotionText": "🎁 Скидка $100 для первых 1000 клиентов",
+    "userCount": "уже 250+ довольных пользователей",
+    "sampleVoicesTitle": "Примеры голосов",
+    "sampleVoicesSubtitle": "Слышите разницу. Наш ИИ улавливает каждую нюанс, дыхание и эмоцию.",
+    "sampleVoicesOriginalLabel": "ОРИГИНАЛ",
+    "sampleVoicesCloneLabel": "ИИ-КЛОН",
+    "sampleVoicesOriginalName": "Brian",
+    "sampleVoicesCloneName": "Brian (AI)",
+    "sampleOriginalAvatarText": "B",
+    "sampleCloneAvatarText": "AI",
+    "sampleVoicesPlayAriaLabel": "Воспроизвести пример",
+    "sampleVoicesPrevAriaLabel": "Предыдущий пример",
+    "sampleVoicesNextAriaLabel": "Следующий пример",
+    "sampleVoicesSets": [
+      {
+        "originalName": "Brian",
+        "cloneName": "Brian (AI)",
+        "originalAvatarText": "B",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Alice",
+        "cloneName": "Alice (AI)",
+        "originalAvatarText": "A",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Sophia",
+        "cloneName": "Sophia (AI)",
+        "originalAvatarText": "S",
+        "cloneAvatarText": "AI"
+      }
+    ],
+    "voiceCloningKicker": "КЛОНИРОВАНИЕ ГОЛОСА ИИ",
+    "voiceCloningTitle": "Клонирование голоса ИИ\nСоздайте свой уникальный ИИ‑голос за секунды",
+    "voiceCloningDescription": "С мгновенным клонированием голоса вы можете воспроизвести свой голос и любимые звуки всего за несколько секунд.",
+    "voiceCloningPrimaryCta": "Начать клонирование",
+    "voiceCloningSecondaryCta": "Посмотреть тарифы",
+    "voiceCloningHighlights": [
+      {
+        "title": "Высококачественный синтез речи",
+        "description": "Оцените новый уровень технологий клонирования, которые точно передают каждую деталь оригинального голоса. Наша продвинутая ИИ‑модель сохраняет естественную выразительность, эмоциональную глубину и индивидуальный стиль речи."
+      },
+      {
+        "title": "Поддержка нескольких языков",
+        "description": "Выходите на глобальный уровень с поддержкой 8 основных языков. Английский, японский, корейский, китайский, французский, немецкий, арабский или испанский — технология сохраняет аутентичный акцент и языковые нюансы каждого языка."
+      }
+    ],
+    "voiceCloningDemoOriginalLabel": "ОРИГИНАЛ",
+    "voiceCloningDemoCloneLabel": "КЛОН",
+    "techStackTitle": "ShipBase создан на плечах гигантов",
+    "techStackItems": [
+      {
+        "name": "Next.js",
+        "description": "Full-stack-фреймворк на React"
+      },
+      {
+        "name": "React",
+        "description": "Библиотека пользовательских интерфейсов"
+      },
+      {
+        "name": "TailwindCSS",
+        "description": "Utility-first CSS-фреймворк"
+      },
+      {
+        "name": "Shadcn/UI",
+        "description": "Современная библиотека компонентов"
+      },
+      {
+        "name": "Vercel",
+        "description": "Платформа деплоя"
+      }
+    ],
+    "featuresTitle": "Что такое ShipBase",
+    "featuresSubtitle": "ShipBase — это шаблон NextJS для создания AI-SaaS-стартапов. В комплекте — множество шаблонов и компонентов.",
+    "features": [
+      {
+        "title": "Готовые шаблоны",
+        "description": "Выбирайте из десятков продакшн-готовых шаблонов AI-SaaS, чтобы быстро начать проект."
+      },
+      {
+        "title": "Готовая инфраструктура",
+        "description": "Моментальный доступ к масштабируемой инфраструктуре с лучшими практиками «из коробки»."
+      },
+      {
+        "title": "Быстрый деплой",
+        "description": "Выводите ваше AI-SaaS-приложение в продакшн за часы, а не дни."
+      }
+    ],
+    "benefitsTitle": "Почему ShipBase",
+    "benefitsSubtitle": "Все, что нужно для запуска AI-стартапа: от готовых шаблонов до технической поддержки.",
+    "benefits": [
+      {
+        "title": "Полный каркас",
+        "description": "Построен на Next.js с аутентификацией, платежами и AI-интеграцией — всё работает «из коробки»."
+      },
+      {
+        "title": "Богатая библиотека шаблонов",
+        "description": "Выбирайте подходящие шаблоны и начинайте разработку быстрее."
+      },
+      {
+        "title": "Техническое сопровождение",
+        "description": "Получайте профессиональную помощь, чтобы быстрее стартовать."
+      }
+    ],
+    "launchStepsTitle": "Как запуститься с ShipBase",
+    "launchStepsSubtitle": "Запустите ваш AI-SaaS в три простых шага:",
+    "launchSteps": [
+      {
+        "step": "1",
+        "title": "Получите ShipBase",
+        "description": "Купите ShipBase единоразово. Проверьте почту — там будут код и документация."
+      },
+      {
+        "step": "2",
+        "title": "Начните проект",
+        "description": "Прочитайте документацию и клонируйте код ShipBase. Начинайте строить свой AI-SaaS."
+      },
+      {
+        "step": "3",
+        "title": "Настройте под себя",
+        "description": "Измените шаблон под ваши данные и контент. Добавьте нужные AI-возможности."
+      },
+      {
+        "step": "4",
+        "title": "Деплой в продакшн",
+        "description": "Разверните проект за несколько шагов и сразу начинайте обслуживать клиентов."
+      }
+    ],
+    "keyFeaturesTitle": "Ключевые возможности ShipBase",
+    "keyFeaturesSubtitle": "Всё, что нужно для быстрого и эффективного запуска AI-SaaS.",
+    "keyFeatures": [
+      {
+        "title": "Boilerplate на Next.js",
+        "description": "Продакшн-готовые шаблоны Next.js с SEO-структурой и поддержкой i18n."
+      },
+      {
+        "title": "Аутентификация и платежи",
+        "description": "Встроенные Google OAuth, вход в один тап и обработка платежей через Stripe."
+      },
+      {
+        "title": "Данные и инфраструктура",
+        "description": "Интеграция с Supabase для надежного и масштабируемого хранилища данных."
+      },
+      {
+        "title": "Деплой в один клик",
+        "description": "Бесшовный деплой на Vercel или Cloudflare с автоматической настройкой."
+      },
+      {
+        "title": "Бизнес-аналитика",
+        "description": "Интегрированы Google Analytics и Search Console для отслеживания роста."
+      },
+      {
+        "title": "AI-инфраструктура",
+        "description": "Преднастроенная AI-интеграция со встроенной системой кредитов и продажей API."
+      }
+    ],
+    "testimonialsTitle": "Мнения пользователей о ShipBase",
+    "testimonialsSubtitle": "Отзывы разработчиков и основателей, запустивших свои AI-продукты с ShipBase.",
+    "testimonials": [
+      {
+        "quote": "ShipBase сделал путь от идеи до продукта проще, чем когда-либо. Благодаря комплексным шаблонам, скриптам и базовой инфраструктуре мне почти не приходится тратить время на рутовую разработку. Очень рекомендую фаундерам, которым важно быстро вывести SaaS на рынок.",
+        "author": "Автор AITDK",
+        "role": "Независимый разработчик"
+      },
+      {
+        "quote": "С ShipBase мы без труда настроили платежи и всю «обвязку» монетизации и смогли сосредоточиться на ключевых фичах. Если хотите быстро релизить и масштабировать AI-SaaS — ShipBase без вариантов!",
+        "author": "Scar",
+        "role": "Фронтенд-инженер"
+      },
+      {
+        "quote": "Я использовал ShipBase и запустил новый сайт за 8 минут, включая логин/платежи — невероятно!",
+        "author": "Lafe",
+        "role": "Техлид"
+      }
+    ],
+    "productShowcaseTitle": "AI-SaaS на базе ShipBase",
+    "productShowcaseSubtitle": "Посмотрите впечатляющие AI-приложения, созданные с ShipBase",
+    "showcaseItems": [
+      {
+        "name": "Raphael AI",
+        "description": "Создавайте потрясающие изображения с помощью ИИ за секунды",
+        "image": "/api/placeholder/400/300",
+        "category": "Генерация изображений ИИ"
+      },
+      {
+        "name": "SiteSnapper",
+        "description": "Захватывайте любой сайт в один клик",
+        "image": "/api/placeholder/400/300",
+        "category": "Инструменты для сайтов"
+      },
+      {
+        "name": "SEO Combine",
+        "description": "Все SEO-инструменты в одном месте",
+        "image": "/api/placeholder/400/300",
+        "category": "SEO-инструменты"
+      },
+      {
+        "name": "TrendsBar",
+        "description": "Аналитика Google Trends",
+        "image": "/api/placeholder/400/300",
+        "category": "Аналитика данных"
+      },
+      {
+        "name": "Deepseek Artifacts",
+        "description": "Создавайте React-приложения на базе ведущей open-source-модели",
+        "image": "/api/placeholder/400/300",
+        "category": "AI-разработка"
+      },
+      {
+        "name": "Rednote Club",
+        "description": "Делитесь яркими моментами жизни в Rednote",
+        "image": "/api/placeholder/400/300",
+        "category": "Социальная платформа"
+      }
+    ],
+    "statsTitle": "ShipBase любят",
+    "statsSubtitle": "за простоту и скорость релизов",
+    "stats": [
+      {
+        "number": "250+",
+        "label": "Клиенты",
+        "description": "Доверяют нам"
+      },
+      {
+        "number": "30+",
+        "label": "Компоненты",
+        "description": "Встроено"
+      },
+      {
+        "number": "5",
+        "label": "Минут",
+        "description": "Быстрый релиз за"
+      }
+    ],
+    "faqTitle": "Частые вопросы о ShipBase",
+    "faqSubtitle": "Остались вопросы? Свяжитесь с нами в Discord или по email.",
+    "faqs": [
+      {
+        "question": "Что такое ShipBase и как он работает?",
+        "answer": "ShipBase — это комплексный boilerplate на NextJS, созданный специально для AI-SaaS-стартапов. Он включает готовые шаблоны, настройку инфраструктуры и инструменты деплоя, помогающие запустить бизнес за часы вместо дней."
+      },
+      {
+        "question": "Нужны ли продвинутые технические навыки для использования ShipBase?",
+        "answer": "Базовые знания программирования полезны, но ShipBase разработан дружелюбным для разработчиков. Наши шаблоны и документация позволяют легко начать, даже если вы не эксперт в AI или облачной инфраструктуре."
+      },
+      {
+        "question": "Какие AI-SaaS можно построить с ShipBase?",
+        "answer": "ShipBase поддерживает широкий спектр AI-приложений: от генерации контента до инструментов анализа данных. Шаблоны охватывают чат-ботов, генераторы контента, обработку изображений и многое другое."
+      },
+      {
+        "question": "Сколько обычно занимает запуск с ShipBase?",
+        "answer": "С ShipBase вы можете получить рабочий прототип за часы и продакшн-готовое приложение — тоже за часы. Деплой в один клик и преднастроенная инфраструктура существенно сокращают традиционные месяцы разработки."
+      },
+      {
+        "question": "Что входит в инфраструктуру ShipBase?",
+        "answer": "Полный стек: аутентификация, база данных, интеграция API, обработка платежей и масштабируемый облачный деплой — всё настроено по отраслевым лучшим практикам."
+      },
+      {
+        "question": "Можно ли кастомизировать шаблоны под бренд?",
+        "answer": "Конечно! Все шаблоны ShipBase полностью настраиваются. Вы можете менять дизайн, функциональность и особенности под свой бренд и бизнес-требования, сохраняя надежную основу."
+      }
+    ],
+    "finalCtaTitle": "Запустите свой первый AI-SaaS",
+    "finalCtaSubtitle": "Начните здесь — выпускайте с ShipBase.",
+    "finalCtaButton": "Получить ShipBase",
+    "finalCtaSecondary": "Читать документацию"
+  },
+  "authPanel": {
+    "title": "Войдите в ShipBase",
+    "description": "Авторизуйтесь через Google, GitHub или магическую ссылку на базе Better Auth.",
+    "signedInAs": "Вы вошли как {name}",
+    "sessionLabel": "ID сессии: {id}",
+    "signOut": "Выйти",
+    "googleButton": {
+      "default": "Войти через Google",
+      "loading": "Переход к Google…"
+    },
+    "githubButton": {
+      "default": "Войти через GitHub",
+      "loading": "Переход к GitHub…"
+    },
+    "magicLinkHeading": "Или отправьте магическую ссылку",
+    "emailLabel": "Электронная почта",
+    "emailPlaceholder": "[you@example.com](mailto:you@example.com)",
+    "magicLinkButton": {
+      "default": "Отправить ссылку для входа",
+      "loading": "Отправка…"
+    },
+    "messages": {
+      "emptyEmail": "Пожалуйста, введите адрес электронной почты.",
+      "responseError": "Не удалось отправить письмо. Попробуйте ещё раз.",
+      "requestError": "Что-то пошло не так. Попробуйте позже.",
+      "success": "Магическая ссылка отправлена. Если почтовый сервис не настроен, проверьте логи сервера — там будет ссылка."
+    },
+    "footer": [
+      {
+        "type": "text",
+        "value": "После входа Better Auth создает сессию на сервере и сохраняет cookie, доступную только HTTP. Используйте "
+      },
+      {
+        "type": "code",
+        "value": "authClient.useSession()"
+      },
+      {
+        "type": "text",
+        "value": " чтобы получить текущего пользователя в любом клиентском компоненте."
+      }
+    ]
+  },
+  "header": {
+    "features": "Функции",
+    "pricing": "Цены",
+    "docs": "Документация",
+    "login": "Войти",
+    "signup": "Бесплатная проба",
+    "languageSwitch": "Язык",
+    "themeSwitch": "Тема",
+    "lightTheme": "Светлая",
+    "darkTheme": "Тёмная",
+    "systemTheme": "Системная",
+    "userMenu": {
+      "dashboard": "Панель",
+      "profile": "Профиль",
+      "membership": "Подписка",
+      "orders": "Заказы",
+      "adminMenu": "Админ-панель",
+      "signOut": "Выйти"
+    }
+  },
+  "footer": {
+    "description": "RTVox превращает текст в естественную речь за секунды — отлично подходит для озвучки, подкастов и повседневного прослушивания.",
+    "product": "Продукт",
+    "features": "Функции",
+    "pricing": "Цены",
+    "integrations": "Интеграции",
+    "support": "Поддержка",
+    "docs": "Документация",
+    "helpCenter": "Центр помощи",
+    "contactUs": "Связаться с нами",
+    "serviceStatus": "Статус сервиса",
+    "legal": "Правовая информация",
+    "privacyPolicy": "Политика конфиденциальности",
+    "termsOfService": "Условия обслуживания",
+    "cookiePolicy": "Политика использования файлов cookie",
+    "copyright": "© 2026 RTVox. Все права защищены."
+  },
+  "pages": {
+    "features": {
+      "title": "Функции",
+      "subtitle": "Мощные возможности для ускорения разработки",
+      "description": "Откройте для себя полный набор инструментов и функций, делающих ShipBase идеальной платформой для современных SaaS-приложений.",
+      "coreFeatures": {
+        "title": "Основные возможности",
+        "subtitle": "Комплексное решение для современных SaaS-приложений — сосредоточьтесь на продукте, а не на инфраструктуре",
+        "features": [
+          {
+            "icon": "Code",
+            "title": "Полноценный фреймворк Next.js",
+            "description": "Основан на последнем Next.js 14+ с App Router, Server Components и поддержкой Edge Runtime — оптимальная производительность и опыт разработки.",
+            "highlights": [
+              "App Router",
+              "Server Components",
+              "Edge Runtime",
+              "Поддержка TypeScript"
+            ]
+          },
+          {
+            "icon": "Shield",
+            "title": "Корпоративная аутентификация",
+            "description": "Интеграция Better Auth с несколькими способами входа: Google OAuth, GitHub OAuth и Magic Link — безопасность и надежность.",
+            "highlights": [
+              "Google OAuth",
+              "GitHub OAuth",
+              "Magic Link",
+              "Управление сессиями"
+            ]
+          },
+          {
+            "icon": "CreditCard",
+            "title": "Интеграция платежей Stripe",
+            "description": "Полное платежное решение: подписки, разовые платежи и управление счетами — монетизация без хлопот.",
+            "highlights": [
+              "Управление подписками",
+              "Разовые платежи",
+              "Система счетов",
+              "Обработка вебхуков"
+            ]
+          },
+          {
+            "icon": "Database",
+            "title": "База данных Supabase",
+            "description": "Мощный PostgreSQL с realtime-функциями, аутентификацией и хранилищем — надежный фундамент данных.",
+            "highlights": [
+              "PostgreSQL",
+              "Реал-тайм подписки",
+              "Файловое хранилище",
+              "Row Level Security"
+            ]
+          },
+          {
+            "icon": "Bot",
+            "title": "AI-инфраструктура",
+            "description": "Преднастроенные интеграции с популярными AI-сервисами (OpenAI, Anthropic), встроенная система кредитов и продажи API.",
+            "highlights": [
+              "Интеграция OpenAI",
+              "Система кредитов",
+              "Продажа API",
+              "Поддержка нескольких моделей"
+            ]
+          },
+          {
+            "icon": "Rocket",
+            "title": "Деплой в один клик",
+            "description": "Поддержка деплоя на Vercel и Cloudflare, автоматизированные CI/CD-процессы — публикация стала проще.",
+            "highlights": [
+              "Деплой на Vercel",
+              "Cloudflare Pages",
+              "Автоматизация CI/CD",
+              "Управление окружениями"
+            ]
+          },
+          {
+            "icon": "BarChart3",
+            "title": "Бизнес-аналитика",
+            "description": "Встроены Google Analytics, Search Console и другие инструменты для понимания поведения пользователей и роста бизнеса.",
+            "highlights": [
+              "Google Analytics",
+              "Search Console",
+              "Аналитика поведения",
+              "Отслеживание конверсий"
+            ]
+          },
+          {
+            "icon": "Globe",
+            "title": "Поддержка интернационализации",
+            "description": "Встроенная мультиязычность (кит., англ., яп. и др.), чтобы продукт стал по-настоящему глобальным.",
+            "highlights": [
+              "Мультиязычная поддержка",
+              "Поддержка RTL",
+              "Динамическое переключение языка",
+              "SEO-оптимизация"
+            ]
+          }
+        ]
+      },
+      "techStack": {
+        "title": "Технологический стек",
+        "subtitle": "Построен на лучших практиках и современных технологиях для производительности, безопасности и масштабируемости",
+        "technologies": [
+          {
+            "name": "Next.js 14+",
+            "description": "React Full-stack-фреймворк"
+          },
+          {
+            "name": "React 19",
+            "description": "Библиотека UI"
+          },
+          {
+            "name": "TypeScript",
+            "description": "Типобезопасный JavaScript"
+          },
+          {
+            "name": "Tailwind CSS",
+            "description": "Utility-first CSS-фреймворк"
+          },
+          {
+            "name": "Shadcn/UI",
+            "description": "Современная библиотека компонентов"
+          },
+          {
+            "name": "Better Auth",
+            "description": "Решение для аутентификации"
+          },
+          {
+            "name": "Stripe",
+            "description": "Платежная платформа"
+          },
+          {
+            "name": "Supabase",
+            "description": "Backend-как-сервис"
+          },
+          {
+            "name": "Vercel",
+            "description": "Платформа деплоя"
+          }
+        ]
+      },
+      "comparison": {
+        "title": "Почему выбрать ShipBase",
+        "subtitle": "По сравнению с традиционной разработкой ShipBase экономит до 90% времени",
+        "traditional": {
+          "title": "Традиционная разработка",
+          "items": [
+            {
+              "text": "3–6 месяцев на построение инфраструктуры"
+            },
+            {
+              "text": "Необходимость изучать несколько стеков"
+            },
+            {
+              "text": "Сложные процессы деплоя"
+            },
+            {
+              "text": "Аутентификация и платежи — своими силами"
+            },
+            {
+              "text": "Много времени на отладку и оптимизацию"
+            }
+          ]
+        },
+        "shipbase": {
+          "title": "Используя ShipBase",
+          "items": [
+            {
+              "text": "Базовая настройка за 5 минут"
+            },
+            {
+              "text": "Готовое комплексное решение"
+            },
+            {
+              "text": "Деплой в продакшн в один клик"
+            },
+            {
+              "text": "Преднастроенные аутентификация и платежи"
+            },
+            {
+              "text": "Фокус на фичах продукта"
+            }
+          ]
+        }
+      },
+      "cta": {
+        "title": "Готовы создать свой AI-SaaS?",
+        "subtitle": "Получите ShipBase и запустите проект за минуты",
+        "primaryButton": "Получить ShipBase",
+        "secondaryButton": "Смотреть документацию"
+      }
+    },
+    "pricing": {
+      "title": "Цены",
+      "subtitle": "Просто и прозрачно",
+      "description": "Выберите тариф под ваши задачи. Начните бесплатно и масштабируйтесь по мере роста.",
+      "plansTitle": "Выберите тариф",
+      "plansSubtitle": "Простые и прозрачные цены без скрытых платежей. Выберите подходящий план и обновляйтесь в любой момент.",
+      "billingCycles": {
+        "one-time": {
+          "label": "Единоразовый платёж",
+          "description": "Платите один раз — пользуйтесь всегда"
+        },
+        "monthly": {
+          "label": "Ежемесячно",
+          "description": "Гибкая оплата, отмена в любое время"
+        },
+        "yearly": {
+          "label": "Ежегодно",
+          "description": "Экономия 20% при оплате за год"
+        }
+      },
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "Навсегда",
+          "description": "Идеально для отдельных разработчиков и небольших проектов",
+          "features": [
+            "Базовые шаблоны Next.js",
+            "Интеграция с GitHub",
+            "Сообщество-поддержка",
+            "Базовая документация",
+            "Лицензия для личного использования"
+          ],
+          "limitations": [
+            "Без коммерческого использования",
+            "Без технической поддержки",
+            "Ограниченный функционал"
+          ],
+          "cta": "Начать",
+          "popular": false
+        },
+        {
+          "name": "Professional",
+          "price": "$299",
+          "period": "Единоразовый платёж",
+          "description": "Идеально для стартапов и небольших компаний",
+          "features": [
+            "Полные функциональные шаблоны",
+            "Система аутентификации",
+            "Интеграция платежей",
+            "Настройка базы данных",
+            "AI-интеграция",
+            "Деплой в один клик",
+            "Поддержка по email",
+            "Коммерческая лицензия",
+            "Доступ к исходному коду"
+          ],
+          "limitations": [],
+          "cta": "Купить",
+          "popular": true
+        },
+        {
+          "name": "Enterprise",
+          "price": "$999",
+          "period": "Единоразовый платёж",
+          "description": "Идеально для крупных компаний и команд",
+          "features": [
+            "Все возможности Professional",
+            "Продвинутые AI-фичи",
+            "Мульти-тенантность",
+            "Расширенная аналитика",
+            "Приоритетная поддержка",
+            "Кастомная разработка",
+            "Командные функции",
+            "SLA-гарантия",
+            "Обучение"
+          ],
+          "limitations": [],
+          "cta": "Связаться с отделом продаж",
+          "popular": false
+        }
+      ],
+      "cta": {
+        "getStarted": "Начать",
+        "buyNow": "Купить",
+        "contactSales": "Связаться с продажами",
+        "currentPlan": "Текущий план"
+      },
+      "features": {
+        "included": "Что входит",
+        "limitations": "Ограничения"
+      },
+      "pricing": {
+        "free": "Бесплатно",
+        "popular": "Популярно",
+        "discount": "Скидка",
+        "save": "Экономия",
+        "perMonth": "в месяц",
+        "perYear": "в год",
+        "oneTime": "единоразово",
+        "forever": "навсегда"
+      },
+      "faqTitle": "Частые вопросы",
+      "faqSubtitle": "Нужна помощь? Мы рядом",
+      "faqs": [
+        {
+          "question": "Чем отличаются бесплатный и платные планы?",
+          "answer": "Free — базовые возможности для обучения и личных проектов. Платные планы включают полноценные коммерческие функции — аутентификацию, платежи, AI и др., — подходящие для коммерческих проектов."
+        },
+        {
+          "question": "Какие способы оплаты вы поддерживаете?",
+          "answer": "Доступны единоразовый платёж, ежемесячная и ежегодная оплата. Годовая оплата — скидка 20%, единоразовый платёж — пожизненный доступ."
+        },
+        {
+          "question": "Вы делаете возвраты?",
+          "answer": "Мы предоставляем безусловный возврат в течение 30 дней. Если вы не удовлетворены покупкой, оформите полный возврат в течение 30 дней."
+        },
+        {
+          "question": "Можно ли использовать в коммерческих проектах?",
+          "answer": "Планы Professional и Enterprise поддерживают коммерческое использование. Free — только для обучения и некоммерческих проектов."
+        },
+        {
+          "question": "Есть ли техническая поддержка?",
+          "answer": "В плане Professional — поддержка по email, в Enterprise — приоритетная поддержка. Мы отвечаем в течение 24 часов."
+        },
+        {
+          "question": "Как перейти на более высокий план?",
+          "answer": "Вы можете обновиться в любой момент, оплатив разницу. После апгрейда сразу доступны все функции нового плана."
+        },
+        {
+          "question": "В чем выгода годовой оплаты?",
+          "answer": "Экономия 20% относительно помесячной, меньше операций по оплате — удобнее."
+        }
+      ]
+    },
+    "docs": {
+      "title": "Документация",
+      "subtitle": "Все, что нужно для старта",
+      "description": "Подробные руководства, API-справочники и туториалы для создания отличных приложений.",
+      "quickStart": {
+        "title": "Быстрый старт",
+        "subtitle": "Запустите ShipBase в несколько простых шагов и создайте AI-SaaS",
+        "steps": [
+          {
+            "step": "1",
+            "title": "Установка ShipBase",
+            "description": "Клонируйте репозиторий и установите зависимости",
+            "code": "git clone [https://github.com/your-repo/shipbase\ncd](https://github.com/your-repo/shipbase\ncd) shipbase\npnpm install"
+          },
+          {
+            "step": "2",
+            "title": "Настройка окружения",
+            "description": "Добавьте необходимые ключи и конфигурацию",
+            "code": "cp .env.example .env.local\n# Отредактируйте файл .env.local"
+          },
+          {
+            "step": "3",
+            "title": "Старт локального сервера",
+            "description": "Запустите проект локально",
+            "code": "pnpm dev\n# Откройте http://localhost:3000"
+          },
+          {
+            "step": "4",
+            "title": "Деплой в продакшн",
+            "description": "Деплой в один клик на Vercel",
+            "code": "pnpm build\nvercel deploy"
+          }
+        ]
+      },
+      "navigation": {
+        "title": "Навигация по документации",
+        "subtitle": "Просматривайте полную документацию и находите нужное быстрее",
+        "sections": [
+          {
+            "title": "Быстрый старт",
+            "description": "Поднимите ShipBase за 5 минут",
+            "icon": "Rocket",
+            "links": [
+              {
+                "name": "Руководство по установке",
+                "href": "#"
+              },
+              {
+                "name": "Настройка окружения",
+                "href": "#"
+              },
+              {
+                "name": "Первое приложение",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Основные функции",
+            "description": "Узнайте о ключевых возможностях ShipBase",
+            "icon": "Code",
+            "links": [
+              {
+                "name": "Аутентификация",
+                "href": "#"
+              },
+              {
+                "name": "Интеграция платежей",
+                "href": "#"
+              },
+              {
+                "name": "Настройка базы данных",
+                "href": "#"
+              },
+              {
+                "name": "AI-интеграция",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "API-справочник",
+            "description": "Полная документация и примеры",
+            "icon": "Database",
+            "links": [
+              {
+                "name": "REST API",
+                "href": "#"
+              },
+              {
+                "name": "GraphQL",
+                "href": "#"
+              },
+              {
+                "name": "Вебхуки",
+                "href": "#"
+              },
+              {
+                "name": "SDK",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Гайд по деплою",
+            "description": "Развёртывание приложения в продакшн",
+            "icon": "Globe",
+            "links": [
+              {
+                "name": "Деплой на Vercel",
+                "href": "#"
+              },
+              {
+                "name": "Cloudflare Pages",
+                "href": "#"
+              },
+              {
+                "name": "Docker-деплой",
+                "href": "#"
+              },
+              {
+                "name": "Настройка окружения",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Лучшие практики",
+            "description": "Рекомендации для разработки и продакшна",
+            "icon": "Shield",
+            "links": [
+              {
+                "name": "Безопасность",
+                "href": "#"
+              },
+              {
+                "name": "Оптимизация производительности",
+                "href": "#"
+              },
+              {
+                "name": "Мониторинг и логирование",
+                "href": "#"
+              },
+              {
+                "name": "Обработка ошибок",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Устранение неполадок",
+            "description": "Частые проблемы и решения",
+            "icon": "Zap",
+            "links": [
+              {
+                "name": "FAQ",
+                "href": "#"
+              },
+              {
+                "name": "Коды ошибок",
+                "href": "#"
+              },
+              {
+                "name": "Советы по отладке",
+                "href": "#"
+              },
+              {
+                "name": "Сообщество",
+                "href": "#"
+              }
+            ]
+          }
+        ]
+      },
+      "support": {
+        "title": "Нужна помощь?",
+        "subtitle": "Сообщество и команда поддержки рядом",
+        "description": "Присоединяйтесь к нашему Discord или посмотрите раздел FAQ.",
+        "discordButton": "Вступить в Discord",
+        "faqButton": "Открыть FAQ"
+      }
+    },
+    "integrations": {
+      "title": "Интеграции",
+      "subtitle": "Подключайтесь к любимым инструментам",
+      "description": "Бесшовно интегрируйте RTVox в существующие процессы и сторонние сервисы.",
+      "categories": [
+        {
+          "name": "Аутентификация и безопасность",
+          "description": "Надежные решения пользовательской аутентификации",
+          "icon": "Shield",
+          "integrations": [
+            {
+              "name": "Google OAuth",
+              "description": "Быстрый вход через аккаунт Google",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Вход в один клик",
+                "Синхронизация профиля",
+                "Безопасно и надежно"
+              ],
+              "documentation": "/docs/auth/google"
+            },
+            {
+              "name": "GitHub OAuth",
+              "description": "Удобный вход для разработчиков",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Аутентификация разработчиков",
+                "Доступ к репозиториям",
+                "Командная работа"
+              ],
+              "documentation": "/docs/auth/github"
+            },
+            {
+              "name": "Magic Link",
+              "description": "Вход без пароля",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Подтверждение email",
+                "Пароль не нужен",
+                "Удобно и безопасно"
+              ],
+              "documentation": "/docs/auth/magic-link"
+            }
+          ]
+        },
+        {
+          "name": "Платежи и биллинг",
+          "description": "Полное решение для платежей и подписок",
+          "icon": "CreditCard",
+          "integrations": [
+            {
+              "name": "Stripe",
+              "description": "Ведущая глобальная платформа платежей",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Управление подписками",
+                "Разовые платежи",
+                "Система счетов",
+                "Поддержка вебхуков"
+              ],
+              "documentation": "/docs/payments/stripe"
+            },
+            {
+              "name": "PayPal",
+              "description": "Привычный способ оплаты для пользователей по всему миру",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "Оплата через PayPal",
+                "Управление подписками",
+                "Обработка возвратов"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Базы данных и хранилища",
+          "description": "Надежные сервисы хранения и управления данными",
+          "icon": "Database",
+          "integrations": [
+            {
+              "name": "Supabase",
+              "description": "Открытая альтернатива Firebase",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "База PostgreSQL",
+                "Реал-тайм подписки",
+                "Файловое хранилище",
+                "Row Level Security"
+              ],
+              "documentation": "/docs/database/supabase"
+            },
+            {
+              "name": "PlanetScale",
+              "description": "Бессерверная MySQL",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Serverless-архитектура",
+                "Ветвление баз",
+                "Автомасштабирование"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ИИ и машинное обучение",
+          "description": "Мощные интеграции с AI-сервисами",
+          "icon": "Bot",
+          "integrations": [
+            {
+              "name": "OpenAI",
+              "description": "Ведущий провайдер языковых моделей",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Модели GPT",
+                "Embeddings",
+                "Генерация изображений",
+                "Управление API"
+              ],
+              "documentation": "/docs/ai/openai"
+            },
+            {
+              "name": "Anthropic",
+              "description": "Сервис моделей Claude",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Модели Claude",
+                "Длинные контексты",
+                "Безопасные диалоги"
+              ],
+              "documentation": "/docs/ai/anthropic"
+            },
+            {
+              "name": "Hugging Face",
+              "description": "Платформа open-source-моделей",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Открытые модели",
+                "Хостинг моделей",
+                "Inference API"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Аналитика и мониторинг",
+          "description": "Глубокое понимание поведения пользователей и работы систем",
+          "icon": "BarChart3",
+          "integrations": [
+            {
+              "name": "Google Analytics",
+              "description": "Комплексная веб-аналитика",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Аналитика поведения",
+                "Отслеживание конверсий",
+                "Отчеты в реальном времени",
+                "Кастомные события"
+              ],
+              "documentation": "/docs/analytics/google"
+            },
+            {
+              "name": "Mixpanel",
+              "description": "Аналитика продукта",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "Трекинг событий",
+                "Профили пользователей",
+                "Воронки"
+              ]
+            },
+            {
+              "name": "Sentry",
+              "description": "Мониторинг ошибок и производительности",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Отслеживание ошибок",
+                "Производительность",
+                "Трекинг релизов"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Коммуникации и уведомления",
+          "description": "Мультиканальная связь с пользователями",
+          "icon": "Mail",
+          "integrations": [
+            {
+              "name": "SendGrid",
+              "description": "Надежная доставка email",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Отправка писем",
+                "Шаблоны",
+                "Статистика доставок",
+                "Поддержка вебхуков"
+              ],
+              "documentation": "/docs/email/sendgrid"
+            },
+            {
+              "name": "Twilio",
+              "description": "Глобальная коммуникационная платформа",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "Отправка SMS",
+                "Голосовые звонки",
+                "Видеозвонки"
+              ]
+            },
+            {
+              "name": "Slack",
+              "description": "Командная работа и уведомления",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "Отправка сообщений",
+                "Интеграция с каналами",
+                "Автоматизация рабочих процессов"
+              ]
+            }
+          ]
+        }
+      ],
+      "popularIntegrations": {
+        "title": "Популярные интеграции",
+        "subtitle": "Интеграции, которые чаще всего выбирают разработчики",
+        "items": [
+          {
+            "name": "Stripe",
+            "description": "Ведущая глобальная платформа платежей",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "Управление подписками",
+              "Разовые платежи",
+              "Система счетов"
+            ]
+          },
+          {
+            "name": "OpenAI",
+            "description": "Ведущий сервис языковых моделей",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "Модели GPT",
+              "Embeddings",
+              "Генерация изображений"
+            ]
+          },
+          {
+            "name": "Supabase",
+            "description": "Открытая альтернатива Firebase",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "PostgreSQL",
+              "Реал-тайм подписки",
+              "Файловое хранилище"
+            ]
+          },
+          {
+            "name": "Google Analytics",
+            "description": "Комплексная веб-аналитика",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "Аналитика пользователей",
+              "Отслеживание конверсий",
+              "Отчеты в реальном времени"
+            ]
+          }
+        ]
+      },
+      "gettingStarted": {
+        "title": "Как начать",
+        "subtitle": "Подключите нужные сервисы за несколько шагов",
+        "steps": [
+          {
+            "step": "1",
+            "title": "Выберите интеграцию",
+            "description": "Просмотрите каталог и выберите нужный сервис",
+            "code": "# Список доступных интеграций\nnpm run list-integrations"
+          },
+          {
+            "step": "2",
+            "title": "Настройте переменные окружения",
+            "description": "Добавьте необходимые ключи и параметры",
+            "code": "# Переменные окружения\ncp .env.example .env.local\n# Отредактируйте .env.local"
+          },
+          {
+            "step": "3",
+            "title": "Установите пакет интеграции",
+            "description": "Добавьте соответствующий пакет и зависимости",
+            "code": "# Установка пакета интеграции\npnpm add @rtvox/integrations-stripe"
+          },
+          {
+            "step": "4",
+            "title": "Инициализируйте интеграцию",
+            "description": "Подключите сервис в вашем приложении",
+            "code": "# Инициализация интеграции\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\nconst stripe = new StripeIntegration()"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Готовы к интеграциям?",
+        "subtitle": "Используйте мощные возможности RTVox уже сейчас",
+        "primaryButton": "Смотреть документацию",
+        "secondaryButton": "Связаться с поддержкой"
+      }
+    },
+    "help": {
+      "title": "Центр помощи",
+      "subtitle": "Получите нужную поддержку",
+      "description": "Ответы на частые вопросы, гайды по устранению неполадок и лучшие практики.",
+      "searchPlaceholder": "Поиск по статьям помощи…",
+      "popularArticles": {
+        "title": "Популярные статьи",
+        "subtitle": "Самые просматриваемые материалы",
+        "articles": [
+          {
+            "title": "Первый запуск с ShipBase",
+            "description": "Как быстро настроить и развернуть ваш первый AI-SaaS",
+            "href": "#",
+            "tags": [
+              "Быстрый старт",
+              "Деплой",
+              "Настройка"
+            ]
+          },
+          {
+            "title": "Настройка аутентификации",
+            "description": "Подробно о конфигурации Google OAuth, GitHub OAuth и Magic Link",
+            "href": "#",
+            "tags": [
+              "Аутентификация",
+              "OAuth",
+              "Конфигурация"
+            ]
+          },
+          {
+            "title": "Интеграция платежей Stripe",
+            "description": "Подписки, разовые платежи и счета",
+            "href": "#",
+            "tags": [
+              "Платежи",
+              "Stripe",
+              "Подписки"
+            ]
+          },
+          {
+            "title": "Интеграция AI-функций",
+            "description": "Полное руководство по OpenAI, Anthropic и другим сервисам",
+            "href": "#",
+            "tags": [
+              "AI",
+              "OpenAI",
+              "Интеграция"
+            ]
+          },
+          {
+            "title": "Настройка базы и миграции",
+            "description": "Конфигурация Supabase и лучшие практики миграций",
+            "href": "#",
+            "tags": [
+              "База данных",
+              "Supabase",
+              "Миграции"
+            ]
+          },
+          {
+            "title": "Деплой в продакшн",
+            "description": "Подробные шаги деплоя на Vercel и Cloudflare",
+            "href": "#",
+            "tags": [
+              "Деплой",
+              "Vercel",
+              "Продакшн"
+            ]
+          }
+        ]
+      },
+      "categoriesTitle": "Категории помощи",
+      "categoriesSubtitle": "Просматривайте статьи по категориям",
+      "categories": [
+        {
+          "title": "Быстрый старт",
+          "description": "Онбординг для новых пользователей",
+          "icon": "Rocket",
+          "articles": [
+            {
+              "title": "Установка и настройка",
+              "description": "Создайте проект на ShipBase с нуля",
+              "href": "#",
+              "tags": [
+                "Установка",
+                "Настройка",
+                "Окружение"
+              ]
+            },
+            {
+              "title": "Первое приложение",
+              "description": "Создайте свой первый AI-SaaS",
+              "href": "#",
+              "tags": [
+                "Туториал",
+                "Приложение",
+                "Разработка"
+              ]
+            },
+            {
+              "title": "Переменные окружения",
+              "description": "Правильно настраивайте необходимые переменные",
+              "href": "#",
+              "tags": [
+                "Конфигурация",
+                "Переменные окружения",
+                "API-ключи"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Основные функции",
+          "description": "Руководства по ключевым возможностям ShipBase",
+          "icon": "Code",
+          "articles": [
+            {
+              "title": "Система аутентификации",
+              "description": "Вход, регистрация и сессии",
+              "href": "#",
+              "tags": [
+                "Аутентификация",
+                "Управление пользователями",
+                "Сессии"
+              ]
+            },
+            {
+              "title": "Обработка платежей",
+              "description": "Подписки и платёжные сценарии",
+              "href": "#",
+              "tags": [
+                "Платежи",
+                "Подписки",
+                "Биллинг"
+              ]
+            },
+            {
+              "title": "Работа с базой данных",
+              "description": "Хранение и запросы",
+              "href": "#",
+              "tags": [
+                "База данных",
+                "Запросы",
+                "Хранилище"
+              ]
+            },
+            {
+              "title": "AI-интеграция",
+              "description": "Подключение и использование AI-сервисов",
+              "href": "#",
+              "tags": [
+                "AI",
+                "Machine Learning",
+                "API"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Деплой и эксплуатация",
+          "description": "Руководства по продакшн-развертыванию",
+          "icon": "Globe",
+          "articles": [
+            {
+              "title": "Деплой на Vercel",
+              "description": "Развёртывание через Vercel",
+              "href": "#",
+              "tags": [
+                "Vercel",
+                "Деплой",
+                "CDN"
+              ]
+            },
+            {
+              "title": "Cloudflare Pages",
+              "description": "Гайд по Cloudflare Pages",
+              "href": "#",
+              "tags": [
+                "Cloudflare",
+                "Деплой",
+                "Edge-вычисления"
+              ]
+            },
+            {
+              "title": "Управление окружениями",
+              "description": "Dev, test и prod — как управлять",
+              "href": "#",
+              "tags": [
+                "Окружения",
+                "Конфигурация",
+                "Менеджмент"
+              ]
+            },
+            {
+              "title": "Мониторинг и логирование",
+              "description": "Наблюдаемость приложения",
+              "href": "#",
+              "tags": [
+                "Мониторинг",
+                "Логи",
+                "Аналитика"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Устранение неполадок",
+          "description": "Частые проблемы и их решения",
+          "icon": "Zap",
+          "articles": [
+            {
+              "title": "Типичные ошибки",
+              "description": "Решение распространенных ошибок деплоя и рантайма",
+              "href": "#",
+              "tags": [
+                "Ошибки",
+                "Отладка",
+                "Решения"
+              ]
+            },
+            {
+              "title": "Оптимизация производительности",
+              "description": "Советы по ускорению приложения",
+              "href": "#",
+              "tags": [
+                "Производительность",
+                "Оптимизация",
+                "Скорость"
+              ]
+            },
+            {
+              "title": "Лучшие практики безопасности",
+              "description": "Как защитить приложение и данные",
+              "href": "#",
+              "tags": [
+                "Безопасность",
+                "Практики",
+                "Защита"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "title": "Частые вопросы",
+        "subtitle": "Быстрые ответы",
+        "faqs": [
+          {
+            "question": "Какие AI-сервисы поддерживает ShipBase?",
+            "answer": "ShipBase поддерживает популярные сервисы, такие как OpenAI, Anthropic, Google AI, и предоставляет единый интерфейс для работы с разными провайдерами."
+          },
+          {
+            "question": "Как кастомизировать интерфейс ShipBase?",
+            "answer": "ShipBase использует Tailwind CSS и Shadcn/UI, что упрощает стилизацию. Все компоненты настраиваемы и поддерживают переключение тем."
+          },
+          {
+            "question": "Поддерживает ли ShipBase несколько языков?",
+            "answer": "Да, в ShipBase встроена интернационализация. Сейчас доступны китайский, английский и японский; новые языки добавляются легко."
+          },
+          {
+            "question": "Как обновить версию ShipBase?",
+            "answer": "Обновляйтесь, подтягивая последний код через Git. Перед обновлением рекомендуем сделать резервную копию ваших изменений."
+          },
+          {
+            "question": "Какова производительность ShipBase?",
+            "answer": "ShipBase построен на Next.js 14+ с Server Components и поддержкой Edge Runtime, обеспечивая отличную производительность."
+          },
+          {
+            "question": "Как получить техподдержку?",
+            "answer": "Свяжитесь с нами по email или присоединяйтесь к Discord-сообществу для оперативной помощи."
+          }
+        ]
+      },
+      "contact": {
+        "title": "Нужна дополнительная помощь?",
+        "subtitle": "Свяжитесь с нашей поддержкой",
+        "description": "Если не нашли ответ в документации, мы готовы помочь.",
+        "emailButton": "Написать email",
+        "discordButton": "Вступить в Discord"
+      }
+    },
+    "contact": {
+      "title": "Связаться с RTVox",
+      "subtitle": "Обсудите с нами Text-to-Speech",
+      "description": "Вопросы по API RTVox TTS, голосам, ценам или партнёрству? Напишите нам, и мы ответим как можно быстрее.",
+      "contactMethodsTitle": "Способы связи",
+      "contactMethodsSubtitle": "Выберите канал под ваш запрос.",
+      "teamTitle": "Кому попадёт сообщение",
+      "teamSubtitle": "Мы направим письмо нужному специалисту.",
+      "responseTimeTitle": "Обычно отвечаем",
+      "responseTimeSubtitle": "Пн–Пт (часовые пояса США). Большинство запросов — в течение 1–2 рабочих дней.",
+      "contactMethods": [
+        {
+          "icon": "Zap",
+          "title": "Поддержка и технические вопросы",
+          "description": "Использование API, помощь с интеграцией и устранение неполадок.",
+          "action": "Написать в поддержку",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Support"
+        },
+        {
+          "icon": "Rocket",
+          "title": "Продажи и цены",
+          "description": "Тарифы, скидки за объём и enterprise-запросы.",
+          "action": "Связаться с продажами",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Sales"
+        },
+        {
+          "icon": "Users",
+          "title": "Партнёрства",
+          "description": "Креаторы, студии и продуктовые партнёрства.",
+          "action": "Предложить партнёрство",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Partnership"
+        },
+        {
+          "icon": "Shield",
+          "title": "Безопасность",
+          "description": "Сообщите об уязвимости или проблеме безопасности.",
+          "action": "Сообщить о безопасности",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+        }
+      ],
+      "team": [
+        {
+          "name": "Поддержка",
+          "email": "stormrobin50@gmail.com",
+          "description": "Помощь с интеграцией и вопросы по продукту"
+        },
+        {
+          "name": "Продажи",
+          "email": "stormrobin50@gmail.com",
+          "description": "Тарифы, enterprise и объём"
+        },
+        {
+          "name": "Партнёрства",
+          "email": "stormrobin50@gmail.com",
+          "description": "Партнёрские предложения и запросы СМИ"
+        }
+      ],
+      "responseTimes": [
+        {
+          "time": "В течение 1 рабочего дня",
+          "title": "Email",
+          "description": "Поддержка, продажи и партнёрства."
+        },
+        {
+          "time": "В течение 2 рабочих дней",
+          "title": "Enterprise",
+          "description": "Сложные требования и обсуждение кастомных голосов."
+        },
+        {
+          "time": "В течение 72 часов",
+          "title": "Безопасность",
+          "description": "Подтверждение и первичная оценка security-репортов."
+        }
+      ]
+    },
+    "status": {
+      "title": "Статус",
+      "subtitle": "Текущее состояние сервиса",
+      "description": "Статус платформы RTVox и Text-to-Speech API в реальном времени.",
+      "overview": {
+        "title": "Обзор системы",
+        "subtitle": "Мониторинг сервисов RTVox в реальном времени",
+        "allSystemsOperational": "Все системы работают штатно",
+        "lastUpdated": "Последнее обновление"
+      },
+      "services": {
+        "title": "Сервисы",
+        "subtitle": "Текущее состояние сервисов RTVox",
+        "api": {
+          "name": "TTS API",
+          "description": "Генерация речи и метаданные голосов"
+        },
+        "auth": {
+          "name": "Консоль и аутентификация",
+          "description": "Вход и доступ к аккаунту"
+        },
+        "payments": {
+          "name": "Биллинг",
+          "description": "Подписки, счета и платежи"
+        },
+        "database": {
+          "name": "Хранилище",
+          "description": "Данные проектов и хранение сгенерированного аудио"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "Доставка аудио и статических ассетов"
+        },
+        "monitoring": {
+          "name": "Мониторинг",
+          "description": "Метрики, алерты и обнаружение инцидентов"
+        },
+        "statusOperational": "Работает",
+        "statusDegraded": "Сниженная производительность",
+        "statusOutage": "Сбой сервиса",
+        "uptime": "Аптайм",
+        "lastIncident": "Последний инцидент",
+        "none": "Нет"
+      },
+      "subscribe": {
+        "title": "Получать обновления статуса",
+        "subtitle": "Уведомления по email или связь с поддержкой",
+        "emailSubscribe": "Обновления по email",
+        "rssSubscribe": "Связаться с поддержкой",
+        "description": "Подпишитесь по email на уведомления об инцидентах или свяжитесь с поддержкой в срочных случаях."
+      }
+    },
+    "privacy": {
+      "title": "Политика конфиденциальности",
+      "subtitle": "Как мы обрабатываем ваши данные",
+      "description": "Узнайте, как RTXox собирает, использует и защищает информацию для сервиса Text-to-Speech.",
+      "lastUpdated": "Последнее обновление: 11 января 2026",
+      "introduction": {
+        "title": "Введение",
+        "content": "Добро пожаловать в RTXox — сервис преобразования текста в речь (TTS) на базе ИИ. В этой политике описано, как мы собираем, используем и защищаем информацию при использовании RTXox."
+      },
+      "informationCollection": {
+        "title": "Сбор и использование информации",
+        "subtitle": "Мы собираем следующие типы данных, чтобы предоставлять RTXox и функцию Text-to-Speech:",
+        "accountInfo": {
+          "title": "Информация аккаунта",
+          "whatWeCollect": "Адрес электронной почты, имя (если указано), данные аутентификации и настройки аккаунта.",
+          "purpose": "Для создания и управления аккаунтом, поддержки и обеспечения безопасности доступа к RTXox."
+        },
+        "usageDetails": {
+          "title": "Данные использования",
+          "whatWeCollect": "Текст, отправленный для синтеза, выбранные голоса и настройки, количество символов, временные метки и базовые логи ошибок/диагностики.",
+          "purpose": "Для генерации аудио, отображения использования и лимитов, устранения проблем и улучшения RTXox."
+        },
+        "deviceInfo": {
+          "title": "Информация об устройстве",
+          "whatWeCollect": "Технические данные: тип устройства, ОС, браузер, IP‑адрес и т. п.",
+          "purpose": "Для надежной и безопасной работы сервиса и совместимости."
+        },
+        "cookies": {
+          "title": "Файлы cookie",
+          "whatWeCollect": "Небольшие файлы на вашем устройстве для сохранения сессии и предпочтений (например, языка).",
+          "purpose": "Для базовой функциональности, улучшения опыта и персонализации настроек."
+        },
+        "paymentInfo": {
+          "title": "Платежные данные",
+          "whatWeCollect": "Контакты для выставления счетов и метаданные транзакций. Платежные реквизиты (например, полный номер карты) обрабатываются платежными провайдерами и не хранятся на наших серверах.",
+          "purpose": "Для обработки платежей, управления подписками/кредитами и предотвращения мошенничества."
+        }
+      },
+      "dataStorage": {
+        "title": "Хранение и безопасность данных",
+        "content": "Мы серьезно относимся к безопасности информации и применяем разумные меры (шифрование при передаче, контроль доступа и т. д.). Если вы генерируете аудио, мы можем хранить созданные файлы и связанные метаданные, чтобы предоставить загрузку и историю генераций. Срок хранения зависит от настроек, тарифа и юридических требований. Ни один способ передачи или хранения не гарантирует 100% безопасности."
+      },
+      "informationSharing": {
+        "title": "Передача и раскрытие информации",
+        "content": "Мы не продаем и не передаем персональные данные третьим лицам, кроме случаев:",
+        "circumstances": [
+          "Для генерации речи: можем передавать ваш текст и настройки генерации сторонним TTS‑провайдерам как подрядчикам.",
+          "Для предоставления сервиса: инфраструктурным, хранилищным и аналитическим провайдерам, помогающим нам работать, при наличии соответствующих мер защиты.",
+          "Для обработки платежей: платежным провайдерам для биллинга и предотвращения мошенничества.",
+          "Исполнение юридических обязательств или законных запросов госорганов.",
+          "Защита прав, собственности или безопасности нас, пользователей или третьих лиц."
+        ]
+      },
+      "policyChanges": {
+        "title": "Изменения политики",
+        "content": "Мы можем обновлять эту политику. О изменениях сообщим публикацией на этой странице и обновлением даты выше. Рекомендуем периодически проверять обновления."
+      },
+      "contactUs": {
+        "title": "Контакты",
+        "content": "По вопросам политики конфиденциальности и обработки данных свяжитесь с нами:",
+        "copyrightOwner": "Правообладатель: rtxox.com",
+        "email": "Email: support@rtxox.com"
+      },
+      "consent": {
+        "content": "Используя RTXox, вы соглашаетесь с этой политикой конфиденциальности и ее условиями. Спасибо за доверие."
+      }
+    },
+    "terms": {
+      "title": "Условия обслуживания",
+      "subtitle": "Условия использования RTVox",
+      "description": "Эти условия регулируют ваш доступ к RTVox и использование наших сервисов Text-to-Speech (TTS).",
+      "lastUpdated": "Последнее обновление: 1 января 2024",
+      "introduction": {
+        "title": "Введение и принятие условий",
+        "content": "Добро пожаловать в **RTVox**. Настоящие Условия (\"Условия\") регулируют ваш доступ к веб‑сайту, приложениям и API Text-to-Speech (\"TTS\") RTVox (в совокупности — \"Сервис\"). Используя Сервис, вы соглашаетесь с Условиями. Если вы не согласны — не используйте Сервис."
+      },
+      "serviceUse": {
+        "title": "Использование сервиса",
+        "content": "RTVox предоставляет инструменты для генерации речи из текста, управления проектами и доступа к TTS‑функциям через API. Вы обязуетесь соблюдать применимое законодательство и несете ответственность за отправляемый контент и за созданное/распространяемое аудио."
+      },
+      "userAccounts": {
+        "title": "Аккаунты и регистрация",
+        "content": "Для доступа к отдельным функциям нужен аккаунт. Предоставляйте точные данные при регистрации. Вы отвечаете за конфиденциальность учетных данных и все действия в аккаунте. Сообщайте нам о несанкционированном доступе."
+      },
+      "intellectualProperty": {
+        "title": "Контент и права ИС",
+        "content": "Сервис (включая ПО, сайт, API, каталог голосов и документацию) принадлежит RTVox или его лицензиарам и защищен законами об интеллектуальной собственности.",
+        "points": [
+          "Вы сохраняете права на отправляемый вами текст. При соблюдении Условий вы можете использовать сгенерированное аудио.",
+          "Запрещено использовать Сервис с нарушением прав третьих лиц (авторские права, товарные знаки, приватность, право на изображение/публичность). Для некоторых голосов или функций могут действовать дополнительные ограничения."
+        ]
+      },
+      "prohibitedActivities": {
+        "title": "Запрещенные действия",
+        "content": "Запрещается:",
+        "activities": [
+          "Использовать Сервис для незаконных, вредоносных, вводящих в заблуждение или злоупотребляющих целей",
+          "Выдавать себя за других, заниматься голосовым мошенничеством или создавать аудио для обмана (включая deepfake без согласия)",
+          "Нарушать права ИС, приватности или публичности третьих лиц",
+          "Пытаться обходить лимиты, меры безопасности или ограничения доступа",
+          "Реверс‑инжиниринг, скрейпинг или вмешательство в стабильность/производительность Сервиса"
+        ]
+      },
+      "privacyData": {
+        "title": "Конфиденциальность и сбор данных",
+        "content": "RTVox может собирать следующие типы данных для работы и улучшения Сервиса:",
+        "dataTypes": [
+          "Данные аккаунта: информация при создании аккаунта",
+          "Данные использования: метрики использования API и функций",
+          "Данные контента: отправленный текст и сгенерированное аудио (если необходимо для Сервиса)",
+          "Данные устройства и логи: сведения об устройстве и логи доступа",
+          "Платежные данные: информация для обработки платежей (если применимо)"
+        ],
+        "privacyPolicy": "Подробнее смотрите в нашей Политике конфиденциальности."
+      },
+      "pricingPayments": {
+        "title": "Цены и платежи",
+        "points": [
+          "Планы и цены (включая оплату по факту использования) могут меняться с уведомлением, когда это требуется",
+          "Платежи не возвращаются, кроме случаев, предусмотренных законом или явно указанных",
+          "Вы отвечаете за все списания по аккаунту, включая применимые налоги",
+          "Неуплата может привести к приостановке или прекращению доступа к Сервису"
+        ]
+      },
+      "termination": {
+        "title": "Прекращение доступа",
+        "content": "Мы можем приостановить или прекратить доступ по нашему усмотрению без уведомления, если считаем, что нарушены Условия или это наносит вред пользователям, нам или третьим лицам."
+      },
+      "warranties": {
+        "title": "Отказ от гарантий",
+        "content": "Сервис предоставляется «как есть» и «как доступно». Мы не гарантируем точность, надежность или доступность и отказываемся от гарантий в максимально допустимой законом степени."
+      },
+      "liability": {
+        "title": "Ограничение ответственности",
+        "content": "В пределах, разрешенных законом, RTVox не несет ответственности за любые косвенные, случайные, особые, последующие или штрафные убытки, связанные с использованием или невозможностью использования Сервиса."
+      },
+      "indemnification": {
+        "title": "Возмещение убытков",
+        "content": "Вы соглашаетесь возмещать и ограждать RTVox, аффилированных лиц и их сотрудников от претензий, убытков и расходов (включая гонорары юристов), возникших из использования Сервиса или нарушения Условий."
+      },
+      "governingLaw": {
+        "title": "Применимое право и споры",
+        "content": "Условия регулируются законодательством юрисдикции деятельности RTVox без учета коллизионных норм. Споры решаются в соответствии с применимым правом."
+      },
+      "changes": {
+        "title": "Изменения условий",
+        "content": "Мы можем обновлять Условия в любое время. Изменения вступают в силу сразу после публикации. Продолжая пользоваться сервисом, вы принимаете обновленные условия."
+      },
+      "contact": {
+        "title": "Контакты",
+        "content": "По вопросам Условий пишите на stormrobin50@gmail.com."
+      },
+      "acknowledgment": {
+        "content": "Используя RTVox, вы подтверждаете, что прочитали, поняли и согласны с Условиями."
+      }
+    },
+    "cookies": {
+      "title": "Политика использования файлов cookie",
+      "subtitle": "Как мы используем cookie",
+      "description": "Узнайте, как RTVox использует cookie и аналогичные технологии, чтобы обеспечить надежную работу сервиса и улучшить ваш опыт.",
+      "lastUpdated": "Последнее обновление: 1 января 2024",
+      "introduction": {
+        "title": "Что такое cookie",
+        "content": "Cookie — небольшие текстовые файлы, сохраняемые на вашем устройстве при посещении сайта. Они широко применяются для корректной работы сайтов и предоставления информации владельцам."
+      },
+      "howWeUseCookies": {
+        "title": "Как мы используем cookie",
+        "subtitle": "Cookie помогают улучшить опыт, анализировать трафик и персонализировать контент и рекламу.",
+        "essential": {
+          "title": "Необходимые cookie",
+          "description": "Нужны для корректной работы сайта и не могут быть отключены. Обычно устанавливаются в ответ на действия, такие как настройка приватности, вход или заполнение форм.",
+          "examples": [
+            "Поддержание авторизации",
+            "Запоминание языка",
+            "Обеспечение безопасности сайта"
+          ]
+        },
+        "analytics": {
+          "title": "Аналитические cookie",
+          "description": "Помогают понять, как посетители используют сайт, собирая данные анонимно.",
+          "examples": [
+            "Google Analytics — анализ использования",
+            "Статистика посещений",
+            "Анализ поведения пользователей"
+          ]
+        },
+        "functional": {
+          "title": "Функциональные cookie",
+          "description": "Обеспечивают расширенную функциональность и персонализацию. Их устанавливаем мы или третьи стороны.",
+          "examples": [
+            "Запоминание настроек",
+            "Персональные рекомендации",
+            "Интеграция соцсетей"
+          ]
+        },
+        "marketing": {
+          "title": "Маркетинговые cookie",
+          "description": "Используются для отслеживания пользователей на разных сайтах, чтобы показывать релевантную рекламу.",
+          "examples": [
+            "Персонализация рекламы",
+            "Отслеживание конверсий",
+            "Ремаркетинговые кампании"
+          ]
+        }
+      },
+      "cookieTypes": {
+        "title": "Типы cookie, которые мы используем",
+        "subtitle": "Подробнее о различных типах cookie",
+        "sessionCookies": {
+          "title": "Сессионные cookie",
+          "description": "Временные файлы, удаляются при закрытии браузера. Поддерживают состояние сессии во время просмотра сайта."
+        },
+        "persistentCookies": {
+          "title": "Постоянные cookie",
+          "description": "Хранятся дольше — до истечения срока или удаления. Запоминают предпочтения для следующего визита."
+        },
+        "firstPartyCookies": {
+          "title": "Собственные cookie",
+          "description": "Устанавливаются нами и улучшают функциональность и удобство."
+        },
+        "thirdPartyCookies": {
+          "title": "Сторонние cookie",
+          "description": "Устанавливаются другими сайтами — обычно для рекламы и аналитики."
+        }
+      },
+      "manageCookies": {
+        "title": "Управление cookie",
+        "subtitle": "Вы можете контролировать используемые типы",
+        "description": "Настройте cookie в браузере или в нашем центре предпочтений. Отключение некоторых cookie может повлиять на работу сайта.",
+        "browserSettings": {
+          "title": "Настройки браузера",
+          "description": "В большинстве браузеров можно управлять cookie в настройках.",
+          "instructions": [
+            "Chrome: Настройки > Конфиденциальность и безопасность > Файлы cookie и данные сайтов",
+            "Firefox: Настройки > Приватность и защита > Файлы cookie и данные сайтов",
+            "Safari: Настройки > Конфиденциальность > Файлы cookie и данные сайтов",
+            "Edge: Настройки > Файлы cookie и разрешения сайтов"
+          ]
+        },
+        "optOut": {
+          "title": "Отказ от сторонних cookie",
+          "description": "Можно отказаться от некоторых сторонних cookie, особенно рекламных.",
+          "links": [
+            "Отключение Google Analytics",
+            "Настройки рекламы Facebook",
+            "Отказ в других рекламных сетях"
+          ]
+        }
+      },
+      "dataRetention": {
+        "title": "Сроки хранения данных",
+        "content": "Срок хранения cookie зависит от типа и цели. Сессионные удаляются сразу после закрытия браузера, постоянные — от нескольких месяцев до лет."
+      },
+      "updates": {
+        "title": "Обновления политики",
+        "content": "Мы можем обновлять эту Политику. Изменения публикуем на этой странице и, при необходимости, сообщаем дополнительно. Рекомендуем периодически проверять обновления."
+      },
+      "contact": {
+        "title": "Контакты",
+        "content": "По вопросам этой Политики пишите нам:",
+        "email": "stormrobin50@gmail.com"
+      },
+      "consent": {
+        "content": "Продолжая пользоваться RTVox, вы соглашаетесь на использование cookie согласно этой Политике."
+      }
+    },
+    "login": {
+      "title": "Вход",
+      "subtitle": "С возвращением",
+      "description": "Войдите в аккаунт, чтобы продолжить работу с ShipBase."
+    },
+    "signup": {
+      "title": "Начать",
+      "subtitle": "Создайте аккаунт",
+      "description": "Присоединяйтесь к тысячам разработчиков, создающих отличные приложения с ShipBase."
+    },
+    "profile": {
+      "title": "Профиль пользователя — ShipBase",
+      "subtitle": "Просматривайте и управляйте данными",
+      "description": "Просмотр и управление информацией аккаунта",
+      "basicInfo": {
+        "title": "Основная информация",
+        "description": "Ваши персональные данные",
+        "emailLabel": "Электронная почта",
+        "registrationDate": "Дата регистрации",
+        "unknown": "Неизвестно"
+      },
+      "accountStatus": {
+        "title": "Состояние аккаунта",
+        "description": "Безопасность вашего аккаунта",
+        "emailVerification": "Подтверждение email",
+        "accountStatus": "Статус аккаунта",
+        "loginMethod": "Способ входа",
+        "verified": "Подтверждён",
+        "unverified": "Не подтверждён",
+        "normal": "Нормально",
+        "oauth": "OAuth",
+        "emailLogin": "Вход по email"
+      },
+      "actions": {
+        "editProfile": "Редактировать профиль",
+        "changePassword": "Сменить пароль"
+      },
+      "noNameSet": "Имя не указано"
+    },
+    "membership": {
+      "title": "Центр подписок — ShipBase",
+      "subtitle": "Управляйте подпиской и привилегиями",
+      "description": "Настраивайте тариф и преимущества подписки",
+      "currentPlan": {
+        "title": "Текущий план",
+        "description": "Статус подписки и использование",
+        "freeVersion": "Бесплатная версия",
+        "paidVersion": "Платная версия"
+      },
+      "usage": {
+        "apiCalls": "Вызовы API",
+        "projectCount": "Количество проектов",
+        "supportLevel": "Уровень поддержки",
+        "remainingThisMonth": "Осталось в этом месяце",
+        "maxLimit": "Максимальный лимит",
+        "responseTime": "Время ответа",
+        "priority": "Приоритет",
+        "standard": "Стандарт"
+      },
+      "upgradePlan": {
+        "title": "Обновление тарифа",
+        "currentPlan": "Текущий план",
+        "freeUse": "Бесплатное использование",
+        "upgradePlan": "Обновить план"
+      },
+      "billingHistory": {
+        "title": "История платежей",
+        "description": "Подписки и платежные операции",
+        "noRecords": "Нет записей",
+        "upgradeMessage": "После перехода на платный план здесь появится подробная история платежей",
+        "table": {
+          "date": "Дата",
+          "description": "Описание",
+          "amount": "Сумма",
+          "status": "Статус",
+          "action": "Действие",
+          "view": "Просмотр"
+        },
+        "status": {
+          "pending": "Ожидается",
+          "paid": "Оплачено",
+          "failed": "Ошибка",
+          "cancelled": "Отменено",
+          "refunded": "Возврат"
+        }
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": "Free",
+          "price": 0,
+          "period": "Навсегда",
+          "description": "Подходит для индивидуальных пользователей и небольших проектов",
+          "features": [
+            "1 000 вызовов API в месяц",
+            "До 3 проектов",
+            "Базовая поддержка",
+            "Стандартная библиотека шаблонов"
+          ],
+          "current": false
+        },
+        {
+          "id": "pro",
+          "name": "Professional",
+          "price": 29,
+          "period": "в месяц",
+          "description": "Подходит для малых и средних команд",
+          "features": [
+            "50 000 вызовов API в месяц",
+            "Неограниченные проекты",
+            "Приоритетная поддержка",
+            "Расширенная библиотека шаблонов",
+            "Продвинутая аналитика",
+            "Совместная работа в команде"
+          ],
+          "current": false
+        },
+        {
+          "id": "enterprise",
+          "name": "Enterprise",
+          "price": 99,
+          "period": "в месяц",
+          "description": "Для крупных предприятий",
+          "features": [
+            "Безлимитные вызовы API",
+            "Неограниченные проекты",
+            "24/7 выделенная поддержка",
+            "Все библиотеки шаблонов",
+            "Аналитика уровня Enterprise",
+            "Кастомные интеграции",
+            "SLA-гарантия"
+          ],
+          "current": false
+        }
+      ]
+    },
+    "orders": {
+      "title": "Центр заказов",
+      "subtitle": "Управляйте всеми заказами",
+      "description": "Просматривайте и управляйте историей заказов",
+      "ordersList": {
+        "title": "Список заказов",
+        "subtitle": "Все ваши заказы",
+        "noOrders": "Заказы не найдены",
+        "loading": "Загрузка...",
+        "error": "Не удалось загрузить заказы",
+        "retry": "Повторить"
+      },
+      "orderCard": {
+        "orderNumber": "Номер заказа",
+        "status": "Статус",
+        "amount": "Сумма",
+        "product": "Продукт",
+        "createdAt": "Создан",
+        "paidAt": "Оплачен",
+        "actions": "Действия",
+        "viewDetails": "Подробнее",
+        "refreshStatus": "Обновить статус"
+      },
+      "status": {
+        "pending": "Ожидается",
+        "paid": "Оплачен",
+        "failed": "Ошибка",
+        "cancelled": "Отменён",
+        "refunded": "Возврат"
+      },
+      "filters": {
+        "title": "Фильтр и поиск",
+        "all": "Все",
+        "pending": "Ожидается",
+        "paid": "Оплачен",
+        "failed": "Ошибка",
+        "cancelled": "Отменён",
+        "refunded": "Возврат"
+      },
+      "search": {
+        "placeholder": "Поиск по номеру заказа или названию продукта…"
+      },
+      "refresh": "Обновить",
+      "pagination": {
+        "previous": "Назад",
+        "next": "Далее",
+        "showing": "Показано",
+        "of": "из",
+        "results": "результатов"
+      },
+      "orderDetails": {
+        "title": "Детали заказа",
+        "subtitle": "Подробная информация о заказе",
+        "orderInfo": {
+          "orderNumber": "Номер заказа",
+          "status": "Статус",
+          "createdAt": "Создан",
+          "paidAt": "Оплачен",
+          "cancelledAt": "Отменён",
+          "amount": "Сумма",
+          "currency": "Валюта",
+          "paymentProvider": "Платёжный провайдер",
+          "customerEmail": "Email клиента"
+        },
+        "productInfo": {
+          "title": "Информация о продукте",
+          "productName": "Название",
+          "productType": "Тип",
+          "productId": "ID продукта"
+        },
+        "paymentInfo": {
+          "title": "Платёжная информация",
+          "provider": "Провайдер",
+          "requestId": "ID платёжного запроса",
+          "sessionId": "ID платёжной сессии"
+        },
+        "customerInfo": {
+          "title": "Информация о клиенте",
+          "email": "Email"
+        },
+        "orderItems": {
+          "title": "Позиции заказа",
+          "productName": "Товар",
+          "description": "Описание",
+          "unitPrice": "Цена за единицу",
+          "quantity": "Количество",
+          "totalPrice": "Итого"
+        },
+        "actions": {
+          "back": "Назад",
+          "refreshStatus": "Обновить статус"
+        },
+        "status": {
+          "pending": "Ожидается",
+          "paid": "Оплачен",
+          "failed": "Ошибка",
+          "cancelled": "Отменён",
+          "refunded": "Возврат"
+        },
+        "loading": "Загрузка...",
+        "error": "Не удалось загрузить детали заказа",
+        "retry": "Повторить",
+        "notFound": "Заказ не найден"
+      }
+    },
+    "dashboard": {
+      "title": "Панель",
+      "subtitle": "Обзор",
+      "description": "Быстрый доступ к данным и действиям",
+      "welcomeMessage": "Рады видеть снова!",
+      "stats": {
+        "title": "Общая статистика",
+        "subtitle": "Данные вашего аккаунта",
+        "cards": [
+          {
+            "title": "Всего заказов",
+            "value": "0",
+            "change": "0% за месяц",
+            "trend": "neutral"
+          },
+          {
+            "title": "Совокупная выручка",
+            "value": "$0",
+            "change": "0% за месяц",
+            "trend": "neutral"
+          },
+          {
+            "title": "Заказы в ожидании",
+            "value": "0",
+            "change": "Подробнее",
+            "trend": "neutral"
+          },
+          {
+            "title": "Статус аккаунта",
+            "value": "Активен",
+            "change": "Работает нормально",
+            "trend": "up"
+          }
+        ]
+      },
+      "recentActivity": {
+        "title": "Недавняя активность",
+        "subtitle": "Действия в аккаунте",
+        "noActivity": "Записей нет",
+        "activities": [
+          {
+            "action": "Аккаунт создан",
+            "time": "Только что",
+            "icon": "UserPlus"
+          }
+        ]
+      },
+      "quickActions": {
+        "title": "Быстрые действия",
+        "subtitle": "Часто используемые функции",
+        "actions": [
+          {
+            "title": "Создать заказ",
+            "description": "Оформите новый заказ",
+            "icon": "ShoppingCart",
+            "href": "/pricing"
+          },
+          {
+            "title": "Просмотр заказов",
+            "description": "Управляйте вашими заказами",
+            "icon": "Package",
+            "href": "/orders"
+          },
+          {
+            "title": "Настройки аккаунта",
+            "description": "Редактируйте профиль",
+            "icon": "Settings",
+            "href": "/profile"
+          },
+          {
+            "title": "Подписка",
+            "description": "Обновите тариф",
+            "icon": "Crown",
+            "href": "/membership"
+          }
+        ]
+      }
+    },
+    "blogs": {
+      "title": "Блог",
+      "subtitle": "Свежие статьи",
+      "description": "Читайте наш тех-блог и новости проекта",
+      "filters": {
+        "all": "Все",
+        "growthHacking": "Growth Hacking",
+        "marketing": "Маркетинг",
+        "nextjsTechniques": "Техники Next.js"
+      },
+      "endOfPosts": "Вы просмотрели все записи",
+      "readMore": "Читать дальше",
+      "postedOn": "Опубликовано"
+    },
+    "adminBlogs": {
+      "title": "Управление блогом",
+      "subtitle": "Создание и редактирование записей (только для админов)",
+      "description": "Создавайте, редактируйте и управляйте постами",
+      "list": {
+        "title": "Список записей",
+        "subtitle": "Все посты блога",
+        "noBlogs": "Записей не найдено",
+        "createNew": "Создать запись"
+      },
+      "table": {
+        "title": "Заголовок",
+        "author": "Автор",
+        "status": "Статус",
+        "visibility": "Видимость",
+        "featured": "Закреплено",
+        "createdAt": "Создано",
+        "actions": "Действия",
+        "edit": "Редактировать",
+        "delete": "Удалить"
+      },
+      "edit": {
+        "title": "Редактирование записи",
+        "subtitle": "Правка поста (только для админов)",
+        "form": {
+          "language": "Язык записи",
+          "title": "Заголовок",
+          "slug": "Slug",
+          "description": "Описание",
+          "tags": "Теги",
+          "status": "Статус",
+          "visibility": "Видимость",
+          "featured": "Закрепить",
+          "featuredDescription": "Закрепить пост вверху",
+          "generateSlug": "Сгенерировать slug",
+          "slugHelper": "Автогенерация slug работает только для английских заголовков. Для других языков введите вручную.",
+          "titleHelper": "Рекомендуемая длина — 60 символов",
+          "descriptionHelper": "Рекомендуемая длина — 160 символов"
+        },
+        "actions": {
+          "cancel": "Отмена",
+          "update": "Обновить запись",
+          "create": "Создать запись"
+        },
+        "status": {
+          "draft": "Черновик",
+          "published": "Опубликовано"
+        },
+        "visibility": {
+          "public": "Публично",
+          "private": "Приватно",
+          "subscribers": "Подписчики"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2254 @@
+{
+  "home": {
+    "badgeLabel": "2025🚀 شحن الآن",
+    "heroTitle": "RTVox — حوّل النص إلى كلام.",
+    "heroDescription": "RTVox هو استوديو تحويل النص إلى كلام بأصوات Google. الصق نصاً، اختر صوتاً، وأنشئ صوتاً طبيعياً خلال ثوانٍ.",
+    "ctaPrimary": "تحويل النص إلى كلام",
+    "ctaSecondary": "قراءة الوثائق",
+    "watchDemo": "شاهد العرض التوضيحي",
+    "viewDetails": "عرض التفاصيل",
+    "promotionText": "🎁 خصم 100 دولار لأول 1000 عميل",
+    "userCount": "من أكثر من 250 مستخدم سعيد",
+    "sampleVoicesTitle": "نماذج الأصوات",
+    "sampleVoicesSubtitle": "استمع إلى الفرق. يلتقط الذكاء الاصطناعي لدينا كل تفصيلة ونَفَس وعاطفة.",
+    "sampleVoicesOriginalLabel": "الأصلي",
+    "sampleVoicesCloneLabel": "نسخة بالذكاء الاصطناعي",
+    "sampleVoicesOriginalName": "Brian",
+    "sampleVoicesCloneName": "Brian (AI)",
+    "sampleOriginalAvatarText": "B",
+    "sampleCloneAvatarText": "AI",
+    "sampleVoicesPlayAriaLabel": "تشغيل العيّنة",
+    "sampleVoicesPrevAriaLabel": "العينة السابقة",
+    "sampleVoicesNextAriaLabel": "العينة التالية",
+    "sampleVoicesSets": [
+      {
+        "originalName": "Brian",
+        "cloneName": "Brian (AI)",
+        "originalAvatarText": "B",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Alice",
+        "cloneName": "Alice (AI)",
+        "originalAvatarText": "A",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Sophia",
+        "cloneName": "Sophia (AI)",
+        "originalAvatarText": "S",
+        "cloneAvatarText": "AI"
+      }
+    ],
+    "voiceCloningKicker": "استنساخ الصوت بالذكاء الاصطناعي",
+    "voiceCloningTitle": "استنساخ الصوت بالذكاء الاصطناعي\nأنشئ صوت ذكاء اصطناعي فريدًا خلال ثوانٍ",
+    "voiceCloningDescription": "مع استنساخ الصوت الفوري، يمكنك إعادة إنشاء صوتك وأي صوت مفضل لديك خلال بضع ثوانٍ فقط.",
+    "voiceCloningPrimaryCta": "ابدأ استنساخ الصوت",
+    "voiceCloningSecondaryCta": "عرض خطط الأسعار",
+    "voiceCloningHighlights": [
+      {
+        "title": "تركيب صوت عالي الجودة",
+        "description": "اختبر الجيل التالي من تقنية استنساخ الصوت التي تلتقط كل تفصيلة من الصوت الأصلي بدقة. يضمن الذكاء الاصطناعي المتقدم لدينا أن يحافظ الصوت المستنسخ على التعبير الطبيعي والعمق العاطفي وأسلوب الحديث الشخصي."
+      },
+      {
+        "title": "دعم متعدد اللغات",
+        "description": "وسّع استنساخ صوتك عالميًا مع دعم 8 لغات رئيسية. سواء كانت الإنجليزية أو اليابانية أو الكورية أو الصينية أو الفرنسية أو الألمانية أو العربية أو الإسبانية، تحافظ تقنيتنا على اللكنة الأصيلة والفروق اللغوية الدقيقة لكل لغة."
+      }
+    ],
+    "voiceCloningDemoOriginalLabel": "الأصل",
+    "voiceCloningDemoCloneLabel": "النسخة",
+    "techStackTitle": "ShipBase مبني على أكتاف العمالقة",
+    "techStackItems": [
+      {
+        "name": "Next.js",
+        "description": "إطار عمل React الكامل"
+      },
+      {
+        "name": "React",
+        "description": "مكتبة واجهة المستخدم"
+      },
+      {
+        "name": "TailwindCSS",
+        "description": "إطار عمل CSS للمتأداة"
+      },
+      {
+        "name": "Shadcn/UI",
+        "description": "مكتبة المكونات الحديثة"
+      },
+      {
+        "name": "Vercel",
+        "description": "منصة النشر"
+      }
+    ],
+    "featuresTitle": "ما هو ShipBase",
+    "featuresSubtitle": "ShipBase هو قالب NextJS لبناء شركات SaaS للذكاء الاصطناعي. مبني بمجموعة متنوعة من القوالب والمكونات.",
+    "features": [
+      {
+        "title": "قوالب جاهزة للاستخدام",
+        "description": "اختر من بين عشرات قوالب SaaS للذكاء الاصطناعي الجاهزة للإنتاج لبدء مشروعك بسرعة."
+      },
+      {
+        "title": "إعداد البنية التحتية",
+        "description": "احصل على وصول فوري للبنية التحتية القابلة للتوسع مع أفضل الممارسات المدمجة."
+      },
+      {
+        "title": "النشر السريع",
+        "description": "انشر تطبيق SaaS للذكاء الاصطناعي الخاص بك إلى الإنتاج في ساعات، وليس أيام."
+      }
+    ],
+    "benefitsTitle": "لماذا تختار ShipBase",
+    "benefitsSubtitle": "احصل على كل ما تحتاجه لإطلاق شركة الذكاء الاصطناعي - من القوالب الجاهزة إلى الدعم الفني.",
+    "benefits": [
+      {
+        "title": "إطار عمل كامل",
+        "description": "مبني على Next.js مع المصادقة والمدفوعات ودمج الذكاء الاصطناعي - كل شيء يعمل بشكل جاهز."
+      },
+      {
+        "title": "مكتبة قوالب غنية",
+        "description": "اختر من القوالب التي تناسب احتياجاتك وابدأ البناء بسرعة."
+      },
+      {
+        "title": "الإرشاد الفني",
+        "description": "احصل على الدعم الفني الاحترافي لمساعدتك على البدء بسرعة."
+      }
+    ],
+    "launchStepsTitle": "كيفية الإطلاق مع ShipBase",
+    "launchStepsSubtitle": "اجعل شركة SaaS للذكاء الاصطناعي تعمل في ثلاث خطوات بسيطة:",
+    "launchSteps": [
+      {
+        "step": "1",
+        "title": "احصل على ShipBase",
+        "description": "اشتري ShipBase بدفع لمرة واحدة. تحقق من بريدك الإلكتروني للرمز والوثائق."
+      },
+      {
+        "step": "2",
+        "title": "ابدأ مشروعك",
+        "description": "اقرأ الوثائق واستنسخ كود ShipBase. ابدأ في بناء شركة SaaS للذكاء الاصطناعي الخاصة بك."
+      },
+      {
+        "step": "3",
+        "title": "قم بتخصيص مشروعك",
+        "description": "قم بتعديل القالب ببياناتك ومحتواك. احتياجات وظائف الذكاء الاصطناعي المحددة."
+      },
+      {
+        "step": "4",
+        "title": "انشر إلى الإنتاج",
+        "description": "انشر مشروعك إلى الإنتاج بخطوات قليلة وابدأ في خدمة العملاء على الفور."
+      }
+    ],
+    "keyFeaturesTitle": "الميزات الرئيسية لـ ShipBase",
+    "keyFeaturesSubtitle": "كل ما تحتاجه لإطلاق شركة SaaS للذكاء الاصطناعي بسرعة وكفاءة.",
+    "keyFeatures": [
+      {
+        "title": "قالب Next.js",
+        "description": "قوالب Next.js جاهزة للإنتاج مع بنية محسّنة لمحركات البحث ودعم الترجمة."
+      },
+      {
+        "title": "المصادقة والمدفوعات",
+        "description": "دمج Google OAuth وتسجيل الدخول بنقرة واحدة ومعالجة المدفوعات عبر Stripe."
+      },
+      {
+        "title": "البنية التحتية للبيانات",
+        "description": "دمج Supabase المدمج لتخزين البيانات الموثوق والقابل للتوسع."
+      },
+      {
+        "title": "النشر بنقرة واحدة",
+        "description": "نشر سلس إلى Vercel أو Cloudflare مع الإعداد الآلي."
+      },
+      {
+        "title": "تحليلات الأعمال",
+        "description": "دمج Google Analytics و Search Console لتتبع النمو."
+      },
+      {
+        "title": "البنية التحتية الجاهزة للذكاء الاصطناعي",
+        "description": "دمج الذكاء الاصطناعي المُعد مسبقًا مع نظام الاعتمادات المدمج وبيع API."
+      }
+    ],
+    "testimonialsTitle": "ماذا يقول المستخدمون عن ShipBase",
+    "testimonialsSubtitle": "استمع من المطورين والمؤسسين الذين أطلقوا شركات الذكاء الاصطناعي الخاصة بهم مع ShipBase.",
+    "testimonials": [
+      {
+        "quote": "جعل ShipBase الرحلة من الفكرة إلى المنتج أبسط من أي وقت مضى. قوالبها الشاملة والسكريبتات والبنية التحتية الأساسية تعني أنني بالكاد أحتاج إلى قضاء الوقت في التطوير الأساسي. أوصي به بشدة للمؤسسين الذين يتطلعون لإطلاق أعمال SaaS الخاصة بهم بسرعة.",
+        "author": "مؤلف AITDK",
+        "role": "مطور مستقل"
+      },
+      {
+        "quote": "جعل ShipBase من السهل جدًا إعداد المدفوعات والتعامل مع جميع تفاصيل التجارة، حتى نتمكن من البقاء مركزين بالكامل على بناء الميزات المهمة. إذا كنت تبحث عن شحن وتوسيع SaaS للذكاء الاصطناعي بسرعة، فإن ShipBase هو الخيار الواضح!",
+        "author": "Scar",
+        "role": "مهندس الواجهة الأمامية"
+      },
+      {
+        "quote": "استخدمت ShipBase وأطلقت موقعًا جديدًا في 8 دقائق، بما في ذلك تسجيل الدخول/الدفع، رائع جدًا!",
+        "author": "Lafe",
+        "role": "قائد تقني"
+      }
+    ],
+    "productShowcaseTitle": "شركات SaaS للذكاء الاصطناعي المبنية مع ShipBase",
+    "productShowcaseSubtitle": "شاهد تطبيقات SaaS للذكاء الاصطناعي الرائعة المبنية مع ShipBase",
+    "showcaseItems": [
+      {
+        "name": "Raphael AI",
+        "description": "إنشاء صور مذهلة بتقنية الذكاء الاصطناعي في ثوانٍ",
+        "image": "/api/placeholder/400/300",
+        "category": "توليد صور بالذكاء الاصطناعي"
+      },
+      {
+        "name": "SiteSnapper",
+        "description": "التقاط أي موقع ويب بنقرة واحدة",
+        "image": "/api/placeholder/400/300",
+        "category": "أدوات المواقع"
+      },
+      {
+        "name": "SEO Combine",
+        "description": "جميع أدوات SEO مجمعة في مكان واحد",
+        "image": "/api/placeholder/400/300",
+        "category": "أدوات SEO"
+      },
+      {
+        "name": "TrendsBar",
+        "description": "أداة تحليل Google Trends",
+        "image": "/api/placeholder/400/300",
+        "category": "تحليلات البيانات"
+      },
+      {
+        "name": "Deepseek Artifacts",
+        "description": "إنشاء تطبيقات React باستخدام النموذج مفتوح المصدر الرائد في العالم",
+        "image": "/api/placeholder/400/300",
+        "category": "تطوير الذكاء الاصطناعي"
+      },
+      {
+        "name": "Rednote Club",
+        "description": "شارك لحظات حياتك الجميلة في Rednote",
+        "image": "/api/placeholder/400/300",
+        "category": "منصة اجتماعية"
+      }
+    ],
+    "statsTitle": "الناس يحبون ShipBase",
+    "statsSubtitle": "لسهولة استخدامه وسرعة شحنه",
+    "stats": [
+      {
+        "number": "250+",
+        "label": "عميل",
+        "description": "يثقون بنا"
+      },
+      {
+        "number": "30+",
+        "label": "مكون",
+        "description": "مدمج"
+      },
+      {
+        "number": "5",
+        "label": "دقائق",
+        "description": "شحن سريع في"
+      }
+    ],
+    "faqTitle": "الأسئلة الشائعة حول ShipBase",
+    "faqSubtitle": "هل لديك سؤال آخر؟ تواصل معنا على Discord أو عبر البريد الإلكتروني.",
+    "faqs": [
+      {
+        "question": "ما هو ShipBase بالضبط وكيف يعمل؟",
+        "answer": "ShipBase هو قالب NextJS شامل مصمم خصيصًا لبناء شركات SaaS للذكاء الاصطناعي. يوفر قوالب جاهزة للاستخدام وإعداد البنية التحتية وأدوات النشر التي تساعدك على إطلاق أعمال الذكاء الاصطناعي في ساعات بدلاً من أيام."
+      },
+      {
+        "question": "هل أحتاج إلى مهارات تقنية متقدمة لاستخدام ShipBase؟",
+        "answer": "بينما معرفة البرمجة الأساسية مفيدة، تم تصميم ShipBase ليكون سهل الاستخدام للمطورين. قوالبنا والوثائق تجعل من السهل البدء، حتى لو لم تكن خبيرًا في الذكاء الاصطناعي أو البنية التحتية السحابية."
+      },
+      {
+        "question": "ما أنواع SaaS للذكاء الاصطناعي التي يمكنني بناؤها باستخدام ShipBase؟",
+        "answer": "يدعم ShipBase مجموعة واسعة من تطبيقات الذكاء الاصطناعي، من توليد المحتوى إلى أدوات تحليل البيانات. تغطي قوالبنا حالات الاستخدام الشائعة مثل روبوتات الدردشة بالذكاء الاصطناعي ومولدات المحتوى وتطبيقات معالجة الصور والمزيد."
+      },
+      {
+        "question": "كم يستغرق عادةً الإطلاق مع ShipBase؟",
+        "answer": "مع ShipBase، يمكنك الحصول على نموذج أولي يعمل في ساعات وتطبيق جاهز للإنتاج في ساعات. يقلل النشر بنقرة واحدة والبنية التحتية المُعدة مسبقًا بشكل كبير من دورة التطوير التقليدية التي تستغرق أشهر."
+      },
+      {
+        "question": "ماذا يشمل بنية ShipBase التحتية؟",
+        "answer": "يوفر ShipBase مجموعة بنية تحتية كاملة بما في ذلك المصادقة وإعداد قاعدة البيانات والتكامل مع API ومعالجة المدفوعات والنشر السحابي القابل للتوسع. كل شيء مُعد مسبقًا وفقًا لأفضل الممارسات في الصناعة."
+      },
+      {
+        "question": "هل يمكنني تخصيص القوالب لتتناسب مع علامتي التجارية؟",
+        "answer": "بالتأكيد! جميع قوالب ShipBase قابلة للتخصيص بالكامل. يمكنك تعديل التصميم والميزات والوظائف لتتناسب مع هوية علامتك التجارية ومتطلبات عملك المحددة مع الحفاظ على البنية التحتية الأساسية القوية."
+      }
+    ],
+    "finalCtaTitle": "شحن شركة SaaS للذكاء الاصطناعي الأولى",
+    "finalCtaSubtitle": "ابدأ من هنا، شحن مع ShipBase.",
+    "finalCtaButton": "احصل على ShipBase",
+    "finalCtaSecondary": "قراءة الوثائق"
+  },
+  "authPanel": {
+    "title": "تسجيل الدخول إلى Shipbase",
+    "description": "المصادقة باستخدام Google أو GitHub أو رابط سحري مدعوم من Better Auth.",
+    "signedInAs": "تم تسجيل الدخول كـ {name}",
+    "sessionLabel": "معرف الجلسة: {id}",
+    "signOut": "تسجيل الخروج",
+    "googleButton": {
+      "default": "تسجيل الدخول مع Google",
+      "loading": "إعادة التوجيه إلى Google…"
+    },
+    "githubButton": {
+      "default": "تسجيل الدخول مع GitHub",
+      "loading": "إعادة التوجيه إلى GitHub…"
+    },
+    "magicLinkHeading": "أو أرسل رابط سحري",
+    "emailLabel": "عنوان البريد الإلكتروني",
+    "emailPlaceholder": "you@example.com",
+    "magicLinkButton": {
+      "default": "إرسال رابط تسجيل الدخول",
+      "loading": "جاري الإرسال…"
+    },
+    "messages": {
+      "emptyEmail": "يرجى إدخال عنوان بريد إلكتروني.",
+      "responseError": "فشل في إرسال البريد الإلكتروني. يرجى المحاولة مرة أخرى.",
+      "requestError": "حدث خطأ ما. يرجى المحاولة مرة أخرى لاحقًا.",
+      "success": "تم إرسال الرابط السحري. إذا لم يتم تكوين خدمة بريد إلكتروني، تحقق من سجلات الخادم للحصول على الرابط."
+    },
+    "footer": [
+      {
+        "type": "text",
+        "value": "بعد تسجيل الدخول، يصدر Better Auth جلسة على الخادم ويخزن ملف تعريف ارتباط HTTP فقط. ادمج "
+      },
+      {
+        "type": "code",
+        "value": "authClient.useSession()"
+      },
+      {
+        "type": "text",
+        "value": " للوصول إلى المستخدم الحالي في أي مكون عميل."
+      }
+    ]
+  },
+  "header": {
+    "features": "الميزات",
+    "pricing": "الأسعار",
+    "docs": "الوثائق",
+    "login": "تسجيل الدخول",
+    "signup": "تجربة مجانية",
+    "languageSwitch": "اللغة",
+    "themeSwitch": "المظهر",
+    "lightTheme": "فاتح",
+    "darkTheme": "داكن",
+    "systemTheme": "النظام",
+    "userMenu": {
+      "dashboard": "لوحة التحكم",
+      "profile": "الملف الشخصي",
+      "membership": "العضوية",
+      "orders": "الطلبات",
+      "adminMenu": "لوحة الإدارة",
+      "signOut": "تسجيل الخروج"
+    }
+  },
+  "footer": {
+    "description": "يحوّل RTVox النص إلى صوت طبيعي خلال ثوانٍ — مناسب للتعليق الصوتي والبودكاست والاستماع اليومي.",
+    "product": "المنتج",
+    "features": "الميزات",
+    "pricing": "الأسعار",
+    "integrations": "التكاملات",
+    "support": "الدعم",
+    "docs": "الوثائق",
+    "helpCenter": "مركز المساعدة",
+    "contactUs": "اتصل بنا",
+    "serviceStatus": "حالة الخدمة",
+    "legal": "قانوني",
+    "privacyPolicy": "سياسة الخصوصية",
+    "termsOfService": "شروط الخدمة",
+    "cookiePolicy": "سياسة ملفات تعريف الارتباط",
+    "copyright": "© 2026 RTVox. جميع الحقوق محفوظة."
+  },
+  "pages": {
+    "features": {
+      "title": "الميزات",
+      "subtitle": "ميزات قوية لتسريع تطويرك",
+      "description": "اكتشف مجموعة الأدوات والميزات الشاملة التي تجعل ShipBase المنصة المثالية لتطبيقات SaaS الحديثة.",
+      "coreFeatures": {
+        "title": "الميزات الأساسية",
+        "subtitle": "حل كامل مصمم خصيصًا لتطبيقات SaaS الحديثة، مما يتيح لك التركيز على ابتكار المنتج بدلاً من إعداد البنية التحتية",
+        "features": [
+          {
+            "icon": "Code",
+            "title": "إطار عمل Next.js الكامل",
+            "description": "مبني على أحدث Next.js 14+ مع App Router و Server Components ودعم Edge Runtime، مما يوفر أداءً وتجربة تطوير مثالية.",
+            "highlights": [
+              "App Router",
+              "Server Components",
+              "Edge Runtime",
+              "دعم TypeScript"
+            ]
+          },
+          {
+            "icon": "Shield",
+            "title": "مصادقة على مستوى المؤسسة",
+            "description": "دمج Better Auth الداعم لطرق تسجيل دخول متعددة بما في ذلك Google OAuth و GitHub OAuth و Magic Link، مما يضمن الأمان والموثوقية.",
+            "highlights": [
+              "Google OAuth",
+              "GitHub OAuth",
+              "Magic Link",
+              "إدارة الجلسات"
+            ]
+          },
+          {
+            "icon": "CreditCard",
+            "title": "تكامل مدفوعات Stripe",
+            "description": "حل دفع كامل يدعم الاشتراكات والمدفوعات لمرة واحدة وإدارة الفواتير، مما يجعل التجارة سهلة.",
+            "highlights": [
+              "إدارة الاشتراكات",
+              "المدفوعات لمرة واحدة",
+              "نظام الفواتير",
+              "معالجة Webhook"
+            ]
+          },
+          {
+            "icon": "Database",
+            "title": "قاعدة بيانات Supabase",
+            "description": "قاعدة بيانات PostgreSQL قوية مع ميزات الوقت الفعلي المدمجة والمصادقة والتخزين، مما يوفر أساس بيانات موثوق لتطبيقك.",
+            "highlights": [
+              "PostgreSQL",
+              "اشتراكات الوقت الفعلي",
+              "تخزين الملفات",
+              "أمان مستوى الصف"
+            ]
+          },
+          {
+            "icon": "Bot",
+            "title": "البنية التحتية الجاهزة للذكاء الاصطناعي",
+            "description": "دمج الذكاء الاصطناعي المُعد مسبقًا يدعم خدمات الذكاء الاصطناعي الرئيسية مثل OpenAI و Anthropic، مع نظام الاعتمادات المدمج ووظيفة بيع API.",
+            "highlights": [
+              "تكامل OpenAI",
+              "نظام الاعتمادات",
+              "بيع API",
+              "دعم متعدد النماذج"
+            ]
+          },
+          {
+            "icon": "Rocket",
+            "title": "النشر بنقرة واحدة",
+            "description": "دعم النشر بنقرة واحدة للمنصات الرئيسية مثل Vercel و Cloudflare، مع عمليات CI/CD الآلية، مما يجعل النشر بسيطًا.",
+            "highlights": [
+              "نشر Vercel",
+              "Cloudflare Pages",
+              "أتمتة CI/CD",
+              "إدارة البيئة"
+            ]
+          },
+          {
+            "icon": "BarChart3",
+            "title": "تحليلات الأعمال",
+            "description": "دمج Google Analytics و Search Console وأدوات التحليلات الأخرى لمساعدتك في فهم سلوك المستخدم ونمو الأعمال.",
+            "highlights": [
+              "Google Analytics",
+              "Search Console",
+              "تحليل سلوك المستخدم",
+              "تتبع التحويلات"
+            ]
+          },
+          {
+            "icon": "Globe",
+            "title": "دعم الترجمة",
+            "description": "دعم متعدد اللغات المدمج للصينية والإنجليزية واليابانية وغيرها من اللغات، مما يساعد منتجك على الوصول إلى المستخدمين العالميين.",
+            "highlights": [
+              "دعم متعدد اللغات",
+              "دعم RTL",
+              "تبديل اللغة الديناميكي",
+              "تحسين محركات البحث"
+            ]
+          }
+        ]
+      },
+      "techStack": {
+        "title": "المكدس التقني",
+        "subtitle": "مبني على أفضل الممارسات الصناعية وأحدث التقنيات، مما يضمن أن تطبيقك يتمتع بأداء وأمان وقابلية للتوسع مثالية",
+        "technologies": [
+          {
+            "name": "Next.js 14+",
+            "description": "إطار عمل React الكامل"
+          },
+          {
+            "name": "React 19",
+            "description": "مكتبة واجهة المستخدم"
+          },
+          {
+            "name": "TypeScript",
+            "description": "JavaScript آمن من حيث النوع"
+          },
+          {
+            "name": "Tailwind CSS",
+            "description": "إطار عمل CSS للمتأداة"
+          },
+          {
+            "name": "Shadcn/UI",
+            "description": "مكتبة المكونات الحديثة"
+          },
+          {
+            "name": "Better Auth",
+            "description": "حل المصادقة"
+          },
+          {
+            "name": "Stripe",
+            "description": "منصة معالجة المدفوعات"
+          },
+          {
+            "name": "Supabase",
+            "description": "Backend كخدمة"
+          },
+          {
+            "name": "Vercel",
+            "description": "منصة النشر"
+          }
+        ]
+      },
+      "comparison": {
+        "title": "لماذا تختار ShipBase",
+        "subtitle": "مقارنة بطرق التطوير التقليدية، يوفر لك ShipBase 90% من وقت التطوير",
+        "traditional": {
+          "title": "التطوير التقليدي",
+          "items": [
+            {
+              "text": "يتطلب 3-6 أشهر لبناء البنية التحتية"
+            },
+            {
+              "text": "تحتاج إلى تعلم تقنيات متعددة"
+            },
+            {
+              "text": "تحتاج إلى التعامل مع عمليات النشر المعقدة"
+            },
+            {
+              "text": "تحتاج إلى تنفيذ المصادقة والمدفوعات بنفسك"
+            },
+            {
+              "text": "تحتاج إلى وقت كبير للتصحيح والتحسين"
+            }
+          ]
+        },
+        "shipbase": {
+          "title": "استخدام ShipBase",
+          "items": [
+            {
+              "text": "إكمال الإعداد الأساسي في 5 دقائق"
+            },
+            {
+              "text": "حل كامل جاهز للاستخدام"
+            },
+            {
+              "text": "نشر بنقرة واحدة إلى الإنتاج"
+            },
+            {
+              "text": "المصادقة والمدفوعات المُعدة مسبقًا"
+            },
+            {
+              "text": "التركيز على تطوير ميزات المنتج"
+            }
+          ]
+        }
+      },
+      "cta": {
+        "title": "هل أنت مستعد لبناء SaaS للذكاء الاصطناعي الخاص بك؟",
+        "subtitle": "احصل على ShipBase الآن وأطلق مشروعك التالي في دقائق",
+        "primaryButton": "احصل على ShipBase",
+        "secondaryButton": "عرض الوثائق"
+      }
+    },
+    "pricing": {
+      "title": "الأسعار",
+      "subtitle": "أسعار بسيطة وشفافة",
+      "description": "اختر الخطة التي تناسب احتياجاتك. ابدأ مجانًا وتوسع مع نموك.",
+      "plansTitle": "اختر خطتك",
+      "plansSubtitle": "أسعار بسيطة وشفافة بدون رسوم مخفية. اختر الخطة التي تناسب احتياجاتك بشكل أفضل وقم بالترقية في أي وقت.",
+      "billingCycles": {
+        "one-time": {
+          "label": "دفع لمرة واحدة",
+          "description": "ادفع مرة واحدة، استخدم للأبد"
+        },
+        "monthly": {
+          "label": "شهريًا",
+          "description": "فوترة مرنة، ألغِ في أي وقت"
+        },
+        "yearly": {
+          "label": "سنويًا",
+          "description": "وفر 20% مع الفوترة السنوية"
+        }
+      },
+      "plans": [
+        {
+          "name": "مجاني",
+          "price": "$0",
+          "period": "للأبد",
+          "description": "مثالي للمطورين الأفراد والمشاريع الصغيرة",
+          "features": [
+            "قوالب Next.js الأساسية",
+            "تكامل GitHub",
+            "دعم المجتمع",
+            "الوثائق الأساسية",
+            "ترخيص للاستخدام الشخصي"
+          ],
+          "limitations": [
+            "لا الاستخدام التجاري",
+            "لا دعم فني",
+            "ميزات محدودة"
+          ],
+          "cta": "ابدأ الآن",
+          "popular": false
+        },
+        {
+          "name": "احترافي",
+          "price": "$299",
+          "period": "دفع لمرة واحدة",
+          "description": "مثالي للشركات الناشئة والمؤسسات الصغيرة",
+          "features": [
+            "قوالب الميزات الكاملة",
+            "نظام المصادقة",
+            "تكامل المدفوعات",
+            "إعداد قاعدة البيانات",
+            "تكامل الذكاء الاصطناعي",
+            "نشر بنقرة واحدة",
+            "دعم البريد الإلكتروني",
+            "ترخيص الاستخدام التجاري",
+            "الوصول إلى الكود المصدري"
+          ],
+          "limitations": [],
+          "cta": "اشتري الآن",
+          "popular": true
+        },
+        {
+          "name": "المؤسسة",
+          "price": "$999",
+          "period": "دفع لمرة واحدة",
+          "description": "مثالي للمؤسسات الكبيرة والفرق",
+          "features": [
+            "جميع ميزات الاحترافي",
+            "ميزات الذكاء الاصطناعي المتقدمة",
+            "دعم متعدد المستأجرين",
+            "التحليلات المتقدمة",
+            "دعم فني ذو أولوية",
+            "خدمات التطوير المخصصة",
+            "ميزات تعاون الفريق",
+            "ضمان SLA",
+            "خدمات التدريب"
+          ],
+          "limitations": [],
+          "cta": "اتصل بالمبيعات",
+          "popular": false
+        }
+      ],
+      "cta": {
+        "getStarted": "ابدأ الآن",
+        "buyNow": "اشتري الآن",
+        "contactSales": "اتصل بالمبيعات",
+        "currentPlan": "الخطة الحالية"
+      },
+      "features": {
+        "included": "الميزات المضمنة",
+        "limitations": "القيود"
+      },
+      "pricing": {
+        "free": "مجاني",
+        "popular": "شائع",
+        "discount": "خصم",
+        "save": "وفر",
+        "perMonth": "شهريًا",
+        "perYear": "سنويًا",
+        "oneTime": "لمرة واحدة",
+        "forever": "للأبد"
+      },
+      "faqTitle": "الأسئلة الشائعة",
+      "faqSubtitle": "هل لديك المزيد من الأسئلة؟ نحن سعداء للمساعدة",
+      "faqs": [
+        {
+          "question": "ما الفرق بين خطط المجاني والمدفوع؟",
+          "answer": "تقدم الخطة المجانية ميزات أساسية مناسبة للتعلم والمشاريع الشخصية. تشمل الخطط المدفوعة ميزات تجارية كاملة مثل المصادقة وتكامل المدفوعات وميزات الذكاء الاصطناعي وما إلى ذلك، مناسبة للمشاريع التجارية."
+        },
+        {
+          "question": "ما خيارات الدفع التي تدعمونها؟",
+          "answer": "ندعم الدفع لمرة واحدة والفوترة الشهرية والفوترة السنوية. تقدم الفوترة السنوية خصم 20%، والدفع لمرة واحدة يعطيك وصولًا مدى الحياة."
+        },
+        {
+          "question": "هل تقدمون استرداد الأموال؟",
+          "answer": "نقدم ضمان استرداد الأموال غير المشروط لمدة 30 يومًا. إذا لم تكن راضيًا خلال 30 يومًا من الشراء، يمكنك التقدم بطلب للحصول على استرداد كامل."
+        },
+        {
+          "question": "هل يمكنني استخدامه للمشاريع التجارية؟",
+          "answer": "تخططات الاحترافي والمؤسسة تدعم الاستخدام التجاري. الخطة المجانية محدودة للتعلم الشخصي والمشاريع غير التجارية."
+        },
+        {
+          "question": "هل يتضمن الدعم الفني؟",
+          "answer": "تخطيط الاحترافي يوفر دعم البريد الإلكتروني، تخطيط المؤسسة يوفر دعم فني ذو أولوية. نرد على أسئلتك في غضون 24 ساعة."
+        },
+        {
+          "question": "كيف أقوم بالترقية إلى خطة أعلى؟",
+          "answer": "يمكنك الترقية إلى خطة أعلى في أي وقت عن طريق دفع فرق السعر. بعد الترقية، ستحصل فورًا على جميع ميزات الخطة الجديدة."
+        },
+        {
+          "question": "ما فوائد الفوترة السنوية؟",
+          "answer": "تقدم الفوترة السنوية خصم 20% مقارنة بالفوترة الشهرية، مما يوفر لك المزيد من المال مع تقليل تكرار الفوترة للراحة."
+        }
+      ]
+    },
+    "docs": {
+      "title": "الوثائق",
+      "subtitle": "كل ما تحتاجه للبدء",
+      "description": "أدلة شاملة ومراجع API ودروس لمساعدتك في بناء تطبيقات مذهلة.",
+      "quickStart": {
+        "title": "البدء السريع",
+        "subtitle": "ابدأ مع ShipBase في خطوات بسيطة فقط لبناء تطبيق SaaS للذكاء الاصطناعي",
+        "steps": [
+          {
+            "step": "1",
+            "title": "تثبيت ShipBase",
+            "description": "استنسخ المستودع وثبت التبعيات",
+            "code": "git clone https://github.com/your-repo/shipbase\\ncd shipbase\\npnpm install"
+          },
+          {
+            "step": "2",
+            "title": "تكوين البيئة",
+            "description": "قم بإعداد مفاتيح API والإعدادات اللازمة",
+            "code": "cp .env.example .env.local\\n# Edit .env.local file"
+          },
+          {
+            "step": "3",
+            "title": "بدء خادم التطوير",
+            "description": "قم بتشغيل المشروع محليًا",
+            "code": "pnpm dev\\n# Visit http://localhost:3000"
+          },
+          {
+            "step": "4",
+            "title": "النشر إلى الإنتاج",
+            "description": "نشر بنقرة واحدة إلى Vercel",
+            "code": "pnpm build\\nvercel deploy"
+          }
+        ]
+      },
+      "navigation": {
+        "title": "تنقل الوثائق",
+        "subtitle": "تصفح وثائقنا الكاملة للعثور على جميع المعلومات التي تحتاجها",
+        "sections": [
+          {
+            "title": "البدء السريع",
+            "description": "ابدأ واستمر مع ShipBase في 5 دقائق",
+            "icon": "Rocket",
+            "links": [
+              {
+                "name": "دليل التثبيت",
+                "href": "#"
+              },
+              {
+                "name": "إعداد البيئة",
+                "href": "#"
+              },
+              {
+                "name": "أول تطبيق",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "الميزات الأساسية",
+            "description": "تعرف على الوظائف الأساسية لـ ShipBase",
+            "icon": "Code",
+            "links": [
+              {
+                "name": "المصادقة",
+                "href": "#"
+              },
+              {
+                "name": "تكامل المدفوعات",
+                "href": "#"
+              },
+              {
+                "name": "إعداد قاعدة البيانات",
+                "href": "#"
+              },
+              {
+                "name": "تكامل الذكاء الاصطناعي",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "مرجع API",
+            "description": "وثائق API كاملة وأمثلة",
+            "icon": "Database",
+            "links": [
+              {
+                "name": "REST API",
+                "href": "#"
+              },
+              {
+                "name": "GraphQL",
+                "href": "#"
+              },
+              {
+                "name": "Webhooks",
+                "href": "#"
+              },
+              {
+                "name": "SDK",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "دليل النشر",
+            "description": "انشر تطبيقك إلى الإنتاج",
+            "icon": "Globe",
+            "links": [
+              {
+                "name": "نشر Vercel",
+                "href": "#"
+              },
+              {
+                "name": "Cloudflare Pages",
+                "href": "#"
+              },
+              {
+                "name": "نشر Docker",
+                "href": "#"
+              },
+              {
+                "name": "إعداد البيئة",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "أفضل الممارسات",
+            "description": "أفضل الممارسات للتطوير والإنتاج",
+            "icon": "Shield",
+            "links": [
+              {
+                "name": "دليل الأمان",
+                "href": "#"
+              },
+              {
+                "name": "تحسين الأداء",
+                "href": "#"
+              },
+              {
+                "name": "المراقبة والتسجيل",
+                "href": "#"
+              },
+              {
+                "name": "معالجة الأخطاء",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "استكشاف الأخطاء",
+            "description": "المشاكل الشائعة والحلول",
+            "icon": "Zap",
+            "links": [
+              {
+                "name": "الأسئلة الشائعة",
+                "href": "#"
+              },
+              {
+                "name": "أكواد الخطأ",
+                "href": "#"
+              },
+              {
+                "name": "نصائح التصحيح",
+                "href": "#"
+              },
+              {
+                "name": "دعم المجتمع",
+                "href": "#"
+              }
+            ]
+          }
+        ]
+      },
+      "support": {
+        "title": "تحتاج مساعدة؟",
+        "subtitle": "مجتمعنا وفريق الدعم هنا للمساعدة",
+        "description": "انضم إلى مجتمع Discord الخاص بنا أو تحقق من الأسئلة الشائعة.",
+        "discordButton": "انضم إلى Discord",
+        "faqButton": "عرض الأسئلة الشائعة"
+      }
+    },
+    "integrations": {
+      "title": "التكاملات",
+      "subtitle": "تواصل مع أدواتك المفضلة",
+      "description": "دمج RTVox بسلاسة مع سير العمل الحالي الخاص بك وخدمات الطرف الثالث.",
+      "categories": [
+        {
+          "name": "المصادقة والأمان",
+          "description": "حلول مصادقة المستخدم الآمنة والموثوقة",
+          "icon": "Shield",
+          "integrations": [
+            {
+              "name": "Google OAuth",
+              "description": "تسجيل دخول سريع باستخدام حسابات Google",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "تسجيل دخول بنقرة واحدة",
+                "مزامنة معلومات المستخدم",
+                "آمن وموثوق"
+              ],
+              "documentation": "/docs/auth/google"
+            },
+            {
+              "name": "GitHub OAuth",
+              "description": "تسجيل دخول صديق للمطورين باستخدام GitHub",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "مصادقة المطورين",
+                "الوصول إلى المستودع",
+                "تعاون الفريق"
+              ],
+              "documentation": "/docs/auth/github"
+            },
+            {
+              "name": "Magic Link",
+              "description": "تجربة تسجيل دخول بدون كلمة مرور",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "التحقق من البريد الإلكتروني",
+                "تسجيل دخول بدون كلمة مرور",
+                "آمن ومريح"
+              ],
+              "documentation": "/docs/auth/magic-link"
+            }
+          ]
+        },
+        {
+          "name": "المدفوعات والفوترة",
+          "description": "حلول كاملة لإدارة المدفوعات والاشتراكات",
+          "icon": "CreditCard",
+          "integrations": [
+            {
+              "name": "Stripe",
+              "description": "منصة معالجة المدفوعات الرائدة عالميًا",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "إدارة الاشتراكات",
+                "المدفوعات لمرة واحدة",
+                "نظام الفواتير",
+                "دعم Webhook"
+              ],
+              "documentation": "/docs/payments/stripe"
+            },
+            {
+              "name": "PayPal",
+              "description": "طريقة دفع موثوقة من قبل المستخدمين العالميين",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "مدفوعات PayPal",
+                "إدارة الاشتراكات",
+                "معالجة الاسترداد"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "قاعدة البيانات والتخزين",
+          "description": "خدمات تخزين وإدارة البيانات الموثوقة",
+          "icon": "Database",
+          "integrations": [
+            {
+              "name": "Supabase",
+              "description": "بديل Firebase مفتوح المصدر",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "قاعدة بيانات PostgreSQL",
+                "اشتراكات الوقت الفعلي",
+                "تخزين الملفات",
+                "أمان مستوى الصف"
+              ],
+              "documentation": "/docs/database/supabase"
+            },
+            {
+              "name": "PlanetScale",
+              "description": "قاعدة بيانات MySQL بدون خادم",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "بنية بدون خادم",
+                "إدارة الفروع",
+                "التوسع التلقائي"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "الذكاء الاصطناعي والتعلم الآلي",
+          "description": "تكاملات قوية لخدمات الذكاء الاصطناعي",
+          "icon": "Bot",
+          "integrations": [
+            {
+              "name": "OpenAI",
+              "description": "خدمة نموذج اللغة الذكاء الاصطناعي الرائدة",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "نماذج GPT",
+                "التضمينات",
+                "توليد الصور",
+                "إدارة API"
+              ],
+              "documentation": "/docs/ai/openai"
+            },
+            {
+              "name": "Anthropic",
+              "description": "خدمة نموذج Claude AI",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "نماذج Claude",
+                "معالجة النصوص الطويلة",
+                "محادثات آمنة"
+              ],
+              "documentation": "/docs/ai/anthropic"
+            },
+            {
+              "name": "Hugging Face",
+              "description": "منصة نماذج الذكاء الاصطناعي مفتوحة المصدر",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "نماذج مفتوحة المصدر",
+                "استضافة النماذج",
+                "API الاستدلال"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "التحليلات والمراقبة",
+          "description": "رؤى عميقة حول سلوك المستخدم وأداء النظام",
+          "icon": "BarChart3",
+          "integrations": [
+            {
+              "name": "Google Analytics",
+              "description": "أداة تحليلات المواقع الشاملة",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "تحليل سلوك المستخدم",
+                "تتبع التحويلات",
+                "تقارير الوقت الفعلي",
+                "أحداث مخصصة"
+              ],
+              "documentation": "/docs/analytics/google"
+            },
+            {
+              "name": "Mixpanel",
+              "description": "منصة تحليلات المنتج",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "تتبع الأحداث",
+                "ملفات المستخدمين",
+                "تحليل القمع"
+              ]
+            },
+            {
+              "name": "Sentry",
+              "description": "مراقبة الأخطاء وتتبع الأداء",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "مراقبة الأخطاء",
+                "تتبع الأداء",
+                "تتبع الإصدارات"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "الاتصالات والإشعارات",
+          "description": "حلول اتصال المستخدم متعددة القنوات",
+          "icon": "Mail",
+          "integrations": [
+            {
+              "name": "SendGrid",
+              "description": "خدمة إرسال بريد إلكتروني موثوقة",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "إرسال البريد الإلكتروني",
+                "إدارة القوالب",
+                "إحصائيات التسليم",
+                "دعم Webhook"
+              ],
+              "documentation": "/docs/email/sendgrid"
+            },
+            {
+              "name": "Twilio",
+              "description": "منصة الاتصالات العالمية",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "إرسال SMS",
+                "المكالمات الصوتية",
+                "مكالمات الفيديو"
+              ]
+            },
+            {
+              "name": "Slack",
+              "description": "تعاون الفريق والإشعارات",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "إرسال الرسائل",
+                "تكامل القناة",
+                "أتمتة سير العمل"
+              ]
+            }
+          ]
+        }
+      ],
+      "popularIntegrations": {
+        "title": "التكاملات الشائعة",
+        "subtitle": "خدمات التكامل الأكثر شعبية بين المطورين",
+        "items": [
+          {
+            "name": "Stripe",
+            "description": "منصة معالجة المدفوعات الرائدة عالميًا",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "إدارة الاشتراكات",
+              "المدفوعات لمرة واحدة",
+              "نظام الفواتير"
+            ]
+          },
+          {
+            "name": "OpenAI",
+            "description": "خدمة نموذج اللغة الذكاء الاصطناعي الرائدة",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "نماذج GPT",
+              "التضمينات",
+              "توليد الصور"
+            ]
+          },
+          {
+            "name": "Supabase",
+            "description": "بديل Firebase مفتوح المصدر",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "PostgreSQL",
+              "اشتراكات الوقت الفعلي",
+              "تخزين الملفات"
+            ]
+          },
+          {
+            "name": "Google Analytics",
+            "description": "أداة تحليلات المواقع الشاملة",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "تحليلات المستخدم",
+              "تتبع التحويلات",
+              "تقارير الوقت الفعلي"
+            ]
+          }
+        ]
+      },
+      "gettingStarted": {
+        "title": "البدء",
+        "subtitle": "دمج الخدمات التي تحتاجها في خطوات قليلة فقط",
+        "steps": [
+          {
+            "step": "1",
+            "title": "اختر خدمة التكامل",
+            "description": "تصفح فهرس التكاملات واختر الخدمة التي تحتاجها",
+            "code": "# View available integrations\\nnpm run list-integrations"
+          },
+          {
+            "step": "2",
+            "title": "تكوين متغيرات البيئة",
+            "description": "أضف مفاتيح API والإعدادات اللازمة",
+            "code": "# Configure environment variables\\ncp .env.example .env.local\\n# Edit .env.local file"
+          },
+          {
+            "step": "3",
+            "title": "تثبيت حزمة التكامل",
+            "description": "ثبت حزمة التكامل المقابلة والتبعيات",
+            "code": "# Install integration package\\npnpm add @rtvox/integrations-stripe"
+          },
+          {
+            "step": "4",
+            "title": "تهيئة التكامل",
+            "description": "قم بتهيئة خدمة التكامل في تطبيقك",
+            "code": "# Initialize integration\\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\\nconst stripe = new StripeIntegration()"
+          }
+        ]
+      },
+      "cta": {
+        "title": "هل أنت مستعد لبدء التكامل؟",
+        "subtitle": "ابدأ في استخدام ميزات التكامل القوية لـ RTVox على الفور",
+        "primaryButton": "عرض الوثائق",
+        "secondaryButton": "اتصل بالدعم"
+      }
+    },
+    "help": {
+      "title": "مركز المساعدة",
+      "subtitle": "احصل على الدعم الذي تحتاجه",
+      "description": "ابحث عن إجابات للأسئلة الشائعة وأدلة استكشاف الأخطاء وأفضل الممارسات.",
+      "searchPlaceholder": "بحث المقالات المساعدة...",
+      "popularArticles": {
+        "title": "المقالات الشائعة",
+        "subtitle": "أكثر مقالات المساعدة مشاهدة",
+        "articles": [
+          {
+            "title": "البدء مع ShipBase",
+            "description": "تعلم كيفية إعداد ونشر تطبيق SaaS للذكاء الاصطناعي الأول بسرعة",
+            "href": "#",
+            "tags": [
+              "البدء السريع",
+              "النشر",
+              "الإعداد"
+            ]
+          },
+          {
+            "title": "دليل تكوين المصادقة",
+            "description": "تعليمات مفصلة لتكوين Google OAuth و GitHub OAuth و Magic Link",
+            "href": "#",
+            "tags": [
+              "المصادقة",
+              "OAuth",
+              "التكوين"
+            ]
+          },
+          {
+            "title": "تكامل مدفوعات Stripe",
+            "description": "كيفية إعداد الاشتراكات والمدفوعات لمرة واحدة وإدارة الفواتير",
+            "href": "#",
+            "tags": [
+              "المدفوعات",
+              "Stripe",
+              "الاشتراكات"
+            ]
+          },
+          {
+            "title": "تكامل ميزات الذكاء الاصطناعي",
+            "description": "دليل كامل لدمج OpenAI و Anthropic وخدمات الذكاء الاصطناعي الأخرى",
+            "href": "#",
+            "tags": [
+              "الذكاء الاصطناعي",
+              "OpenAI",
+              "التكامل"
+            ]
+          },
+          {
+            "title": "إعداد قاعدة البيانات والهجرة",
+            "description": "أفضل الممارسات لتكوين قاعدة بيانات Supabase وهجرة البيانات",
+            "href": "#",
+            "tags": [
+              "قاعدة البيانات",
+              "Supabase",
+              "الهجرة"
+            ]
+          },
+          {
+            "title": "النشر إلى الإنتاج",
+            "description": "خطوات مفصلة للنشر على Vercel و Cloudflare",
+            "href": "#",
+            "tags": [
+              "النشر",
+              "Vercel",
+              "الإنتاج"
+            ]
+          }
+        ]
+      },
+      "categoriesTitle": "فئات المساعدة",
+      "categoriesSubtitle": "تصفح مقالات المساعدة حسب الفئة",
+      "categories": [
+        {
+          "title": "البدء السريع",
+          "description": "أدلة إعداد المستخدمين الجدد",
+          "icon": "Rocket",
+          "articles": [
+            {
+              "title": "التثبيت والإعداد",
+              "description": "إعداد مشروع ShipBase من الصفر",
+              "href": "#",
+              "tags": [
+                "التثبيت",
+                "الإعداد",
+                "البيئة"
+              ]
+            },
+            {
+              "title": "أول تطبيق",
+              "description": "إنشاء أول تطبيق SaaS للذكاء الاصطناعي الخاص بك",
+              "href": "#",
+              "tags": [
+                "الدليل",
+                "التطبيق",
+                "التطوير"
+              ]
+            },
+            {
+              "title": "تكوين متغيرات البيئة",
+              "description": "قم بتكوين جميع متغيرات البيئة اللازمة بشكل صحيح",
+              "href": "#",
+              "tags": [
+                "التكوين",
+                "متغيرات البيئة",
+                "مفاتيح API"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "الميزات الأساسية",
+          "description": "أدلة الاستخدام للميزات الرئيسية لـ ShipBase",
+          "icon": "Code",
+          "articles": [
+            {
+              "title": "نظام المصادقة",
+              "description": "تسجيل الدخول والتسجيل وإدارة الجلسات",
+              "href": "#",
+              "tags": [
+                "المصادقة",
+                "إدارة المستخدمين",
+                "الجلسات"
+              ]
+            },
+            {
+              "title": "معالجة المدفوعات",
+              "description": "إدارة الاشتراكات وتدفقات المدفوعات",
+              "href": "#",
+              "tags": [
+                "المدفوعات",
+                "الاشتراكات",
+                "الفوترة"
+              ]
+            },
+            {
+              "title": "عمليات قاعدة البيانات",
+              "description": "أفضل الممارسات لتخزين البيانات والاستعلامات",
+              "href": "#",
+              "tags": [
+                "قاعدة البيانات",
+                "الاستعلامات",
+                "التخزين"
+              ]
+            },
+            {
+              "title": "تكامل الذكاء الاصطناعي",
+              "description": "تكامل واستخدام خدمات الذكاء الاصطناعي",
+              "href": "#",
+              "tags": [
+                "الذكاء الاصطناعي",
+                "تعلم الآلة",
+                "API"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "النشر والعمليات",
+          "description": "أدلة النشر إلى الإنتاج والعمليات",
+          "icon": "Globe",
+          "articles": [
+            {
+              "title": "نشر Vercel",
+              "description": "انشر تطبيقك باستخدام Vercel",
+              "href": "#",
+              "tags": [
+                "Vercel",
+                "النشر",
+                "CDN"
+              ]
+            },
+            {
+              "title": "Cloudflare Pages",
+              "description": "دليل النشر على Cloudflare Pages",
+              "href": "#",
+              "tags": [
+                "Cloudflare",
+                "النشر",
+                "الحوسبة الحدية"
+              ]
+            },
+            {
+              "title": "إدارة البيئة",
+              "description": "إدارة بيئات التطوير والاختبار والإنتاج",
+              "href": "#",
+              "tags": [
+                "البيئة",
+                "التكوين",
+                "الإدارة"
+              ]
+            },
+            {
+              "title": "المراقبة والتسجيل",
+              "description": "مراقبة وتسجيل التطبيق",
+              "href": "#",
+              "tags": [
+                "المراقبة",
+                "التسجيل",
+                "التحليلات"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "استكشاف الأخطاء",
+          "description": "المشاكل الشائعة والحلول",
+          "icon": "Zap",
+          "articles": [
+            {
+              "title": "الأخطاء الشائعة",
+              "description": "حل أخطاء النشر والوقت الفعلي الشائعة",
+              "href": "#",
+              "tags": [
+                "الأخطاء",
+                "التصحيح",
+                "الحل"
+              ]
+            },
+            {
+              "title": "تحسين الأداء",
+              "description": "نصائح لتحسين أداء التطبيق",
+              "href": "#",
+              "tags": [
+                "الأداء",
+                "التحسين",
+                "السرعة"
+              ]
+            },
+            {
+              "title": "أفضل ممارسات الأمان",
+              "description": "حماية أمان تطبيقك وبياناتك",
+              "href": "#",
+              "tags": [
+                "الأمان",
+                "أفضل الممارسات",
+                "الحماية"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "title": "الأسئلة الشائعة",
+        "subtitle": "ابحث بسرعة عن الإجابات التي تحتاجها",
+        "faqs": [
+          {
+            "question": "ما خدمات الذكاء الاصطناعي التي يدعمها ShipBase؟",
+            "answer": "يدعم ShipBase خدمات الذكاء الاصطناعي الرئيسية مثل OpenAI و Anthropic و Google AI، ويوفر واجهة موحدة لإدارة مزودي الذكاء الاصطناعي المختلفين."
+          },
+          {
+            "question": "كيف يمكنني تخصيص واجهة ShipBase؟",
+            "answer": "يستخدم ShipBase Tailwind CSS و Shadcn/UI، مما يجعل تخصيص الأنماط سهلاً. جميع المكونات قابلة للتخصيص وتدعم تبديل المظهر."
+          },
+          {
+            "question": "هل يدعم ShipBase لغات متعددة؟",
+            "answer": "نعم، لدى ShipBase دعم متعدد اللغات مدمج. يدعم حاليًا الصينية والإنجليزية واليابانية، ويمكنك بسهولة إضافة المزيد من اللغات."
+          },
+          {
+            "question": "كيف أقوم بترقية إصدارات ShipBase؟",
+            "answer": "يمكنك ترقية ShipBase من خلال سحب أحدث الكود عبر Git. نوصي بعمل نسخة احتياطية من الكود المخصص الخاص بك قبل الترقية."
+          },
+          {
+            "question": "كيف يكون أداء ShipBase؟",
+            "answer": "ShipBase مبني على Next.js 14+ مع دعم Server Components و Edge Runtime، مما يوفر أداءً ممتازًا."
+          },
+          {
+            "question": "كيف يمكنني الحصول على الدعم الفني؟",
+            "answer": "يمكنك الاتصال بنا عبر البريد الإلكتروني أو الانضمام إلى مجتمع Discord الخاص بنا للحصول على المساعدة الفورية."
+          }
+        ]
+      },
+      "contact": {
+        "title": "تحتاج المزيد من المساعدة؟",
+        "subtitle": "اتصل بفريق الدعم الخاص بنا",
+        "description": "إذا لم تجد الإجابة في وثائقنا، فريق الدعم الخاص بنا هنا للمساعدة.",
+        "emailButton": "إرسال بريد إلكتروني",
+        "discordButton": "انضم إلى Discord"
+      }
+    },
+    "contact": {
+      "title": "تواصل مع RTVox",
+      "subtitle": "تحدث مع فريقنا حول تحويل النص إلى كلام",
+      "description": "هل لديك أسئلة حول واجهة API لـ RTVox TTS أو الأصوات أو الأسعار أو الشراكات؟ راسلنا عبر البريد الإلكتروني وسنرد بأسرع ما يمكن.",
+      "contactMethodsTitle": "طرق التواصل",
+      "contactMethodsSubtitle": "اختر القناة المناسبة لطلبك.",
+      "teamTitle": "من سيستلم رسالتك",
+      "teamSubtitle": "نوجّه كل رسالة إلى الشخص المناسب.",
+      "responseTimeTitle": "أوقات الرد المعتادة",
+      "responseTimeSubtitle": "من الإثنين إلى الجمعة (مناطق زمنية أمريكية). تُجاب معظم الطلبات خلال 1–2 يوم عمل.",
+      "contactMethods": [
+        {
+          "icon": "Zap",
+          "title": "الدعم والأسئلة التقنية",
+          "description": "استخدام API والمساعدة في التكامل واستكشاف الأخطاء.",
+          "action": "مراسلة الدعم",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Support"
+        },
+        {
+          "icon": "Rocket",
+          "title": "المبيعات والأسعار",
+          "description": "الأسعار وخصومات الحجم واحتياجات المؤسسات.",
+          "action": "اتصل بالمبيعات",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Sales"
+        },
+        {
+          "icon": "Users",
+          "title": "الشراكات",
+          "description": "المبدعون والاستوديوهات وشراكات المنتج.",
+          "action": "اقتراح شراكة",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Partnership"
+        },
+        {
+          "icon": "Shield",
+          "title": "الأمان",
+          "description": "الإبلاغ عن ثغرة أو مشكلة أمنية.",
+          "action": "الإبلاغ عن الأمان",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+        }
+      ],
+      "team": [
+        {
+          "name": "الدعم",
+          "email": "stormrobin50@gmail.com",
+          "description": "مساعدة التكامل وأسئلة المنتج"
+        },
+        {
+          "name": "المبيعات",
+          "email": "stormrobin50@gmail.com",
+          "description": "الأسعار واحتياجات المؤسسات والحجم"
+        },
+        {
+          "name": "الشراكات",
+          "email": "stormrobin50@gmail.com",
+          "description": "اقتراحات الشراكات والاستفسارات الإعلامية"
+        }
+      ],
+      "responseTimes": [
+        {
+          "time": "خلال يوم عمل واحد",
+          "title": "البريد الإلكتروني",
+          "description": "الدعم والمبيعات والشراكات."
+        },
+        {
+          "time": "خلال يومي عمل",
+          "title": "المؤسسات",
+          "description": "الاحتياجات المعقدة ومناقشات الأصوات المخصصة."
+        },
+        {
+          "time": "خلال 72 ساعة",
+          "title": "الأمان",
+          "description": "تأكيد الاستلام وفرز تقارير الأمان."
+        }
+      ]
+    },
+    "status": {
+      "title": "الحالة",
+      "subtitle": "صحة الخدمة الحالية",
+      "description": "حالة مباشرة لمنصة RTVox وواجهات Text-to-Speech API.",
+      "overview": {
+        "title": "نظرة عامة على النظام",
+        "subtitle": "مراقبة الوقت الفعلي لخدمات RTVox",
+        "allSystemsOperational": "جميع الأنظمة تعمل",
+        "lastUpdated": "آخر تحديث"
+      },
+      "services": {
+        "title": "الخدمات",
+        "subtitle": "الحالة الحالية لخدمات RTVox",
+        "api": {
+          "name": "واجهة TTS API",
+          "description": "توليد الصوت وبيانات الأصوات"
+        },
+        "auth": {
+          "name": "لوحة التحكم والمصادقة",
+          "description": "تسجيل الدخول والوصول إلى الحساب"
+        },
+        "payments": {
+          "name": "الفوترة",
+          "description": "الاشتراكات والفواتير والمدفوعات"
+        },
+        "database": {
+          "name": "التخزين",
+          "description": "بيانات المشروع وتخزين الصوت الناتج"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "توصيل الصوت والملفات الثابتة"
+        },
+        "monitoring": {
+          "name": "المراقبة",
+          "description": "المقاييس والتنبيهات واكتشاف الحوادث"
+        },
+        "statusOperational": "يعمل",
+        "statusDegraded": "تدهور الأداء",
+        "statusOutage": "انقطاع الخدمة",
+        "uptime": "وقت التشغيل",
+        "lastIncident": "آخر حادث",
+        "none": "لا شيء"
+      },
+      "subscribe": {
+        "title": "تلقي تحديثات الحالة",
+        "subtitle": "إشعارات عبر البريد الإلكتروني أو التواصل مع الدعم",
+        "emailSubscribe": "تحديثات عبر البريد الإلكتروني",
+        "rssSubscribe": "تواصل مع الدعم",
+        "description": "اشترك عبر البريد الإلكتروني لتلقي إشعارات الحوادث، أو تواصل مع الدعم للحالات العاجلة."
+      }
+    },
+    "privacy": {
+      "title": "سياسة الخصوصية",
+      "subtitle": "كيف نتعامل مع بياناتك",
+      "description": "تعرّف على كيفية جمع RTXox للمعلومات واستخدامها وحمايتها لخدمة تحويل النص إلى كلام.",
+      "lastUpdated": "آخر تحديث: 11 يناير 2026",
+      "introduction": {
+        "title": "المقدمة",
+        "content": "مرحبًا بك في RTXox، خدمة تحويل النص إلى كلام (TTS) مدعومة بالذكاء الاصطناعي. توضح سياسة الخصوصية هذه كيف نجمع المعلومات ونستخدمها ونحميها عند استخدام RTXox."
+      },
+      "informationCollection": {
+        "title": "جمع المعلومات واستخدامها",
+        "subtitle": "نجمع الأنواع التالية من البيانات لتشغيل RTXox وتقديم خدمة تحويل النص إلى كلام:",
+        "accountInfo": {
+          "title": "معلومات الحساب",
+          "whatWeCollect": "عنوان بريدك الإلكتروني واسمك (إن قدمته) وبيانات المصادقة وتفضيلات الحساب.",
+          "purpose": "لإنشاء حسابك وإدارته وتقديم الدعم وتأمين الوصول إلى RTXox."
+        },
+        "usageDetails": {
+          "title": "تفاصيل الاستخدام",
+          "whatWeCollect": "النص الذي ترسله للتحويل إلى كلام، والأصوات والإعدادات المختارة، وعدد الأحرف، والطوابع الزمنية، وسجلات الأخطاء/التشخيص الأساسية.",
+          "purpose": "لتوليد الصوت، وعرض الاستخدام والحصص، واستكشاف المشكلات وإصلاحها، وتحسين RTXox."
+        },
+        "deviceInfo": {
+          "title": "معلومات الجهاز",
+          "whatWeCollect": "بيانات تقنية مثل نوع الجهاز ونظام التشغيل ونوع المتصفح وعنوان IP.",
+          "purpose": "لضمان الموثوقية والأمان والتوافق عبر الأجهزة المختلفة."
+        },
+        "cookies": {
+          "title": "ملفات تعريف الارتباط",
+          "whatWeCollect": "ملفات صغيرة على جهازك للمحافظة على تسجيل الدخول وتذكر التفضيلات (مثل اللغة).",
+          "purpose": "لتفعيل الوظائف الأساسية وتحسين التجربة وتخصيص الإعدادات."
+        },
+        "paymentInfo": {
+          "title": "معلومات الدفع والفوترة",
+          "whatWeCollect": "بيانات اتصال الفوترة وبيانات وصفية للمعاملات. يتم معالجة تفاصيل الدفع (مثل أرقام البطاقات الكاملة) بواسطة مزودي الدفع ولا يتم تخزينها على خوادمنا.",
+          "purpose": "لمعالجة المدفوعات وإدارة الاشتراكات/الأرصدة والمساعدة في منع الاحتيال."
+        }
+      },
+      "dataStorage": {
+        "title": "تخزين البيانات والأمان",
+        "content": "نأخذ أمان المعلومات على محمل الجد ونطبق إجراءات معقولة مثل التشفير أثناء النقل وضوابط الوصول. إذا قمت بتوليد صوت، فقد نخزن الصوت الناتج وبياناته الوصفية لتوفير التنزيل وسجل الإنشاء. تعتمد مدة الاحتفاظ على إعداداتك وخطتك والمتطلبات القانونية. لا توجد طريقة نقل أو تخزين آمنة بنسبة 100%."
+      },
+      "informationSharing": {
+        "title": "مشاركة المعلومات والإفصاح",
+        "content": "لا نقوم ببيع أو التجارة أو نقل معلوماتك الشخصية إلى أطراف خارجية، باستثناء الظروف التالية:",
+        "circumstances": [
+          "لتوليد الصوت: قد نشارك النص وإعدادات التحويل مع مزودي TTS من الأطراف الثالثة كمقدمي خدمة.",
+          "لتقديم الخدمة: مع مزودي البنية التحتية والتخزين والتحليلات الذين يساعدوننا في تشغيل RTXox مع ضمانات مناسبة.",
+          "لمعالجة المدفوعات: مع مزودي الدفع للفوترة ومنع الاحتيال.",
+          "للامتثال للالتزامات القانونية أو الاستجابة للطلبات القانونية من السلطات العامة.",
+          "لحماية حقوقنا أو ممتلكاتنا أو سلامتنا أو سلامة مستخدمينا أو الآخرين."
+        ]
+      },
+      "policyChanges": {
+        "title": "التغييرات على هذه السياسة",
+        "content": "قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سنخطرك بأي تغييرات عن طريق نشر السياسة الجديدة على هذه الصفحة وتحديث تاريخ النفاذ  في أعلى هذه السياسة. يُنصح بمراجعة سياسة الخصوصية هذه دوريًا لأي تغييرات. تكون التغييرات على سياسة الخصوصية هذه سارية عند نشرها على هذه الصفحة."
+      },
+      "contactUs": {
+        "title": "اتصل بنا",
+        "content": "إذا كان لديك أي أسئلة أو مخاوف حول سياسة الخصوصية هذه أو ممارسات البيانات الخاصة بنا، يرجى الاتصال بنا على:",
+        "copyrightOwner": "مالك حقوق النشر: rtxox.com",
+        "email": "البريد الإلكتروني: support@rtxox.com"
+      },
+      "consent": {
+        "content": "باستخدام RTXox، فإنك توافق على سياسة الخصوصية هذه وتوافق على شروطها. شكرًا لثقتك بنا."
+      }
+    },
+    "terms": {
+      "title": "شروط الخدمة",
+      "subtitle": "شروط استخدام RTVox",
+      "description": "تنظم هذه الشروط وصولك إلى RTVox واستخدامك لخدمات تحويل النص إلى كلام (TTS).",
+      "lastUpdated": "آخر تحديث: 1 يناير 2024",
+      "introduction": {
+        "title": "المقدمة والموافقة على الشروط",
+        "content": "مرحبًا بك في **RTVox**. تنظم شروط الخدمة هذه (\"الشروط\") وصولك إلى موقع RTVox وتطبيقاته وواجهات Text-to-Speech (\"TTS\") API (مجتمعةً \"الخدمة\"). باستخدامك للخدمة أو وصولك إليها، فإنك توافق على هذه الشروط. إذا لم توافق، يُرجى عدم استخدام الخدمة."
+      },
+      "serviceUse": {
+        "title": "استخدام الخدمة",
+        "content": "توفر RTVox أدوات لتوليد الصوت من النص وإدارة المشاريع والوصول إلى ميزات TTS عبر API. توافق على استخدام الخدمة وفقًا للقوانين المعمول بها، وتتحمل المسؤولية عن المحتوى الذي ترسله والصوت الذي تنشئه أو تنشره."
+      },
+      "userAccounts": {
+        "title": "حسابات المستخدمين والتسجيل",
+        "content": "للوصول إلى ميزات معينة من الخدمة، تحتاج إلى إنشاء حساب. يجب عليك تقديم معلومات دقيقة وكاملة أثناء عملية التسجيل. أنت مسؤول عن الحفاظ على سرية بيانات اعتماد حسابك ولجميع الأنشطة التي تحدث تحت حسابك. توافق على إخطارنا فورًا بأي استخدام غير مصرح به لحسابك أو أي خرق آخر للأمان."
+      },
+      "intellectualProperty": {
+        "title": "المحتوى وحقوق الملكية الفكرية",
+        "content": "الخدمة (بما في ذلك البرمجيات والموقع وواجهات API وكatalog الأصوات والوثائق) مملوكة لـ RTVox أو لمرخّصيها ومحمية بموجب قوانين الملكية الفكرية.",
+        "points": [
+          "تحتفظ بأي حقوق لديك في النص الذي ترسله. وبموجب هذه الشروط، يمكنك استخدام المخرجات الصوتية التي تنشئها.",
+          "لا يجوز لك استخدام الخدمة بطريقة تنتهك حقوق الآخرين (بما في ذلك حقوق النشر أو العلامات التجارية أو الخصوصية أو حقوق الشهرة). قد تخضع بعض الأصوات أو الميزات لقيود إضافية."
+        ]
+      },
+      "prohibitedActivities": {
+        "title": "الأنشطة المحظورة",
+        "content": "توافق على عدم الانخراط في أي من الأنشطة المحظورة التالية أثناء استخدام RTVox:",
+        "activities": [
+          "استخدام الخدمة لأغراض غير قانونية أو ضارة أو خادعة أو مسيئة",
+          "انتحال الهوية أو الاحتيال الصوتي أو إنشاء صوت بقصد التضليل (بما في ذلك deepfakes دون موافقة)",
+          "انتهاك حقوق الملكية الفكرية أو الخصوصية أو حقوق الشهرة للغير",
+          "محاولة تجاوز حدود الاستخدام أو ضوابط الأمان أو قيود الوصول",
+          "الهندسة العكسية أو السحب الآلي (scraping) أو التأثير على استقرار/أداء الخدمة"
+        ]
+      },
+      "privacyData": {
+        "title": "الخصوصية وجمع البيانات",
+        "content": "قد تجمع RTVox الأنواع التالية من البيانات لتشغيل الخدمة وتحسينها:",
+        "dataTypes": [
+          "معلومات الحساب: المعلومات التي تقدمها عند إنشاء حساب",
+          "بيانات الاستخدام: مقاييس استخدام API وتفاعل الميزات",
+          "بيانات المحتوى: النص المرسل والصوت المُنشأ (حسب الحاجة لتقديم الخدمة)",
+          "بيانات الجهاز والسجلات: معلومات الجهاز وسجلات الوصول",
+          "بيانات الفوترة: المعلومات اللازمة لمعالجة المدفوعات (إن وجدت)"
+        ],
+        "privacyPolicy": "لمزيد من التفاصيل حول ممارسات جمع البيانات، يرجى الرجوع إلى سياسة الخصوصية المنفصلة الخاصة بنا."
+      },
+      "pricingPayments": {
+        "title": "الأسعار والمدفوعات",
+        "points": [
+          "قد تتغير الخطط والأسعار (بما في ذلك الفوترة حسب الاستخدام) مع إشعار عند الاقتضاء",
+          "الرسوم غير قابلة للاسترداد إلا إذا تطلب القانون ذلك أو تم النص على خلاف ذلك صراحةً",
+          "أنت مسؤول عن جميع الرسوم على حسابك بما في ذلك الضرائب المطبقة",
+          "قد يؤدي عدم الدفع إلى تعليق أو إنهاء الوصول إلى الخدمة"
+        ]
+      },
+      "termination": {
+        "title": "إنهاء الخدمة",
+        "content": "نحتفظ بالحق في إنهاء أو تعليق وصولك إلى الخدمة وفقًا لتقديرنا الخاص، دون إشعار مسبق، بسبب السلوك الذي نعتقد أنه ينتهك هذه الشروط أو ضار بالمستخدمين الآخرين للخدمة أو بنا أو بأطراف ثالثة."
+      },
+      "warranties": {
+        "title": "إخلاء المسؤولية عن الضمانات",
+        "content": "يتم تقديم الخدمة  كما هي  و حسب التوفر . لا نقدم أي ضمانات أو تمثيلات حول دقة أو موثوقية أو توفر الخدمة وننفي جميع الضمانات إلى أقصى حد يسمح به القانون."
+      },
+      "liability": {
+        "title": "تقييد المسؤولية",
+        "content": "إلى أقصى حد يسمح به القانون، لن تكون RTVox مسؤولة عن أي أضرار غير مباشرة أو عرضية أو خاصة أو تبعية أو عقابية ناتجة عن استخدام أو عدم القدرة على استخدام الخدمة."
+      },
+      "indemnification": {
+        "title": "التعويض",
+        "content": "أنت توافق على تعويض RTVox وشركاتها التابعة ومسؤوليها ومديريها وموظفيها ووكلائها من أي مطالبات أو أضرار أو خسائر أو التزامات أو نفقات (بما في ذلك أتعاب المحامين) الناشئة عن استخدامك للخدمة أو انتهاك هذه الشروط."
+      },
+      "governingLaw": {
+        "title": "القانون الحاكم وتسوية المنازعات",
+        "content": "تخضع هذه الشروط لقوانين الاختصاص الذي تعمل فيه RTVox، دون اعتبار لأحكام تضارب القوانين. سيتم حل أي نزاعات وفقًا للقوانين المعمول بها."
+      },
+      "changes": {
+        "title": "التغييرات على هذه الشروط",
+        "content": "نحتفظ بالحق في تحديث أو تعديل هذه الشروط في أي وقت. ستصبح التغييرات سارية فورًا عند نشرها على موقعنا. استمرارك في استخدام الخدمة بعد أي تغييرات يعني موافقتك على الشروط الجديدة."
+      },
+      "contact": {
+        "title": "معلومات الاتصال",
+        "content": "إذا كان لديك أي أسئلة حول هذه الشروط، يرجى الاتصال بنا على stormrobin50@gmail.com."
+      },
+      "acknowledgment": {
+        "content": "باستخدام RTVox، فإنك تعترف بأنك قد قرأت وفهمت وتوافق على الالتزام بشروط الخدمة هذه."
+      }
+    },
+    "cookies": {
+      "title": "سياسة ملفات تعريف الارتباط",
+      "subtitle": "كيف نستخدم ملفات تعريف الارتباط",
+      "description": "افهم كيف تستخدم RTVox ملفات تعريف الارتباط والتقنيات المشابهة للحفاظ على موثوقية الخدمة وتحسين تجربتك.",
+      "lastUpdated": "آخر تحديث: 1 يناير 2024",
+      "introduction": {
+        "title": "ما هي ملفات تعريف الارتباط",
+        "content": "ملفات تعريف الارتباط هي ملفات نصية صغيرة يتم تخزينها على جهازك عند زيارة موقع ويب. تُستخدم على نطاق واسع لجعل المواقع تعمل بكفاءة أكبر وتوفير معلومات لأصحاب المواقع."
+      },
+      "howWeUseCookies": {
+        "title": "كيف نستخدم ملفات تعريف الارتباط",
+        "subtitle": "نستخدم ملفات تعريف الارتباط لتحسين تجربة التصفح الخاصة بك وتحليل حركة المرور على الموقع وتخصيص المحتوى والإعلانات.",
+        "essential": {
+          "title": "ملفات تعريف الارتباط الأساسية",
+          "description": "هذه الملفات ضرورية ليعمل الموقع بشكل صحيح ولا يمكن إيقاف تشغيلها. عادة ما يتم تعيينها فقط استجابة لإجراءات قامت بها أنت والتي تعادل طلبًا للخدمات، مثل تعيين تفضيلات الخصوصية الخاصة بك أو تسجيل الدخول أو ملء النماذج.",
+          "examples": [
+            "إبقاؤك متصلًا",
+            "تذكر تفضيلات لغتك",
+            "ضمان أمان الموقع"
+          ]
+        },
+        "analytics": {
+          "title": "ملفات تعريف الارتباط التحليلية",
+          "description": "تساعدنا هذه الملفات في فهم كيفية تفاعل الزوار مع موقعنا من خلال جمع المعلومات والإبلاغ عنها بشكل مجهول.",
+          "examples": [
+            "Google Analytics - تحليل استخدام الموقع",
+            "إحصائيات زيارات الصفحة",
+            "تحليل سلوك المستخدم"
+          ]
+        },
+        "functional": {
+          "title": "ملفات تعريف الارتباط الوظيفية",
+          "description": "تمكن هذه الملفات الموقع من توفير وظائف محسّنة والتخصيص. قد يتم تعيينها من قبلنا أو من قبل أطراف ثالثة.",
+          "examples": [
+            "تذكر إعدادات التفضيل الخاصة بك",
+            "توصيات المحتوى المخصص",
+            "تكامل وسائل التواصل الاجتماعي"
+          ]
+        },
+        "marketing": {
+          "title": "ملفات تعريف الارتباط التسويقية",
+          "description": "تُستخدم هذه الملفات لتتبع الزوار عبر المواقع. الهدف هو عرض إعلانات ذات صلة وجذابة.",
+          "examples": [
+            "تخصيص الإعلان",
+            "تتبع التحويلات",
+            "حملات إعادة التسويق"
+          ]
+        }
+      },
+      "cookieTypes": {
+        "title": "أنواع ملفات تعريف الارتباط التي نستخدمها",
+        "subtitle": "تعرف على المزيد حول الأنواع المختلفة لملفات تعريف الارتباط التي نستخدمها",
+        "sessionCookies": {
+          "title": "ملفات تعريف الارتباط للجلسة",
+          "description": "هذه ملفات تعريف ارتباط مؤقتة يتم حذفها عند إغلاق متصفحك. تُستخدم للحفاظ على حالة جلستك أثناء تصفح الموقع."
+        },
+        "persistentCookies": {
+          "title": "ملفات تعريف الارتباط المستمرة",
+          "description": "تبقى هذه الملفات على جهازك لفترة أطول حتى تنتهي صلاحيتها أو يتم حذفها. تتذكر تفضيلاتك لتوفير تجربة أفضل في زيارتك التالية."
+        },
+        "firstPartyCookies": {
+          "title": "ملفات تعريف الارتباط من الطرف الأول",
+          "description": "يتم تعيين هذه الملفات مباشرة من قبلنا وتُستخدم لتحسين وظائف الموقع وتجربة المستخدم."
+        },
+        "thirdPartyCookies": {
+          "title": "ملفات تعريف الارتباط من الطرف الثالث",
+          "description": "يتم تعيين هذه الملفات من قبل مواقع أخرى، عادةً لأغراض الإعلان والتحليلات."
+        }
+      },
+      "manageCookies": {
+        "title": "إدارة تفضيلات ملفات تعريف الارتباط الخاصة بك",
+        "subtitle": "يمكنك التحكم في أنواع ملفات تعريف الارتباط التي نستخدمها",
+        "description": "يمكنك إدارة ملفات تعريف الارتباط من خلال إعدادات المتصفح أو مركز تفضيلات ملفات تعريف الارتباط. يرجى ملاحظة أن تعطيل بعض ملفات تعريف الارتباط قد يؤثر على وظائف الموقع.",
+        "browserSettings": {
+          "title": "إعدادات المتصفح",
+          "description": "تسمح معظم المتصفحات ب التحكم في ملفات تعريف الارتباط. يمكنك العثور على خيارات ملفات تعريف الارتباط في إعدادات المتصفح أو التفضيلات.",
+          "instructions": [
+            "Chrome: الإعدادات > الخصوصية والأمان > ملفات تعريف الارتباط وبيانات المواقع الأخرى",
+            "Firefox: الخيارات > الخصوصية والأمان > ملفات تعريف الارتباط وبيانات الموقع",
+            "Safari: التفضيلات > الخصوصية > ملفات تعريف الارتباط وبيانات الموقع",
+            "Edge: الإعدادات > ملفات تعريف الارتباط وأذونات الموقع"
+          ]
+        },
+        "optOut": {
+          "title": "إلغاء الاشتراك",
+          "description": "يمكنك إلغاء الاشتراك في بعض ملفات تعريف الارتباط من الطرف الثالث، خاصة تلك المستخدمة لأغراض الإعلان.",
+          "links": [
+            "إلغاء اشتراك Google Analytics",
+            "تفضيلات إعلانات Facebook",
+            "إلغاء اشتراك شبكات إعلانية أخرى"
+          ]
+        }
+      },
+      "dataRetention": {
+        "title": "الاحتفاظ بالبيانات",
+        "content": "نحتفظ ببيانات ملفات تعريف الارتباط لفترات مختلفة حسب نوع وهدف ملف تعريف الارتباط. يتم حذف ملفات تعريف الارتباط للجلسة فورًا عند إغلاق المتصفح، بينما قد يتم الاحتفاظ بملفات تعريف الارتباط المستمرة لأشهر إلى سنوات حسب الغرض منها."
+      },
+      "updates": {
+        "title": "تحديثات السياسة",
+        "content": "قد نقوم بتحديث سياسة ملفات تعريف الارتباط هذه من وقت لآخر. سيتم نشر أي تغييرات على هذه الصفحة، وستتم إشعارك بها بطرق أخرى حسب الاقتضاء. نوصي بمراجعة هذه السياسة دوريًا لمعرفة أي تحديثات."
+      },
+      "contact": {
+        "title": "اتصل بنا",
+        "content": "إذا كان لديك أي أسئلة حول سياسة ملفات تعريف الارتباط هذه أو تحتاج إلى مزيد من المعلومات، يرجى الاتصال بنا على:",
+        "email": "stormrobin50@gmail.com"
+      },
+      "consent": {
+        "content": "من خلال الاستمرار في استخدام RTVox، فإنك توافق على استخدامنا لملفات تعريف الارتباط وفقًا لسياسة ملفات تعريف الارتباط هذه."
+      }
+    },
+    "login": {
+      "title": "تسجيل الدخول",
+      "subtitle": "مرحبًا بعودتك",
+      "description": "سجل الدخول إلى حسابك للمتابعة في رحلتك مع ShipBase."
+    },
+    "signup": {
+      "title": "ابدأ الآن",
+      "subtitle": "إنشاء حسابك",
+      "description": "انضم إلى آلاف المطورين الذين يبنون تطبيقات مذهلة مع ShipBase."
+    },
+    "profile": {
+      "title": "الملف الشخصي للمستخدم - ShipBase",
+      "subtitle": "عرض وإدارة معلومات المستخدم الخاصة بك",
+      "description": "عرض وإدارة معلومات حسابك",
+      "basicInfo": {
+        "title": "المعلومات الأساسية",
+        "description": "معلومات حسابك الشخصية",
+        "emailLabel": "عنوان البريد الإلكتروني",
+        "registrationDate": "تاريخ التسجيل",
+        "unknown": "غير معروف"
+      },
+      "accountStatus": {
+        "title": "حالة الحساب",
+        "description": "حالة أمان حسابك",
+        "emailVerification": "التحقق من البريد الإلكتروني",
+        "accountStatus": "حالة الحساب",
+        "loginMethod": "طريقة تسجيل الدخول",
+        "verified": "تم التحقق",
+        "unverified": "لم يتم التحقق",
+        "normal": "عادي",
+        "oauth": "OAuth",
+        "emailLogin": "تسجيل الدخول بالبريد الإلكتروني"
+      },
+      "actions": {
+        "editProfile": "تعديل الملف الشخصي",
+        "changePassword": "تغيير كلمة المرور"
+      },
+      "noNameSet": "لم يتم تعيين الاسم"
+    },
+    "membership": {
+      "title": "مركز العضوية - ShipBase",
+      "subtitle": "إدارة اشتراك عضويتك والفوائد",
+      "description": "إدارة خطة اشتراكك وفوائد عضويتك",
+      "currentPlan": {
+        "title": "الخطة الحالية",
+        "description": "حالة اشتراكك الحالية والاستخدام",
+        "freeVersion": "الإصدار المجاني",
+        "paidVersion": "الإصدار المدفوع"
+      },
+      "usage": {
+        "apiCalls": "استدعاءات API",
+        "projectCount": "عدد المشاريع",
+        "supportLevel": "مستوى الدعم",
+        "remainingThisMonth": "المتبقي هذا الشهر",
+        "maxLimit": "الحد الأقصى",
+        "responseTime": "وقت الاستجابة",
+        "priority": "أولوية",
+        "standard": "عادي"
+      },
+      "upgradePlan": {
+        "title": "ترقية خطتك",
+        "currentPlan": "الخطة الحالية",
+        "freeUse": "استخدام مجاني",
+        "upgradePlan": "ترقية الخطة"
+      },
+      "billingHistory": {
+        "title": "سجل الفوترة",
+        "description": "عرض سجلات الاشتراك والدفع الخاصة بك",
+        "noRecords": "لا توجد سجلات فوترة",
+        "upgradeMessage": "بعد الترقية إلى خطة مدفوعة، سترى معلومات فوترة مفصلة",
+        "table": {
+          "date": "التاريخ",
+          "description": "الوصف",
+          "amount": "المبلغ",
+          "status": "الحالة",
+          "action": "الإجراء",
+          "view": "عرض"
+        },
+        "status": {
+          "pending": "قيد الانتظار",
+          "paid": "مدفوع",
+          "failed": "فشل",
+          "cancelled": "ملغي",
+          "refunded": "مسترد"
+        }
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": "مجاني",
+          "price": 0,
+          "period": "للأبد",
+          "description": "مثالي للمستخدمين الأفراد والمشاريع الصغيرة",
+          "features": [
+            "1,000 استدعاء API شهريًا",
+            "حتى 3 مشاريع",
+            "دعم أساسي",
+            "مكتبة قوالب قياسية"
+          ],
+          "current": false
+        },
+        {
+          "id": "pro",
+          "name": "احترافي",
+          "price": 29,
+          "period": "شهريًا",
+          "description": "مثالي للفرق الصغيرة والمتوسطة",
+          "features": [
+            "50,000 استدعاء API شهريًا",
+            "مشاريع غير محدودة",
+            "دعم ذو أولوية",
+            "مكتبة قوالب متقدمة",
+            "تحليلات متقدمة",
+            "تعاون الفريق"
+          ],
+          "current": false
+        },
+        {
+          "id": "enterprise",
+          "name": "المؤسسة",
+          "price": 99,
+          "period": "شهريًا",
+          "description": "مثالي للمؤسسات الكبيرة",
+          "features": [
+            "استدعاءات API غير محدودة",
+            "مشاريع غير محدودة",
+            "دعم مخصص على مدار 24/7",
+            "جميع مكتبات القوالب",
+            "تحليلات على مستوى المؤسسة",
+            "تكاملات مخصصة",
+            "ضمان SLA"
+          ],
+          "current": false
+        }
+      ]
+    },
+    "orders": {
+      "title": "مركز الطلبات",
+      "subtitle": "إدارة جميع طلباتك",
+      "description": "عرض وإدارة تاريخ طلباتك",
+      "ordersList": {
+        "title": "قائمة الطلبات",
+        "subtitle": "جميع طلباتك",
+        "noOrders": "لم يتم العثور على طلبات",
+        "loading": "جاري التحميل...",
+        "error": "فشل في تحميل الطلبات",
+        "retry": "إعادة المحاولة"
+      },
+      "orderCard": {
+        "orderNumber": "رقم الطلب",
+        "status": "الحالة",
+        "amount": "المبلغ",
+        "product": "المنتج",
+        "createdAt": "تم الإنشاء في",
+        "paidAt": "تم الدفع في",
+        "actions": "الإجراءات",
+        "viewDetails": "عرض التفاصيل",
+        "refreshStatus": "تحديث الحالة"
+      },
+      "status": {
+        "pending": "قيد الانتظار",
+        "paid": "مدفوع",
+        "failed": "فشل",
+        "cancelled": "ملغي",
+        "refunded": "مسترد"
+      },
+      "filters": {
+        "title": "التصفية والبحث",
+        "all": "الكل",
+        "pending": "قيد الانتظار",
+        "paid": "مدفوع",
+        "failed": "فشل",
+        "cancelled": "ملغي",
+        "refunded": "مسترد"
+      },
+      "search": {
+        "placeholder": "بحث رقم الطلب أو اسم المنتج..."
+      },
+      "refresh": "تحديث",
+      "pagination": {
+        "previous": "السابق",
+        "next": "التالي",
+        "showing": "عرض",
+        "of": "من",
+        "results": "نتيجة"
+      },
+      "orderDetails": {
+        "title": "تفاصيل الطلب",
+        "subtitle": "عرض معلومات مفصلة حول طلبك",
+        "orderInfo": {
+          "orderNumber": "رقم الطلب",
+          "status": "الحالة",
+          "createdAt": "تم الإنشاء في",
+          "paidAt": "تم الدفع في",
+          "cancelledAt": "تم الإلغاء في",
+          "amount": "المبلغ",
+          "currency": "العملة",
+          "paymentProvider": "مزود الدفع",
+          "customerEmail": "بريد العميل الإلكتروني"
+        },
+        "productInfo": {
+          "title": "معلومات المنتج",
+          "productName": "اسم المنتج",
+          "productType": "نوع المنتج",
+          "productId": "معرف المنتج"
+        },
+        "paymentInfo": {
+          "title": "معلومات الدفع",
+          "provider": "المزود",
+          "requestId": "معرف طلب الدفع",
+          "sessionId": "معرف جلسة الدفع"
+        },
+        "customerInfo": {
+          "title": "معلومات العميل",
+          "email": "عنوان البريد الإلكتروني"
+        },
+        "orderItems": {
+          "title": "عناصر الطلب",
+          "productName": "اسم المنتج",
+          "description": "الوصف",
+          "unitPrice": "السعر الوحدة",
+          "quantity": "الكمية",
+          "totalPrice": "السعر الإجمالي"
+        },
+        "actions": {
+          "back": "رجوع",
+          "refreshStatus": "تحديث الحالة"
+        },
+        "status": {
+          "pending": "قيد الانتظار",
+          "paid": "مدفوع",
+          "failed": "فشل",
+          "cancelled": "ملغي",
+          "refunded": "مسترد"
+        },
+        "loading": "جاري التحميل...",
+        "error": "فشل في تحميل تفاصيل الطلب",
+        "retry": "إعادة المحاولة",
+        "notFound": "الطلب غير موجود"
+      }
+    },
+    "dashboard": {
+      "title": "لوحة التحكم",
+      "subtitle": "نظرة عامة",
+      "description": "وصول سريع إلى معلومات حسابك والإجراءات",
+      "welcomeMessage": "مرحبًا بعودتك!",
+      "stats": {
+        "title": "نظرة عامة على الإحصائيات",
+        "subtitle": "بيانات حسابك",
+        "cards": [
+          {
+            "title": "إجمالي الطلبات",
+            "value": "0",
+            "change": "0% من الشهر الماضي",
+            "trend": "neutral"
+          },
+          {
+            "title": "إجمالي الإيرادات",
+            "value": "$0",
+            "change": "0% من الشهر الماضي",
+            "trend": "neutral"
+          },
+          {
+            "title": "الطلبات المعلقة",
+            "value": "0",
+            "change": "عرض التفاصيل",
+            "trend": "neutral"
+          },
+          {
+            "title": "حالة الحساب",
+            "value": "نشط",
+            "change": "عمل طبيعي",
+            "trend": "up"
+          }
+        ]
+      },
+      "recentActivity": {
+        "title": "النشاط الأخير",
+        "subtitle": "نشاط حسابك",
+        "noActivity": "لا توجد سجلات نشاط",
+        "activities": [
+          {
+            "action": "تم إنشاء الحساب",
+            "time": "الآن",
+            "icon": "UserPlus"
+          }
+        ]
+      },
+      "quickActions": {
+        "title": "إجراءات سريعة",
+        "subtitle": "الميزات الشائعة",
+        "actions": [
+          {
+            "title": "إنشاء طلب",
+            "description": "إنشاء طلب جديد الآن",
+            "icon": "ShoppingCart",
+            "href": "/pricing"
+          },
+          {
+            "title": "عرض الطلبات",
+            "description": "إدارة طلباتك",
+            "icon": "Package",
+            "href": "/orders"
+          },
+          {
+            "title": "إعدادات الحساب",
+            "description": "تعديل ملفك الشخصي",
+            "icon": "Settings",
+            "href": "/profile"
+          },
+          {
+            "title": "عرض العضوية",
+            "description": "ترقية خطتك",
+            "icon": "Crown",
+            "href": "/membership"
+          }
+        ]
+      }
+    },
+    "blogs": {
+      "title": "المدونة",
+      "subtitle": "استكشف أحدث مقالاتنا",
+      "description": "اقرأ مدونة التقنية والتحديثات الأخيرة",
+      "filters": {
+        "all": "الكل",
+        "growthHacking": "تسريع النمو",
+        "marketing": "التسويق",
+        "nextjsTechniques": "تقنيات Next.js"
+      },
+      "endOfPosts": "لقد وصلت إلى نهاية جميع المنشورات",
+      "readMore": "اقرأ المزيد",
+      "postedOn": "نُشر في"
+    },
+    "adminBlogs": {
+      "title": "إدارة المدونة",
+      "subtitle": "إدارة منشورات المدونة (المدير فقط)",
+      "description": "إنشاء وتعديل وإدارة منشورات المدونة",
+      "list": {
+        "title": "قائمة المدونة",
+        "subtitle": "جميع منشورات المدونة",
+        "noBlogs": "لم يتم العثور على منشورات مدونة",
+        "createNew": "إنشاء منشور جديد"
+      },
+      "table": {
+        "title": "العنوان",
+        "author": "المؤلف",
+        "status": "الحالة",
+        "visibility": "الرؤية",
+        "featured": "مميز",
+        "createdAt": "تم الإنشاء في",
+        "actions": "الإجراءات",
+        "edit": "تعديل",
+        "delete": "حذف"
+      },
+      "edit": {
+        "title": "تعديل المدونة",
+        "subtitle": "تعديل منشور المدونة (المدير فقط)",
+        "form": {
+          "language": "لغة المدونة",
+          "title": "العنوان",
+          "slug": "المعرف",
+          "description": "الوصف",
+          "tags": "العلامات",
+          "status": "الحالة",
+          "visibility": "الرؤية",
+          "featured": "مميز",
+          "featuredDescription": "تثبيت هذا المنشور في الأعلى",
+          "generateSlug": "إنشاء معرف",
+          "slugHelper": "إنشاء معرف تلقائيًا من العناوين الإنجليزية فقط. للغات الأخرى، يرجى إدخاله يدويًا.",
+          "titleHelper": "طول موصى به 60 حرفًا",
+          "descriptionHelper": "طول موصى به 160 حرفًا"
+        },
+        "actions": {
+          "cancel": "إلغاء",
+          "update": "تحديث المدونة",
+          "create": "إنشاء المدونة"
+        },
+        "status": {
+          "draft": "مسودة",
+          "published": "منشور"
+        },
+        "visibility": {
+          "public": "عام",
+          "private": "خاص",
+          "subscribers": "المشتركين"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2177 @@
+{
+  "home": {
+    "badgeLabel": "2025🚀 今すぐリリース",
+    "heroTitle": "RTVoxで、もっと話そう。",
+    "heroDescription": "RTVoxはGoogleの音声モデルを活用したAIテキスト読み上げツールです。数秒で自然な音声を生成できます。",
+    "ctaPrimary": "今すぐテキスト読み上げ",
+    "ctaSecondary": "ドキュメントを読む",
+    "watchDemo": "デモを見る",
+    "viewDetails": "詳細を見る",
+    "promotionText": "🎁 最初の1000名のお客様に$100オフ",
+    "userCount": "250+の満足したユーザーから",
+    "sampleVoicesTitle": "サンプルボイス",
+    "sampleVoicesSubtitle": "違いを聴いてください。私たちのAIはニュアンス、息づかい、感情まで捉えます。",
+    "sampleVoicesOriginalLabel": "オリジナル",
+    "sampleVoicesCloneLabel": "AIクローン",
+    "sampleVoicesOriginalName": "Brian",
+    "sampleVoicesCloneName": "Brian（AI）",
+    "sampleOriginalAvatarText": "B",
+    "sampleCloneAvatarText": "AI",
+    "sampleVoicesPlayAriaLabel": "サンプルを再生",
+    "sampleVoicesPrevAriaLabel": "前のサンプル",
+    "sampleVoicesNextAriaLabel": "次のサンプル",
+    "sampleVoicesSets": [
+      {
+        "originalName": "Brian",
+        "cloneName": "Brian（AI）",
+        "originalAvatarText": "B",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Alice",
+        "cloneName": "Alice（AI）",
+        "originalAvatarText": "A",
+        "cloneAvatarText": "AI"
+      },
+      {
+        "originalName": "Sophia",
+        "cloneName": "Sophia（AI）",
+        "originalAvatarText": "S",
+        "cloneAvatarText": "AI"
+      }
+    ],
+    "voiceCloningKicker": "AIボイスクローン",
+    "voiceCloningTitle": "AIボイスクローン\n数秒であなただけのAI音声を作成",
+    "voiceCloningDescription": "インスタント音声クローンで、あなたの声やお気に入りのサウンドをわずか数秒で再現できます。",
+    "voiceCloningPrimaryCta": "今すぐ音声クローン",
+    "voiceCloningSecondaryCta": "料金プランを見る",
+    "voiceCloningHighlights": [
+      {
+        "title": "高品質な音声合成",
+        "description": "原音の細部まで正確に捉える次世代の音声クローン技術を体験。高度なAIにより、自然な表現力・感情の深み・個人の話し方を保ったクローン音声を生成します。"
+      },
+      {
+        "title": "多言語サポート",
+        "description": "主要8言語に対応し、音声クローンをグローバルに展開。英語、日本語、韓国語、中国語、フランス語、ドイツ語、アラビア語、スペイン語でも、アクセントや言語のニュアンスを忠実に再現します。"
+      }
+    ],
+    "voiceCloningDemoOriginalLabel": "オリジナル",
+    "voiceCloningDemoCloneLabel": "クローン",
+    "techStackTitle": "ShipBaseは巨人の肩の上に構築されています",
+    "techStackItems": [
+      {
+        "name": "Next.js",
+        "description": "React フルスタックフレームワーク"
+      },
+      {
+        "name": "React",
+        "description": "ユーザーインターフェースライブラリ"
+      },
+      {
+        "name": "TailwindCSS",
+        "description": "ユーティリティファーストCSSフレームワーク"
+      },
+      {
+        "name": "Shadcn/UI",
+        "description": "モダンコンポーネントライブラリ"
+      },
+      {
+        "name": "Vercel",
+        "description": "デプロイメントプラットフォーム"
+      }
+    ],
+    "featuresTitle": "ShipBaseとは",
+    "featuresSubtitle": "ShipBaseはAI SaaSスタートアップを構築するためのNextJSボイラープレートです。様々なテンプレートとコンポーネントで構築されています。",
+    "features": [
+      {
+        "title": "即座に使用可能なテンプレート",
+        "description": "数十の本番準備完了AI SaaSテンプレートから選択し、プロジェクトを素早く開始。"
+      },
+      {
+        "title": "インフラストラクチャセットアップ",
+        "description": "ベストプラクティスが組み込まれたスケーラブルなインフラストラクチャに即座にアクセス。"
+      },
+      {
+        "title": "クイックデプロイメント",
+        "description": "数日ではなく数時間でAI SaaSアプリケーションを本番環境にデプロイ。"
+      }
+    ],
+    "benefitsTitle": "なぜShipBaseを選ぶのか",
+    "benefitsSubtitle": "AIスタートアップを立ち上げるために必要なすべてを取得 - 即座に使用可能なテンプレートから技術サポートまで。",
+    "benefits": [
+      {
+        "title": "完全なフレームワーク",
+        "description": "認証、支払い、AI統合を含むNext.jsで構築 - すべてが箱から出してすぐに動作。"
+      },
+      {
+        "title": "豊富なテンプレートライブラリ",
+        "description": "ニーズに合ったテンプレートを選択し、素早く構築を開始。"
+      },
+      {
+        "title": "技術ガイダンス",
+        "description": "素早く始められるよう支援する専門技術サポートを取得。"
+      }
+    ],
+    "launchStepsTitle": "ShipBaseでリリースする方法",
+    "launchStepsSubtitle": "3つの簡単なステップでAI SaaSスタートアップを稼働させる：",
+    "launchSteps": [
+      {
+        "step": "1",
+        "title": "ShipBaseを取得",
+        "description": "一回の支払いでShipBaseを購入。コードとドキュメントのメールを確認。"
+      },
+      {
+        "step": "2",
+        "title": "プロジェクトを開始",
+        "description": "ドキュメントを読み、ShipBaseのコードをクローン。AI SaaSスタートアップの構築を開始。"
+      },
+      {
+        "step": "3",
+        "title": "プロジェクトをカスタマイズ",
+        "description": "データとコンテンツでテンプレートを修正。特定のAI機能ニーズに対応。"
+      },
+      {
+        "step": "4",
+        "title": "本番環境にデプロイ",
+        "description": "数ステップでプロジェクトを本番環境にデプロイし、すぐに顧客にサービスを提供。"
+      }
+    ],
+    "keyFeaturesTitle": "ShipBaseの主要機能",
+    "keyFeaturesSubtitle": "AI SaaSスタートアップを素早く効率的に立ち上げるために必要なすべて。",
+    "keyFeatures": [
+      {
+        "title": "Next.jsボイラープレート",
+        "description": "SEOフレンドリーな構造とi18nサポートを持つ本番準備完了Next.jsテンプレート。"
+      },
+      {
+        "title": "認証と支払い",
+        "description": "Google OAuth、ワンタップログイン、Stripe支払い処理の統合。"
+      },
+      {
+        "title": "データインフラストラクチャ",
+        "description": "信頼性とスケーラビリティのあるデータストレージのためのSupabase統合。"
+      },
+      {
+        "title": "ワンクリックデプロイメント",
+        "description": "自動セットアップでVercelまたはCloudflareへのシームレスなデプロイメント。"
+      },
+      {
+        "title": "ビジネス分析",
+        "description": "成長追跡のためのGoogle AnalyticsとSearch Consoleの統合。"
+      },
+      {
+        "title": "AI対応インフラストラクチャ",
+        "description": "組み込みクレジットシステムとAPI販売を持つ事前設定されたAI統合。"
+      }
+    ],
+    "testimonialsTitle": "ユーザーがShipBaseについて言うこと",
+    "testimonialsSubtitle": "ShipBaseでAIスタートアップを立ち上げた開発者と創設者の声を聞いてください。",
+    "testimonials": [
+      {
+        "quote": "ShipBaseはアイデアから製品への旅をこれまで以上にシンプルにしました。包括的なテンプレート、スクリプト、基盤インフラストラクチャにより、基本的な開発に時間を費やす必要がほとんどありません。SaaSビジネスを素早く立ち上げたい創設者に強くお勧めします。",
+        "author": "AITDKの作者",
+        "role": "独立開発者"
+      },
+      {
+        "quote": "ShipBaseは支払いの設定と商業化のすべての細部を処理することを非常に簡単にし、重要な機能の構築に集中できました。AI SaaSを素早くリリース・スケールしたい場合は、ShipBaseは迷いのない選択です！",
+        "author": "Scar",
+        "role": "フロントエンドエンジニア"
+      },
+      {
+        "quote": "ShipBaseを使用して8分で新しいウェブサイトを立ち上げました。ログイン/支払いを含めて、素晴らしいです！",
+        "author": "Lafe",
+        "role": "テックリード"
+      }
+    ],
+    "productShowcaseTitle": "ShipBaseで構築されたAI SaaSスタートアップ",
+    "productShowcaseSubtitle": "ShipBaseで構築された素晴らしいAI SaaSアプリケーションをご覧ください",
+    "showcaseItems": [
+      {
+        "name": "Raphael AI",
+        "description": "数秒で素晴らしいAI生成画像を作成",
+        "image": "/api/placeholder/400/300",
+        "category": "AI画像生成"
+      },
+      {
+        "name": "SiteSnapper",
+        "description": "ワンクリックで任意のウェブサイトをキャプチャ",
+        "image": "/api/placeholder/400/300",
+        "category": "ウェブサイトツール"
+      },
+      {
+        "name": "SEO Combine",
+        "description": "すべてのSEOツールを一箇所に統合",
+        "image": "/api/placeholder/400/300",
+        "category": "SEOツール"
+      },
+      {
+        "name": "TrendsBar",
+        "description": "Googleトレンド分析ツール",
+        "image": "/api/placeholder/400/300",
+        "category": "データ分析"
+      },
+      {
+        "name": "Deepseek Artifacts",
+        "description": "世界をリードするオープンソースモデルを使用してReactアプリを作成",
+        "image": "/api/placeholder/400/300",
+        "category": "AI開発"
+      },
+      {
+        "name": "Rednote Club",
+        "description": "Rednoteで人生の美しい瞬間を共有",
+        "image": "/api/placeholder/400/300",
+        "category": "ソーシャルプラットフォーム"
+      }
+    ],
+    "statsTitle": "人々はShipBaseを愛しています",
+    "statsSubtitle": "使いやすく、素早くリリースできるからです",
+    "stats": [
+      {
+        "number": "250+",
+        "label": "顧客",
+        "description": "私たちを信頼"
+      },
+      {
+        "number": "30+",
+        "label": "コンポーネント",
+        "description": "組み込み済み"
+      },
+      {
+        "number": "5",
+        "label": "分",
+        "description": "素早くリリース"
+      }
+    ],
+    "faqTitle": "ShipBaseに関するよくある質問",
+    "faqSubtitle": "他に質問がありますか？Discordでお問い合わせいただくか、メールでご連絡ください。",
+    "faqs": [
+      {
+        "question": "ShipBaseとは何で、どのように動作するのですか？",
+        "answer": "ShipBaseは、AI SaaSスタートアップの構築に特化して設計された包括的なNextJSボイラープレートです。即座に使用できるテンプレート、インフラストラクチャセットアップ、デプロイメントツールを提供し、数日ではなく数時間でAIビジネスを立ち上げるのに役立ちます。"
+      },
+      {
+        "question": "ShipBaseを使用するには高度な技術スキルが必要ですか？",
+        "answer": "基本的なプログラミング知識は役立ちますが、ShipBaseは開発者フレンドリーに設計されています。AIやクラウドインフラストラクチャの専門家でなくても、テンプレートとドキュメントにより簡単に始められます。"
+      },
+      {
+        "question": "ShipBaseでどのようなタイプのAI SaaSを構築できますか？",
+        "answer": "ShipBaseは、コンテンツ生成からデータ分析ツールまで、幅広いAIアプリケーションをサポートしています。AIチャットボット、コンテンツジェネレーター、画像処理アプリなどの人気のあるユースケースをカバーしています。"
+      },
+      {
+        "question": "ShipBaseでリリースするのに通常どのくらい時間がかかりますか？",
+        "answer": "ShipBaseを使用すると、数時間で動作するプロトタイプを、数時間で本番準備完了のアプリケーションを持つことができます。ワンクリックデプロイメントと事前設定されたインフラストラクチャにより、従来の数ヶ月の開発サイクルを大幅に短縮します。"
+      },
+      {
+        "question": "ShipBaseインフラストラクチャには何が含まれていますか？",
+        "answer": "ShipBaseは、認証、データベースセットアップ、API統合、支払い処理、スケーラブルなクラウドデプロイメントを含む完全なインフラストラクチャスタックを提供します。すべてが業界のベストプラクティスに従って事前設定されています。"
+      },
+      {
+        "question": "テンプレートをブランドに合わせてカスタマイズできますか？",
+        "answer": "もちろんです！すべてのShipBaseテンプレートは完全にカスタマイズ可能です。強力な基盤インフラストラクチャを維持しながら、ブランドアイデンティティと特定のビジネス要件に合わせてデザイン、機能、機能を変更できます。"
+      }
+    ],
+    "finalCtaTitle": "最初のAI SaaSスタートアップをリリース",
+    "finalCtaSubtitle": "ここから始めて、ShipBaseでリリース。",
+    "finalCtaButton": "ShipBaseを取得",
+    "finalCtaSecondary": "ドキュメントを読む"
+  },
+  "authPanel": {
+    "title": "Shipbase にサインイン",
+    "description": "Better Auth が提供する Google、GitHub、または Magic Link で認証。",
+    "signedInAs": "{name} としてサインイン中",
+    "sessionLabel": "セッション ID: {id}",
+    "signOut": "サインアウト",
+    "googleButton": {
+      "default": "Google でサインイン",
+      "loading": "Google にリダイレクト中…"
+    },
+    "githubButton": {
+      "default": "GitHub でサインイン",
+      "loading": "GitHub にリダイレクト中…"
+    },
+    "magicLinkHeading": "またはマジックリンクを送信",
+    "emailLabel": "メールアドレス",
+    "emailPlaceholder": "you@example.com",
+    "magicLinkButton": {
+      "default": "ログインリンクを送信",
+      "loading": "送信中…"
+    },
+    "messages": {
+      "emptyEmail": "メールアドレスを入力してください。",
+      "responseError": "メールの送信に失敗しました。再試行してください。",
+      "requestError": "問題が発生しました。後でもう一度お試しください。",
+      "success": "マジックリンクが送信されました。メールサービスが設定されていない場合は、サーバーログでリンクを確認してください。"
+    },
+    "footer": [
+      {
+        "type": "text",
+        "value": "サインイン後、Better Auth はサーバーでセッションを発行し、HTTP-only Cookies に保存します。"
+      },
+      {
+        "type": "code",
+        "value": "authClient.useSession()"
+      },
+      {
+        "type": "text",
+        "value": " を組み合わせて、任意のクライアントコンポーネントで現在のユーザーにアクセスできます。"
+      }
+    ]
+  },
+  "header": {
+    "features": "機能",
+    "pricing": "料金",
+    "docs": "ドキュメント",
+    "login": "ログイン",
+    "signup": "無料トライアル",
+    "languageSwitch": "言語",
+    "themeSwitch": "テーマ",
+    "lightTheme": "ライト",
+    "darkTheme": "ダーク",
+    "systemTheme": "システム",
+    "userMenu": {
+      "dashboard": "ダッシュボード",
+      "profile": "プロフィール",
+      "membership": "メンバーシップ",
+      "orders": "注文センター",
+      "adminMenu": "管理パネル",
+      "signOut": "サインアウト"
+    }
+  },
+  "footer": {
+    "description": "RTVox はテキストを数秒で自然な音声に変換します。ナレーション、ポッドキャスト、日常のリスニングに最適です。",
+    "product": "製品",
+    "features": "機能",
+    "pricing": "料金",
+    "integrations": "統合",
+    "support": "サポート",
+    "docs": "ドキュメント",
+    "helpCenter": "ヘルプセンター",
+    "contactUs": "お問い合わせ",
+    "serviceStatus": "サービス状況",
+    "legal": "法的情報",
+    "privacyPolicy": "プライバシーポリシー",
+    "termsOfService": "利用規約",
+    "cookiePolicy": "Cookie ポリシー",
+    "copyright": "© 2026 RTVox. 全著作権所有。"
+  },
+  "pages": {
+    "features": {
+      "title": "機能",
+      "subtitle": "本物のように自然なテキスト読み上げ",
+      "description": "高品質な音声、トーン調整、そして高速な書き出しで、テキストを数秒で自然な音声に変換します。",
+      "coreFeatures": {
+        "title": "コア機能",
+        "subtitle": "スクリプトの貼り付けから音声生成・書き出しまで、RTVoxで完結。",
+        "features": [
+          {
+            "icon": "Bot",
+            "title": "自然な音声",
+            "description": "ナレーション、朗読、ポッドキャスト向けの高品質ボイスを用意。",
+            "highlights": [
+              "クリアで自然",
+              "すぐ試聴",
+              "安定した出力"
+            ]
+          },
+          {
+            "icon": "Globe",
+            "title": "多言語対応",
+            "description": "複数言語で自然なテンポの音声を生成できます。",
+            "highlights": [
+              "English",
+              "中文",
+              "日本語",
+              "More"
+            ]
+          },
+          {
+            "icon": "BarChart3",
+            "title": "トーン・速度調整",
+            "description": "トーン、速度、音量を調整して、狙った雰囲気に合わせられます。",
+            "highlights": [
+              "トーンプリセット",
+              "速度",
+              "音量",
+              "素早い反復"
+            ]
+          },
+          {
+            "icon": "Rocket",
+            "title": "高速生成",
+            "description": "数秒で音声を生成。スクリプト修正もすぐ反映できます。",
+            "highlights": [
+              "秒速生成",
+              "安定した品質",
+              "プレビュー中心"
+            ]
+          },
+          {
+            "icon": "Database",
+            "title": "書き出しと履歴",
+            "description": "音声をダウンロードし、履歴からいつでも再利用できます。",
+            "highlights": [
+              "MP3書き出し",
+              "共有リンク",
+              "生成履歴"
+            ]
+          },
+          {
+            "icon": "Shield",
+            "title": "安全とプライバシー",
+            "description": "安全な通信とプライバシー重視の設計で、コンテンツを保護します。",
+            "highlights": [
+              "暗号化通信",
+              "アクセス制御",
+              "データはあなたの管理下"
+            ]
+          }
+        ]
+      },
+      "techStack": {
+        "title": "音声と書き出し",
+        "subtitle": "音声を選び、スタイルを調整し、どこでも使える形式で書き出せます。",
+        "technologies": [
+          {
+            "name": "English Voices",
+            "description": "ナレーションや台本に合う自然な英語音声。"
+          },
+          {
+            "name": "中文声音",
+            "description": "配音・朗読・日常リスニング向け。"
+          },
+          {
+            "name": "日本語ボイス",
+            "description": "聞き取りやすい自然な抑揚。"
+          },
+          {
+            "name": "トーンプリセット",
+            "description": "用途に合わせて話し方の雰囲気を選択。"
+          },
+          {
+            "name": "速度・音量",
+            "description": "テンポや音量を調整して最適化。"
+          },
+          {
+            "name": "プレビュー",
+            "description": "生成前に音声を素早く比較できます。"
+          },
+          {
+            "name": "MP3書き出し",
+            "description": "そのまま制作フローに組み込めます。"
+          },
+          {
+            "name": "履歴",
+            "description": "生成内容を管理し、再利用も簡単。"
+          }
+        ]
+      },
+      "comparison": {
+        "title": "RTVoxを選ぶ理由",
+        "subtitle": "録音と編集のループを省いて、音声制作をもっと速く。",
+        "traditional": {
+          "title": "従来の録音",
+          "items": [
+            {
+              "text": "静かな環境と機材が必要で、録り直しも多い"
+            },
+            {
+              "text": "編集と再収録に時間がかかる"
+            },
+            {
+              "text": "トーンやテンポの調整が大変"
+            },
+            {
+              "text": "多言語展開が難しい"
+            },
+            {
+              "text": "回ごとに音質や話し方がブレやすい"
+            }
+          ]
+        },
+        "shipbase": {
+          "title": "RTVoxなら",
+          "items": [
+            {
+              "text": "音声を選んで数秒で生成"
+            },
+            {
+              "text": "プレビューしてトーン/速度を調整し、すぐ反映"
+            },
+            {
+              "text": "どのスクリプトでも一貫した音声を作成"
+            },
+            {
+              "text": "必要に応じて多言語で生成"
+            },
+            {
+              "text": "MP3で書き出し、履歴から再利用"
+            }
+          ]
+        }
+      },
+      "cta": {
+        "title": "音声生成を始めましょう",
+        "subtitle": "RTVoxのテキスト読み上げを今すぐ試せます。",
+        "primaryButton": "テキスト読み上げを開く",
+        "secondaryButton": "料金を見る"
+      }
+    },
+    "pricing": {
+      "title": "料金",
+      "subtitle": "必要なときにプレミアム音声を解放",
+      "description": "無料でStandard音声を試し、アップグレードでWaveNet/Neural2/Studio/Chirp3-HDなどの上位ティアにアクセスできます。",
+      "plansTitle": "プランを選択",
+      "plansSubtitle": "Standard音声から始めて、必要に応じてプレミアム音声ティアを解放できます。",
+      "billingCycles": {
+        "one-time": {
+          "label": "一回払い",
+          "description": "一度支払い、永久利用"
+        },
+        "monthly": {
+          "label": "月額",
+          "description": "柔軟な支払い、いつでもキャンセル"
+        },
+        "yearly": {
+          "label": "年額",
+          "description": "年額支払いで20%お得"
+        }
+      },
+      "plans": [
+        {
+          "name": "無料版",
+          "price": "¥0",
+          "period": "永久無料",
+          "description": "Standard音声と基本機能でRTVoxをお試し",
+          "features": [
+            "標準音声（Standard）",
+            "トーン/速度/音量の基本調整",
+            "MP3書き出し・共有",
+            "生成履歴"
+          ],
+          "limitations": [
+            "プレミアム音声（WaveNet/Neural2/Chirp3-HD/Studio）は有料",
+            "音声クローンは有料（機能有効時）"
+          ],
+          "cta": "始める",
+          "popular": false
+        },
+        {
+          "name": "プロフェッショナル",
+          "price": "¥7200",
+          "period": "一回払い",
+          "description": "プレミアム音声ティアを解放し、高品質な読み上げに",
+          "features": [
+            "無料版のすべて",
+            "プレミアム音声：WaveNet / Neural2 / Chirp3-HD / Studio",
+            "商用利用",
+            "優先サポート（メール）"
+          ],
+          "limitations": [],
+          "cta": "今すぐ購入",
+          "popular": true
+        }
+      ],
+      "cta": {
+        "getStarted": "始める",
+        "buyNow": "今すぐ購入",
+        "contactSales": "営業に連絡",
+        "currentPlan": "現在のプラン"
+      },
+      "features": {
+        "included": "含まれる機能",
+        "limitations": "制限事項"
+      },
+      "pricing": {
+        "free": "無料",
+        "popular": "人気",
+        "discount": "割引",
+        "save": "節約",
+        "perMonth": "月額",
+        "perYear": "年額",
+        "oneTime": "一回払い",
+        "forever": "永久"
+      },
+      "faqTitle": "よくある質問",
+      "faqSubtitle": "ご不明な点があればお気軽にお問い合わせください。",
+      "faqs": [
+        {
+          "question": "無料プランと有料プランの違いは？",
+          "answer": "無料はStandard音声と基本機能に対応。有料はWaveNet/Neural2/Studio/Chirp3-HDなどのプレミアム音声ティアを解放します。"
+        },
+        {
+          "question": "どの音声がプレミアムですか？",
+          "answer": "WaveNet、Neural2、Studio、Chirp3-HDはプレミアム音声ティアです。Standard音声は無料で利用できます。"
+        },
+        {
+          "question": "多言語に対応していますか？",
+          "answer": "はい。複数言語の音声を用意しており、生成前にプレビューできます。"
+        },
+        {
+          "question": "生成した音声は商用利用できますか？",
+          "answer": "有料プランは商用利用を想定しています。適用法令や第三者の権利に準拠してください。"
+        },
+        {
+          "question": "アップグレード方法は？",
+          "answer": "このページで有料プランを選んで決済すると、アカウントでプレミアム音声ティアが利用可能になります。"
+        },
+        {
+          "question": "支払い・請求の問題がある場合は？",
+          "answer": "サポートまでご連絡ください。できるだけ早く対応します。"
+        },
+        {
+          "question": "有料で全音声が必ず使えますか？",
+          "answer": "有料でプレミアム音声ティアは解放されますが、生成にはクレジット/上限が適用されます。"
+        }
+      ]
+    },
+    "docs": {
+      "title": "ドキュメント",
+      "subtitle": "RTVox + Google Text-to-Speech",
+      "description": "RTVox が Google Cloud Text-to-Speech を使って自然な音声を生成する方法：音声ティア、言語、出力形式、ベストプラクティス。",
+      "quickStart": {
+        "title": "クイックスタート",
+        "subtitle": "数分で最初の音声を生成",
+        "steps": [
+          {
+            "step": "1",
+            "title": "テキスト読み上げを開く",
+            "description": "RTVox のテキスト読み上げで言語と音声を選択します。",
+            "code": "開く：/podcast-mvp\\n言語を選択\\n音声を選択"
+          },
+          {
+            "step": "2",
+            "title": "スクリプトを貼り付け",
+            "description": "テキストを貼り付けます。ナレーションやポッドキャストに最適です。",
+            "code": "エディタにテキストを貼り付け\\n生成前にプレビュー"
+          },
+          {
+            "step": "3",
+            "title": "スタイルを調整",
+            "description": "トーン、速度、音量を調整して話し方を整えます。",
+            "code": "トーン：serious（または neutral）\\n速度：1.0\\n音量：0 dB"
+          },
+          {
+            "step": "4",
+            "title": "生成して書き出し",
+            "description": "音声を生成し、ダウンロードまたは共有します。",
+            "code": "クリック：Generate\\nMP3をダウンロード\\nまたは共有リンク"
+          }
+        ]
+      },
+      "navigation": {
+        "title": "ガイド",
+        "subtitle": "RTVoxを使いこなすための主要トピック",
+        "sections": [
+          {
+            "title": "はじめに",
+            "description": "テキストから音声生成までの流れ",
+            "icon": "Rocket",
+            "links": [
+              {
+                "name": "テキスト読み上げを開く",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "料金を見る",
+                "href": "/pricing"
+              },
+              {
+                "name": "ヘルプセンター",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "音声と言語",
+            "description": "言語と音声ティアの選び方",
+            "icon": "Globe",
+            "links": [
+              {
+                "name": "音声を探す（アプリ内）",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "Google 音声一覧（参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs/voices"
+              },
+              {
+                "name": "対応言語（参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs/voices"
+              },
+              {
+                "name": "音声ティア：Standard/WaveNet/Neural2/Studio/Chirp3-HD",
+                "href": "/pricing"
+              }
+            ]
+          },
+          {
+            "title": "出力と音質",
+            "description": "書き出し形式と品質のコツ",
+            "icon": "Database",
+            "links": [
+              {
+                "name": "MP3を書き出す",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "音声形式（Google 参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs"
+              },
+              {
+                "name": "長文のコツ：分割とプレビュー",
+                "href": "/help"
+              },
+              {
+                "name": "共有リンクと履歴",
+                "href": "/podcast-mvp"
+              }
+            ]
+          },
+          {
+            "title": "トーンとSSML",
+            "description": "トーンやマークアップで話し方を制御",
+            "icon": "Code",
+            "links": [
+              {
+                "name": "トーンプリセット",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "SSML（参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs/ssml"
+              },
+              {
+                "name": "速度と音量",
+                "href": "/podcast-mvp"
+              },
+              {
+                "name": "ベストプラクティス",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "課金と上限",
+            "description": "ティア、文字数、利用量を理解する",
+            "icon": "CreditCard",
+            "links": [
+              {
+                "name": "料金とプラン",
+                "href": "/pricing"
+              },
+              {
+                "name": "Google 料金（参考）",
+                "href": "https://cloud.google.com/text-to-speech/pricing"
+              },
+              {
+                "name": "プレミアム音声が有料の理由",
+                "href": "/pricing"
+              },
+              {
+                "name": "利用量のトラブルシュート",
+                "href": "/help"
+              }
+            ]
+          },
+          {
+            "title": "トラブルシューティング",
+            "description": "一般的な問題と解決策",
+            "icon": "Zap",
+            "links": [
+              {
+                "name": "ヘルプセンター",
+                "href": "/help"
+              },
+              {
+                "name": "サポートに連絡",
+                "href": "/contact"
+              },
+              {
+                "name": "支払いの問題",
+                "href": "/pricing"
+              },
+              {
+                "name": "Google TTS ドキュメント（参考）",
+                "href": "https://cloud.google.com/text-to-speech/docs"
+              }
+            ]
+          }
+        ]
+      },
+      "support": {
+        "title": "ヘルプが必要ですか？",
+        "subtitle": "より良い音声を作るためにサポートします",
+        "description": "ヘルプセンターをご確認のうえ、必要に応じてサポートまでご連絡ください。",
+        "discordButton": "サポートに連絡",
+        "faqButton": "ヘルプセンターを開く"
+      }
+    },
+    "integrations": {
+      "title": "統合",
+      "subtitle": "お気に入りのツールと接続",
+      "description": "RTVoxを既存のワークフローとサードパーティサービスとシームレスに統合。",
+      "categories": [
+        {
+          "name": "認証とセキュリティ",
+          "description": "安全で信頼性の高いユーザー認証ソリューション",
+          "icon": "Shield",
+          "integrations": [
+            {
+              "name": "Google OAuth",
+              "description": "Googleアカウントでクイックログイン",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "ワンクリックログイン",
+                "ユーザー情報同期",
+                "安全で信頼性"
+              ],
+              "documentation": "/docs/auth/google"
+            },
+            {
+              "name": "GitHub OAuth",
+              "description": "開発者フレンドリーなGitHubログイン",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "開発者認証",
+                "リポジトリアクセス",
+                "チーム協力"
+              ],
+              "documentation": "/docs/auth/github"
+            },
+            {
+              "name": "Magic Link",
+              "description": "パスワードレスログイン体験",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "メール認証",
+                "パスワードレスログイン",
+                "安全で便利"
+              ],
+              "documentation": "/docs/auth/magic-link"
+            }
+          ]
+        },
+        {
+          "name": "決済と請求",
+          "description": "完全な決済とサブスクリプション管理ソリューション",
+          "icon": "CreditCard",
+          "integrations": [
+            {
+              "name": "Stripe",
+              "description": "グローバルリーディング決済処理プラットフォーム",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "サブスクリプション管理",
+                "一回払い",
+                "請求書システム",
+                "Webhookサポート"
+              ],
+              "documentation": "/docs/payments/stripe"
+            },
+            {
+              "name": "PayPal",
+              "description": "グローバルユーザーに信頼される決済方法",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "PayPal決済",
+                "サブスクリプション管理",
+                "返金処理"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "データベースとストレージ",
+          "description": "信頼性の高いデータストレージと管理サービス",
+          "icon": "Database",
+          "integrations": [
+            {
+              "name": "Supabase",
+              "description": "オープンソースのFirebase代替",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "PostgreSQLデータベース",
+                "リアルタイム購読",
+                "ファイルストレージ",
+                "Row Level Security"
+              ],
+              "documentation": "/docs/database/supabase"
+            },
+            {
+              "name": "PlanetScale",
+              "description": "サーバーレスMySQLデータベース",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "サーバーレスアーキテクチャ",
+                "ブランチ管理",
+                "自動スケーリング"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AIと機械学習",
+          "description": "強力なAIサービス統合",
+          "icon": "Bot",
+          "integrations": [
+            {
+              "name": "OpenAI",
+              "description": "リーディングAI言語モデルサービス",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "GPTモデル",
+                "埋め込み",
+                "画像生成",
+                "API管理"
+              ],
+              "documentation": "/docs/ai/openai"
+            },
+            {
+              "name": "Anthropic",
+              "description": "Claude AIモデルサービス",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "Claudeモデル",
+                "長文処理",
+                "安全な会話"
+              ],
+              "documentation": "/docs/ai/anthropic"
+            },
+            {
+              "name": "Hugging Face",
+              "description": "オープンソースAIモデルプラットフォーム",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "オープンソースモデル",
+                "モデルホスティング",
+                "推論API"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "分析とモニタリング",
+          "description": "ユーザー行動とシステムパフォーマンスの深い洞察",
+          "icon": "BarChart3",
+          "integrations": [
+            {
+              "name": "Google Analytics",
+              "description": "包括的なウェブサイト分析ツール",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "ユーザー行動分析",
+                "コンバージョン追跡",
+                "リアルタイムレポート",
+                "カスタムイベント"
+              ],
+              "documentation": "/docs/analytics/google"
+            },
+            {
+              "name": "Mixpanel",
+              "description": "プロダクト分析プラットフォーム",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "イベント追跡",
+                "ユーザープロファイル",
+                "ファネル分析"
+              ]
+            },
+            {
+              "name": "Sentry",
+              "description": "エラーモニタリングとパフォーマンス追跡",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "エラーモニタリング",
+                "パフォーマンス追跡",
+                "リリース追跡"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "コミュニケーションと通知",
+          "description": "マルチチャネルユーザーコミュニケーションソリューション",
+          "icon": "Mail",
+          "integrations": [
+            {
+              "name": "SendGrid",
+              "description": "信頼性の高いメール配信サービス",
+              "logo": "/api/placeholder/40/40",
+              "status": "available",
+              "features": [
+                "メール送信",
+                "テンプレート管理",
+                "配信統計",
+                "Webhookサポート"
+              ],
+              "documentation": "/docs/email/sendgrid"
+            },
+            {
+              "name": "Twilio",
+              "description": "グローバルコミュニケーションプラットフォーム",
+              "logo": "/api/placeholder/40/40",
+              "status": "coming-soon",
+              "features": [
+                "SMS送信",
+                "音声通話",
+                "ビデオ通話"
+              ]
+            },
+            {
+              "name": "Slack",
+              "description": "チーム協力と通知",
+              "logo": "/api/placeholder/40/40",
+              "status": "beta",
+              "features": [
+                "メッセージ送信",
+                "チャンネル統合",
+                "ワークフロー自動化"
+              ]
+            }
+          ]
+        }
+      ],
+      "popularIntegrations": {
+        "title": "人気の統合",
+        "subtitle": "開発者に最も愛されている統合サービス",
+        "items": [
+          {
+            "name": "Stripe",
+            "description": "グローバルリーディング決済処理プラットフォーム",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "サブスクリプション管理",
+              "一回払い",
+              "請求書システム"
+            ]
+          },
+          {
+            "name": "OpenAI",
+            "description": "リーディングAI言語モデルサービス",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "GPTモデル",
+              "埋め込み",
+              "画像生成"
+            ]
+          },
+          {
+            "name": "Supabase",
+            "description": "オープンソースのFirebase代替",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "PostgreSQL",
+              "リアルタイム購読",
+              "ファイルストレージ"
+            ]
+          },
+          {
+            "name": "Google Analytics",
+            "description": "包括的なウェブサイト分析ツール",
+            "logo": "/api/placeholder/60/60",
+            "status": "available",
+            "features": [
+              "ユーザー分析",
+              "コンバージョン追跡",
+              "リアルタイムレポート"
+            ]
+          }
+        ]
+      },
+      "gettingStarted": {
+        "title": "クイックスタート",
+        "subtitle": "わずか数ステップで必要なサービスを統合",
+        "steps": [
+          {
+            "step": "1",
+            "title": "統合サービスを選択",
+            "description": "統合カタログを閲覧し、必要なサービスを選択",
+            "code": "# 利用可能な統合を表示\\nnpm run list-integrations"
+          },
+          {
+            "step": "2",
+            "title": "環境変数を設定",
+            "description": "必要なAPIキーと設定を追加",
+            "code": "# 環境変数を設定\\ncp .env.example .env.local\\n# .env.localファイルを編集"
+          },
+          {
+            "step": "3",
+            "title": "統合パッケージをインストール",
+            "description": "対応する統合パッケージと依存関係をインストール",
+            "code": "# 統合パッケージをインストール\\npnpm add @rtvox/integrations-stripe"
+          },
+          {
+            "step": "4",
+            "title": "統合を初期化",
+            "description": "アプリケーションで統合サービスを初期化",
+            "code": "# 統合を初期化\\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\\nconst stripe = new StripeIntegration()"
+          }
+        ]
+      },
+      "cta": {
+        "title": "統合を始める準備はできましたか？",
+        "subtitle": "RTVoxの強力な統合機能を今すぐ使用開始",
+        "primaryButton": "ドキュメントを表示",
+        "secondaryButton": "サポートに連絡"
+      }
+    },
+    "help": {
+      "title": "ヘルプセンター",
+      "subtitle": "RTVox テキスト読み上げサポート",
+      "description": "音声ティア、トーン制御、書き出し、課金などのよくある質問をまとめています。RTVox は Google Cloud Text-to-Speech を利用しています。",
+      "searchPlaceholder": "ヘルプ記事を検索...",
+      "popularArticles": {
+        "title": "人気記事",
+        "subtitle": "よく読まれている記事",
+        "articles": [
+          {
+            "title": "最初の音声を生成する",
+            "description": "言語と音声を選び、テキストを貼り付けて数秒で自然な音声を生成します。",
+            "href": "/podcast-mvp",
+            "tags": [
+              "はじめに",
+              "生成",
+              "プレビュー"
+            ]
+          },
+          {
+            "title": "音声ティアの選び方",
+            "description": "Standard と WaveNet/Neural2/Studio/Chirp3‑HD などの違いを理解します。",
+            "href": "/pricing",
+            "tags": [
+              "音声",
+              "ティア",
+              "料金"
+            ]
+          },
+          {
+            "title": "トーン・速度・音量の調整",
+            "description": "トーンプリセットと調整でナレーションの聞きやすさを改善します。",
+            "href": "/podcast-mvp",
+            "tags": [
+              "トーン",
+              "制御",
+              "ワークフロー"
+            ]
+          },
+          {
+            "title": "SSML 入門（Google 参考）",
+            "description": "SSML が読み方や発音にどう影響するかを学びます。",
+            "href": "https://cloud.google.com/text-to-speech/docs/ssml",
+            "tags": [
+              "SSML",
+              "Google",
+              "上級"
+            ]
+          },
+          {
+            "title": "音声形式と品質",
+            "description": "MP3 などの出力形式と、クリアな音声のベストプラクティス。",
+            "href": "https://cloud.google.com/text-to-speech/docs",
+            "tags": [
+              "MP3",
+              "音質",
+              "出力"
+            ]
+          },
+          {
+            "title": "プレミアムが必要と表示される理由",
+            "description": "一部の音声ティアは有料プランが必要です。アップグレード方法を確認します。",
+            "href": "/pricing",
+            "tags": [
+              "プレミアム",
+              "制限",
+              "アップグレード"
+            ]
+          }
+        ]
+      },
+      "categoriesTitle": "カテゴリ",
+      "categoriesSubtitle": "テーマ別に探す",
+      "categories": [
+        {
+          "title": "はじめに",
+          "description": "テキストから音声生成までの流れ",
+          "icon": "Rocket",
+          "articles": [
+            {
+              "title": "テキスト読み上げを開く",
+              "description": "RTVox で音声生成を開始します。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "開始",
+                "生成",
+                "音声"
+              ]
+            },
+            {
+              "title": "書き出しと共有",
+              "description": "MP3 をダウンロードし、履歴から再利用できます。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "MP3",
+                "共有",
+                "履歴"
+              ]
+            },
+            {
+              "title": "生成できないとき",
+              "description": "よくある原因と解決策。",
+              "href": "/help",
+              "tags": [
+                "エラー",
+                "制限",
+                "対処"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "音声と言語",
+          "description": "音声の選択とティアの理解",
+          "icon": "Globe",
+          "articles": [
+            {
+              "title": "Google 音声一覧（参考）",
+              "description": "公式の音声と言語バリアント一覧。",
+              "href": "https://cloud.google.com/text-to-speech/docs/voices",
+              "tags": [
+                "音声",
+                "言語",
+                "Google"
+              ]
+            },
+            {
+              "title": "プレミアムティアの説明",
+              "description": "WaveNet/Neural2/Studio/Chirp3‑HD と Standard の違い。",
+              "href": "/pricing",
+              "tags": [
+                "ティア",
+                "料金",
+                "プレミアム"
+              ]
+            },
+            {
+              "title": "言語の選択と発音",
+              "description": "言語によって利用できる音声と発音が変わります。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "言語",
+                "発音",
+                "音声"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "トーンとSSML",
+          "description": "話し方と表現をコントロール",
+          "icon": "Code",
+          "articles": [
+            {
+              "title": "トーンプリセット",
+              "description": "用途に合わせてトーンを選び、プレビューで比較します。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "トーン",
+                "スタイル",
+                "プレビュー"
+              ]
+            },
+            {
+              "title": "SSML 参考",
+              "description": "Google Text-to-Speech の SSML ドキュメント。",
+              "href": "https://cloud.google.com/text-to-speech/docs/ssml",
+              "tags": [
+                "SSML",
+                "Google",
+                "参考"
+              ]
+            },
+            {
+              "title": "速度と音量のコツ",
+              "description": "テンポと音量で聞きやすさを改善します。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "速度",
+                "音量",
+                "明瞭さ"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "トラブルシューティング",
+          "description": "よくある問題を素早く解決",
+          "icon": "Zap",
+          "articles": [
+            {
+              "title": "プレミアム必須のエラー",
+              "description": "一部の音声ティアは有料が必要です。",
+              "href": "/pricing",
+              "tags": [
+                "プレミアム",
+                "ティア",
+                "解決"
+              ]
+            },
+            {
+              "title": "想定と違う音に聞こえる",
+              "description": "音声とトーンの選び方のヒント。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "音声",
+                "トーン",
+                "比較"
+              ]
+            },
+            {
+              "title": "ダウンロード/共有できない",
+              "description": "履歴と書き出しの確認方法。",
+              "href": "/podcast-mvp",
+              "tags": [
+                "ダウンロード",
+                "共有",
+                "履歴"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "title": "よくある質問",
+        "subtitle": "よくある疑問にすぐ答えます",
+        "faqs": [
+          {
+            "question": "RTVox は何を使っていますか？",
+            "answer": "RTVox は Google Cloud Text-to-Speech を使ってテキストを自然な音声に変換します。"
+          },
+          {
+            "question": "どの音声ティアがプレミアムですか？",
+            "answer": "WaveNet、Neural2、Studio、Chirp3‑HD はプレミアムです。Standard は無料で利用できます。"
+          },
+          {
+            "question": "多言語に対応していますか？",
+            "answer": "はい。複数言語に対応し、生成前に音声をプレビューできます。"
+          },
+          {
+            "question": "話し方は調整できますか？",
+            "answer": "はい。トーン、速度、音量を調整できます。"
+          },
+          {
+            "question": "どの形式で書き出せますか？",
+            "answer": "RTVox は MP3 を生成し、共有や編集に便利です。"
+          },
+          {
+            "question": "サポートはどこから受けられますか？",
+            "answer": "お問い合わせページから連絡するか、ドキュメントをご確認ください。"
+          }
+        ]
+      },
+      "contact": {
+        "title": "さらにヘルプが必要ですか？",
+        "subtitle": "サポートチームにお問い合わせ",
+        "description": "解決しない場合はサポートに連絡するか、ドキュメントで詳細を確認してください。",
+        "emailButton": "サポートに連絡",
+        "discordButton": "ドキュメントを開く"
+      }
+    },
+    "contact": {
+      "title": "RTVox にお問い合わせ",
+      "subtitle": "Text-to-Speech についてご相談ください",
+      "description": "RTVox の TTS API、音声、料金、提携についてのご相談はメールでご連絡ください。できるだけ早く返信します。",
+      "contactMethodsTitle": "連絡方法",
+      "contactMethodsSubtitle": "内容に合った窓口をお選びください。",
+      "teamTitle": "担当窓口",
+      "teamSubtitle": "お問い合わせ内容に応じて担当へおつなぎします。",
+      "responseTimeTitle": "回答目安",
+      "responseTimeSubtitle": "平日（米国時間）。通常 1〜2 営業日以内に返信します。",
+      "contactMethods": [
+        {
+          "icon": "Zap",
+          "title": "サポート・技術相談",
+          "description": "API 利用、統合サポート、トラブルシューティング。",
+          "action": "サポートにメール",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Support"
+        },
+        {
+          "icon": "Rocket",
+          "title": "営業・料金",
+          "description": "料金、ボリュームディスカウント、エンタープライズ要件。",
+          "action": "営業に連絡",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Sales"
+        },
+        {
+          "icon": "Users",
+          "title": "提携・メディア",
+          "description": "クリエイター、スタジオ、プロダクト提携。",
+          "action": "提携の相談",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Partnership"
+        },
+        {
+          "icon": "Shield",
+          "title": "セキュリティ",
+          "description": "脆弱性またはセキュリティ上の懸念の報告。",
+          "action": "セキュリティ報告",
+          "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+        }
+      ],
+      "team": [
+        {
+          "name": "サポート",
+          "email": "stormrobin50@gmail.com",
+          "description": "統合サポートとプロダクト相談"
+        },
+        {
+          "name": "営業",
+          "email": "stormrobin50@gmail.com",
+          "description": "料金、エンタープライズ、ボリューム要件"
+        },
+        {
+          "name": "提携",
+          "email": "stormrobin50@gmail.com",
+          "description": "提携提案とメディア問い合わせ"
+        }
+      ],
+      "responseTimes": [
+        {
+          "time": "1 営業日以内",
+          "title": "メール",
+          "description": "サポート、営業、提携のご相談。"
+        },
+        {
+          "time": "2 営業日以内",
+          "title": "エンタープライズ",
+          "description": "複雑な要件やカスタム音声のご相談。"
+        },
+        {
+          "time": "72 時間以内",
+          "title": "セキュリティ",
+          "description": "セキュリティ報告の確認と一次対応。"
+        }
+      ]
+    },
+    "status": {
+      "title": "ステータス",
+      "subtitle": "現在のサービス稼働状況",
+      "description": "RTVox プラットフォームおよび Text-to-Speech（TTS）API の稼働状況を確認できます。",
+      "overview": {
+        "title": "システム概要",
+        "subtitle": "RTVox サービスのリアルタイム監視",
+        "allSystemsOperational": "すべてのシステムが正常動作中",
+        "lastUpdated": "最終更新"
+      },
+      "services": {
+        "title": "サービス",
+        "subtitle": "RTVox サービスの現在の状況",
+        "api": {
+          "name": "TTS API",
+          "description": "音声生成とボイスのメタデータ"
+        },
+        "auth": {
+          "name": "コンソール & 認証",
+          "description": "サインインとアカウントアクセス"
+        },
+        "payments": {
+          "name": "請求",
+          "description": "サブスクリプション、請求書、決済処理"
+        },
+        "database": {
+          "name": "ストレージ",
+          "description": "プロジェクトデータと生成音声の保存"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "音声配信と静的アセット"
+        },
+        "monitoring": {
+          "name": "監視",
+          "description": "メトリクス、アラート、障害検知"
+        },
+        "statusOperational": "正常動作",
+        "statusDegraded": "パフォーマンス低下",
+        "statusOutage": "サービス停止",
+        "uptime": "稼働時間",
+        "lastIncident": "最後のインシデント",
+        "none": "なし"
+      },
+      "subscribe": {
+        "title": "ステータス更新を受け取る",
+        "subtitle": "メール通知またはサポートへ連絡",
+        "emailSubscribe": "メールで通知",
+        "rssSubscribe": "サポートに連絡",
+        "description": "障害やメンテナンス情報をメールで通知します。緊急の場合はサポートへご連絡ください。"
+      }
+    },
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "subtitle": "データの取り扱いについて",
+      "description": "RTXox がテキスト読み上げ（TTS）サービスのために情報を収集・利用・保護する方法を説明します。",
+      "lastUpdated": "最終更新：2026年1月11日",
+      "introduction": {
+        "title": "はじめに",
+        "content": "RTXox は AI を利用したテキスト読み上げ（TTS）サービスです。本プライバシーポリシーでは、RTXox の利用時に情報をどのように収集・利用・保護するかを説明します。"
+      },
+      "informationCollection": {
+        "title": "情報の収集と使用",
+        "subtitle": "RTXox を運営し、テキスト読み上げを提供するために、以下の種類のデータを収集します：",
+        "accountInfo": {
+          "title": "アカウント情報",
+          "whatWeCollect": "メールアドレス、氏名（任意）、認証情報、アカウント設定。",
+          "purpose": "アカウント管理、サポート提供、アクセスの安全確保のため。"
+        },
+        "usageDetails": {
+          "title": "使用詳細",
+          "whatWeCollect": "音声合成のために送信したテキスト、選択した音声・設定、文字数、タイムスタンプ、基本的なエラー/診断ログ。",
+          "purpose": "音声生成、利用状況の表示、トラブルシューティング、RTXox の改善のため。"
+        },
+        "deviceInfo": {
+          "title": "デバイス情報",
+          "whatWeCollect": "デバイス種別、OS、ブラウザ、IP アドレスなどの技術情報。",
+          "purpose": "安定性・安全性の確保と、デバイス間の互換性のため。"
+        },
+        "cookies": {
+          "title": "Cookie",
+          "whatWeCollect": "ログイン状態を維持し、設定（例：言語）を保存するための小さなファイル。",
+          "purpose": "基本機能の提供、体験改善、設定のパーソナライズのため。"
+        },
+        "paymentInfo": {
+          "title": "支払いと請求情報",
+          "whatWeCollect": "請求先連絡先と取引メタデータ。決済情報（例：カード番号全桁）は決済事業者が処理し、当社サーバーには保存しません。",
+          "purpose": "決済処理、サブスクリプション/クレジット管理、不正防止のため。"
+        }
+      },
+      "dataStorage": {
+        "title": "データの保存とセキュリティ",
+        "content": "当社は情報の安全性を重視し、通信の暗号化やアクセス制御など、合理的な対策を講じています。音声を生成した場合、ダウンロードや履歴提供のために生成音声と関連メタデータを保存することがあります。保存期間は設定、プラン、法的要件により異なります。送信や保存の方法が 100% 安全であることは保証できません。"
+      },
+      "informationSharing": {
+        "title": "情報の共有と開示",
+        "content": "以下の場合を除き、あなたの個人情報を外部の第三者に販売、取引、またはその他の方法で譲渡することはありません：",
+        "circumstances": [
+          "音声生成のため：第三者の TTS プロバイダー（当社のサービス提供者）にテキストと生成設定を共有する場合があります。",
+          "サービス提供のため：RTXox の運用に必要なインフラ/ストレージ/分析事業者と、適切な保護措置の下で共有する場合があります。",
+          "決済処理のため：請求と不正防止のために決済事業者と共有する場合があります。",
+          "法的義務の遵守または公的機関からの合法的な要求への対応。",
+          "当社またはユーザーの権利、財産、安全を保護するため。"
+        ]
+      },
+      "policyChanges": {
+        "title": "このポリシーの変更",
+        "content": "このプライバシーポリシーを随時更新する場合があります。新しいポリシーをこのページに投稿し、このポリシーの上部の「発効日」を更新することで、変更をお知らせします。変更を認識するために、このプライバシーポリシーを定期的に確認することをお勧めします。このプライバシーポリシーの変更は、このページに投稿された時点で有効になります。"
+      },
+      "contactUs": {
+        "title": "お問い合わせ",
+        "content": "このプライバシーポリシーや私たちのデータ慣行についてご質問や懸念がある場合は、以下までお問い合わせください：",
+        "copyrightOwner": "著作権者：rtxox.com",
+        "email": "メール：support@rtxox.com"
+      },
+      "consent": {
+        "content": "RTXox を利用することで、本プライバシーポリシーに同意したものとみなされます。ご信頼いただきありがとうございます。"
+      }
+    },
+    "terms": {
+      "title": "利用規約",
+      "subtitle": "RTVox 利用規約",
+      "description": "本規約は、RTVox および Text-to-Speech（TTS）サービスの利用条件を定めるものです。",
+      "lastUpdated": "最終更新：2024年1月1日",
+      "introduction": {
+        "title": "はじめにと利用規約の受諾",
+        "content": "**RTVox** へようこそ。本利用規約（「本規約」）は、RTVox のウェブサイト、アプリケーション、および Text-to-Speech（「TTS」）API（総称して「本サービス」）の利用に適用されます。本サービスにアクセスまたは利用することで、本規約に同意したものとみなされます。同意しない場合は、本サービスを利用しないでください。"
+      },
+      "serviceUse": {
+        "title": "サービスの使用",
+        "content": "RTVox は、テキストから音声を生成する機能、プロジェクト管理、および API 経由での TTS 機能を提供します。あなたは適用法令を遵守して本サービスを利用し、送信するコンテンツ（テキストを含む）および生成・配布する音声について責任を負います。"
+      },
+      "userAccounts": {
+        "title": "ユーザーアカウントと登録",
+        "content": "サービスの特定の機能にアクセスするには、アカウントを作成する必要があります。登録プロセス中に正確で完全な情報を提供する必要があります。あなたはアカウント認証情報の機密性を維持し、あなたのアカウントで発生するすべての活動に責任を負う責任があります。アカウントの不正使用またはその他のセキュリティ違反を直ちに通知することに同意します。"
+      },
+      "intellectualProperty": {
+        "title": "コンテンツと知的財産権",
+        "content": "本サービス（ソフトウェア、ウェブサイト、API、ボイスカタログ、ドキュメント等を含む）は、RTVox またはそのライセンサーに帰属し、知的財産法により保護されています。",
+        "points": [
+          "あなたは、送信するテキストに関する権利を保持します。本規約に従う限り、生成した音声出力を利用できます。",
+          "第三者の権利（著作権、商標、プライバシー、パブリシティ権等）を侵害する方法で本サービスを利用してはなりません。ボイスや機能には第三者ライセンサーの追加制限が適用される場合があります。"
+        ]
+      },
+      "prohibitedActivities": {
+        "title": "禁止活動",
+        "content": "RTVox の利用にあたり、以下の禁止行為を行わないことに同意します：",
+        "activities": [
+          "違法・有害・欺罔・悪用目的での利用",
+          "なりすまし、音声詐欺、同意なしのディープフェイク等（他者を誤認させる目的の音声生成）",
+          "第三者の知的財産権、プライバシー権、パブリシティ権の侵害",
+          "レート制限やセキュリティ制御、アクセス制限の回避の試み",
+          "リバースエンジニアリング、スクレイピング、サービスの安定性・性能を損なう行為"
+        ]
+      },
+      "privacyData": {
+        "title": "プライバシーとデータ収集",
+        "content": "RTVox は、本サービスの提供および改善のために以下のデータを収集する場合があります：",
+        "dataTypes": [
+          "アカウント情報：登録時に提供する情報",
+          "利用データ：API 利用状況や機能の利用状況",
+          "コンテンツデータ：本サービス提供に必要なテキスト入力および生成音声",
+          "デバイス・ログデータ：端末情報およびアクセスログ",
+          "請求情報：支払い処理に必要な情報（該当する場合）"
+        ],
+        "privacyPolicy": "データ収集慣行の詳細については、別途プライバシーポリシーをご参照ください。"
+      },
+      "pricingPayments": {
+        "title": "価格と支払い",
+        "points": [
+          "プランと料金（従量課金を含む）は、必要に応じて通知のうえ変更される場合があります",
+          "法令上必要な場合または明示的に定める場合を除き、料金は返金されません",
+          "適用される税金を含め、アカウントに発生するすべての料金の支払いに責任を負います",
+          "支払い不履行により、本サービスへのアクセスが停止または終了される場合があります"
+        ]
+      },
+      "termination": {
+        "title": "終了",
+        "content": "これらの条項に違反する、またはサービスの他のユーザー、私たち、または第三者に有害であると信じる行為について、通知なしに、私たちの単独の裁量でサービスへのアクセスを終了または停止する権利を留保します。"
+      },
+      "warranties": {
+        "title": "保証の免責",
+        "content": "サービスは「現状のまま」および「利用可能な」基礎で提供されます。私たちはサービスの正確性、信頼性、または可用性について保証または表明を行わず、法律で許可される最大限の範囲ですべての保証を免責します。"
+      },
+      "liability": {
+        "title": "責任の制限",
+        "content": "法令で認められる最大限の範囲で、RTVox は本サービスの利用（または利用不能）に起因する間接的、偶発的、特別、結果的、または懲罰的損害について責任を負いません。"
+      },
+      "indemnification": {
+        "title": "補償",
+        "content": "あなたは、本サービスの利用または本規約違反に起因する請求、損害、損失、負債、費用（弁護士費用を含む）から、RTVox およびその関係者を補償し、免責することに同意します。"
+      },
+      "governingLaw": {
+        "title": "準拠法と紛争解決",
+        "content": "本規約は RTVox が運営する法域の法律に準拠し（抵触法の原則を除く）、紛争は適用法令に従って解決されます。"
+      },
+      "changes": {
+        "title": "これらの条項の変更",
+        "content": "これらの条項を随時更新または変更する権利を留保します。変更は私たちのウェブサイトに投稿された時点で直ちに有効になります。変更後のサービスの継続使用は、新しい条項の受諾を示します。"
+      },
+      "contact": {
+        "title": "連絡先情報",
+        "content": "本規約に関するお問い合わせは、stormrobin50@gmail.com までご連絡ください。"
+      },
+      "acknowledgment": {
+        "content": "RTVox を利用することで、あなたは本規約を読み、理解し、同意したことを確認します。"
+      }
+    },
+    "cookies": {
+      "title": "Cookie ポリシー",
+      "subtitle": "RTVox の Cookie 利用について",
+      "description": "RTVox がサービスの信頼性向上と体験改善のために Cookie と類似技術をどのように使用するかをご確認ください。",
+      "lastUpdated": "最終更新：2024年1月1日",
+      "introduction": {
+        "title": "Cookieとは",
+        "content": "Cookieは、ウェブサイトを訪問した際にデバイスに保存される小さなテキストファイルです。ウェブサイトをより効率的に動作させ、ウェブサイト所有者に情報を提供するために広く使用されています。"
+      },
+      "howWeUseCookies": {
+        "title": "Cookieの使用方法",
+        "subtitle": "Cookieを使用してブラウジング体験を向上させ、ウェブサイトトラフィックを分析し、コンテンツと広告をパーソナライズします。",
+        "essential": {
+          "title": "必須Cookie",
+          "description": "これらのCookieはウェブサイトが正常に機能するために必要であり、オフにすることはできません。通常、プライバシー設定、ログイン、フォーム入力などのサービス要求に応じてのみ設定されます。",
+          "examples": [
+            "ログイン状態を維持",
+            "言語設定を記憶",
+            "ウェブサイトのセキュリティを確保"
+          ]
+        },
+        "analytics": {
+          "title": "分析Cookie",
+          "description": "これらのCookieは、匿名で情報を収集・報告することで、訪問者がウェブサイトとどのように相互作用するかを理解するのに役立ちます。",
+          "examples": [
+            "Google Analytics - ウェブサイト使用分析",
+            "ページ訪問統計",
+            "ユーザー行動分析"
+          ]
+        },
+        "functional": {
+          "title": "機能Cookie",
+          "description": "これらのCookieにより、ウェブサイトは拡張機能とパーソナライゼーションを提供できます。これらは当社または第三者によって設定される場合があります。",
+          "examples": [
+            "設定を記憶",
+            "パーソナライズされたコンテンツ推奨",
+            "ソーシャルメディア統合"
+          ]
+        },
+        "marketing": {
+          "title": "マーケティングCookie",
+          "description": "これらのCookieは、ウェブサイト間で訪問者を追跡するために使用されます。目的は、関連性があり魅力的な広告を表示することです。",
+          "examples": [
+            "広告のパーソナライゼーション",
+            "コンバージョン追跡",
+            "リマーケティングキャンペーン"
+          ]
+        }
+      },
+      "cookieTypes": {
+        "title": "使用するCookieの種類",
+        "subtitle": "使用するさまざまな種類のCookieについて詳しく学ぶ",
+        "sessionCookies": {
+          "title": "セッションCookie",
+          "description": "これらは一時的なCookieで、ブラウザを閉じると削除されます。ウェブサイトを閲覧中にセッション状態を維持するために使用されます。"
+        },
+        "persistentCookies": {
+          "title": "永続Cookie",
+          "description": "これらのCookieは、期限切れまたは削除されるまで、より長期間デバイスに残ります。次回の訪問でより良い体験を提供するために設定を記憶します。"
+        },
+        "firstPartyCookies": {
+          "title": "ファーストパーティCookie",
+          "description": "これらのCookieは当社が直接設定し、ウェブサイトの機能とユーザー体験を向上させるために使用されます。"
+        },
+        "thirdPartyCookies": {
+          "title": "サードパーティCookie",
+          "description": "これらのCookieは他のウェブサイトによって設定され、通常は広告と分析の目的で使用されます。"
+        }
+      },
+      "manageCookies": {
+        "title": "Cookie設定の管理",
+        "subtitle": "使用するCookieの種類を制御できます",
+        "description": "ブラウザ設定またはCookie設定センターを通じてCookieを管理できます。特定のCookieを無効にすると、ウェブサイトの機能に影響する場合があることにご注意ください。",
+        "browserSettings": {
+          "title": "ブラウザ設定",
+          "description": "ほとんどのブラウザではCookieを制御できます。ブラウザの設定または環境設定でCookieオプションを見つけることができます。",
+          "instructions": [
+            "Chrome: 設定 > プライバシーとセキュリティ > Cookieと他のサイトデータ",
+            "Firefox: オプション > プライバシーとセキュリティ > Cookieとサイトデータ",
+            "Safari: 環境設定 > プライバシー > Cookieとウェブサイトデータ",
+            "Edge: 設定 > Cookieとサイトのアクセス許可"
+          ]
+        },
+        "optOut": {
+          "title": "オプトアウト",
+          "description": "特定のサードパーティCookie、特に広告目的で使用されるCookieからオプトアウトできます。",
+          "links": [
+            "Google Analytics オプトアウト",
+            "Facebook 広告設定",
+            "その他の広告ネットワーク オプトアウト"
+          ]
+        }
+      },
+      "dataRetention": {
+        "title": "データ保持",
+        "content": "Cookieの種類と目的に応じて、Cookieデータを異なる期間保持します。セッションCookieはブラウザを閉じるとすぐに削除されますが、永続Cookieは目的に応じて数ヶ月から数年保持される場合があります。"
+      },
+      "updates": {
+        "title": "ポリシーの更新",
+        "content": "このCookieポリシーを随時更新する場合があります。変更はこのページに投稿され、適切な場合は他の方法で通知されます。更新を認識するために、このポリシーを定期的に確認することをお勧めします。"
+      },
+      "contact": {
+        "title": "お問い合わせ",
+        "content": "このCookieポリシーについてご質問がある場合や、より詳しい情報が必要な場合は、以下までお問い合わせください：",
+        "email": "stormrobin50@gmail.com"
+      },
+      "consent": {
+        "content": "RTVox の利用を続けることで、このCookieポリシーに従ったCookieの使用に同意したことになります。"
+      }
+    },
+    "login": {
+      "title": "サインイン",
+      "subtitle": "おかえりなさい",
+      "description": "ShipBaseでの旅を続けるためにアカウントにサインインしてください。"
+    },
+    "signup": {
+      "title": "始める",
+      "subtitle": "アカウントを作成",
+      "description": "ShipBaseで素晴らしいアプリケーションを構築している何千もの開発者に参加してください。"
+    },
+    "profile": {
+      "title": "ユーザープロフィール - ShipBase",
+      "subtitle": "ユーザー情報の表示と管理",
+      "description": "アカウント情報の表示と管理",
+      "basicInfo": {
+        "title": "基本情報",
+        "description": "個人アカウント情報",
+        "emailLabel": "メールアドレス",
+        "registrationDate": "登録日",
+        "unknown": "不明"
+      },
+      "accountStatus": {
+        "title": "アカウントステータス",
+        "description": "アカウントのセキュリティステータス",
+        "emailVerification": "メール認証",
+        "accountStatus": "アカウントステータス",
+        "loginMethod": "ログイン方法",
+        "verified": "認証済み",
+        "unverified": "未認証",
+        "normal": "正常",
+        "oauth": "OAuth",
+        "emailLogin": "メールログイン"
+      },
+      "actions": {
+        "editProfile": "プロフィール編集",
+        "changePassword": "パスワード変更"
+      },
+      "noNameSet": "名前未設定"
+    },
+    "membership": {
+      "title": "メンバーシップセンター - ShipBase",
+      "subtitle": "メンバーシップサブスクリプションと特典の管理",
+      "description": "サブスクリプションプランとメンバーシップ特典の管理",
+      "currentPlan": {
+        "title": "現在のプラン",
+        "description": "現在のサブスクリプションステータスと使用状況",
+        "freeVersion": "無料版",
+        "paidVersion": "有料版"
+      },
+      "usage": {
+        "apiCalls": "API呼び出し",
+        "projectCount": "プロジェクト数",
+        "supportLevel": "サポートレベル",
+        "remainingThisMonth": "今月の残り",
+        "maxLimit": "最大制限",
+        "responseTime": "応答時間",
+        "priority": "優先",
+        "standard": "標準"
+      },
+      "upgradePlan": {
+        "title": "プランをアップグレード",
+        "currentPlan": "現在のプラン",
+        "freeUse": "無料使用",
+        "upgradePlan": "プランアップグレード"
+      },
+      "billingHistory": {
+        "title": "請求履歴",
+        "description": "サブスクリプションと支払い記録の表示",
+        "noRecords": "請求記録なし",
+        "upgradeMessage": "有料プランにアップグレード後、詳細な請求情報が表示されます",
+        "table": {
+          "date": "日付",
+          "description": "説明",
+          "amount": "金額",
+          "status": "ステータス",
+          "action": "アクション",
+          "view": "表示"
+        },
+        "status": {
+          "pending": "支払い待ち",
+          "paid": "支払い済み",
+          "failed": "支払い失敗",
+          "cancelled": "キャンセル済み",
+          "refunded": "返金済み"
+        }
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": "無料版",
+          "price": 0,
+          "period": "永久",
+          "description": "個人ユーザーと小規模プロジェクトに最適",
+          "features": [
+            "月1,000回のAPI呼び出し",
+            "最大3プロジェクト",
+            "基本サポート",
+            "標準テンプレートライブラリ"
+          ],
+          "current": false
+        },
+        {
+          "id": "pro",
+          "name": "プロフェッショナル",
+          "price": 29,
+          "period": "月額",
+          "description": "中小チームに最適",
+          "features": [
+            "月50,000回のAPI呼び出し",
+            "無制限プロジェクト",
+            "優先サポート",
+            "高度なテンプレートライブラリ",
+            "高度な分析",
+            "チーム協力"
+          ],
+          "current": false
+        },
+        {
+          "id": "enterprise",
+          "name": "エンタープライズ",
+          "price": 99,
+          "period": "月額",
+          "description": "大企業に最適",
+          "features": [
+            "無制限API呼び出し",
+            "無制限プロジェクト",
+            "24/7専用サポート",
+            "すべてのテンプレートライブラリ",
+            "エンタープライズレベルの分析",
+            "カスタム統合",
+            "SLA保証"
+          ],
+          "current": false
+        }
+      ]
+    },
+    "orders": {
+      "title": "注文センター",
+      "subtitle": "すべての注文を管理",
+      "description": "注文履歴の表示と管理",
+      "ordersList": {
+        "title": "注文リスト",
+        "subtitle": "すべての注文",
+        "noOrders": "注文が見つかりません",
+        "loading": "読み込み中...",
+        "error": "注文の読み込みに失敗しました",
+        "retry": "再試行"
+      },
+      "orderCard": {
+        "orderNumber": "注文番号",
+        "status": "ステータス",
+        "amount": "金額",
+        "product": "製品",
+        "createdAt": "作成日時",
+        "paidAt": "支払い日時",
+        "actions": "アクション",
+        "viewDetails": "詳細を表示",
+        "refreshStatus": "ステータスを更新"
+      },
+      "status": {
+        "pending": "支払い待ち",
+        "paid": "支払い済み",
+        "failed": "支払い失敗",
+        "cancelled": "キャンセル済み",
+        "refunded": "返金済み"
+      },
+      "filters": {
+        "title": "フィルターと検索",
+        "all": "すべて",
+        "pending": "支払い待ち",
+        "paid": "支払い済み",
+        "failed": "支払い失敗",
+        "cancelled": "キャンセル済み",
+        "refunded": "返金済み"
+      },
+      "search": {
+        "placeholder": "注文番号または製品名で検索..."
+      },
+      "refresh": "更新",
+      "pagination": {
+        "previous": "前へ",
+        "next": "次へ",
+        "showing": "表示中",
+        "of": "の",
+        "results": "件の結果"
+      },
+      "orderDetails": {
+        "title": "注文詳細",
+        "subtitle": "注文の詳細情報を表示",
+        "orderInfo": {
+          "orderNumber": "注文番号",
+          "status": "ステータス",
+          "createdAt": "作成日時",
+          "paidAt": "支払い日時",
+          "cancelledAt": "キャンセル日時",
+          "amount": "金額",
+          "currency": "通貨",
+          "paymentProvider": "決済プロバイダー",
+          "customerEmail": "顧客メール"
+        },
+        "productInfo": {
+          "title": "製品情報",
+          "productName": "製品名",
+          "productType": "製品タイプ",
+          "productId": "製品ID"
+        },
+        "paymentInfo": {
+          "title": "決済情報",
+          "provider": "プロバイダー",
+          "requestId": "決済リクエストID",
+          "sessionId": "決済セッションID"
+        },
+        "customerInfo": {
+          "title": "顧客情報",
+          "email": "メールアドレス"
+        },
+        "orderItems": {
+          "title": "注文項目",
+          "productName": "製品名",
+          "description": "説明",
+          "unitPrice": "単価",
+          "quantity": "数量",
+          "totalPrice": "合計金額"
+        },
+        "actions": {
+          "back": "戻る",
+          "refreshStatus": "ステータスを更新"
+        },
+        "status": {
+          "pending": "支払い待ち",
+          "paid": "支払い済み",
+          "failed": "支払い失敗",
+          "cancelled": "キャンセル済み",
+          "refunded": "返金済み"
+        },
+        "loading": "読み込み中...",
+        "error": "注文詳細の読み込みに失敗しました",
+        "retry": "再試行",
+        "notFound": "注文が見つかりません"
+      }
+    },
+    "dashboard": {
+      "title": "ダッシュボード",
+      "subtitle": "概要",
+      "description": "アカウント情報と操作へのクイックアクセス",
+      "welcomeMessage": "おかえりなさい！",
+      "stats": {
+        "title": "統計概要",
+        "subtitle": "アカウントデータ",
+        "cards": [
+          {
+            "title": "総注文数",
+            "value": "0",
+            "change": "先月から0%",
+            "trend": "neutral"
+          },
+          {
+            "title": "総収益",
+            "value": "¥0",
+            "change": "先月から0%",
+            "trend": "neutral"
+          },
+          {
+            "title": "保留中の注文",
+            "value": "0",
+            "change": "詳細を見る",
+            "trend": "neutral"
+          },
+          {
+            "title": "アカウントステータス",
+            "value": "アクティブ",
+            "change": "正常動作",
+            "trend": "up"
+          }
+        ]
+      },
+      "recentActivity": {
+        "title": "最近のアクティビティ",
+        "subtitle": "アカウントのアクティビティ",
+        "noActivity": "アクティビティ記録なし",
+        "activities": [
+          {
+            "action": "アカウント作成済み",
+            "time": "たった今",
+            "icon": "UserPlus"
+          }
+        ]
+      },
+      "quickActions": {
+        "title": "クイックアクション",
+        "subtitle": "よく使う機能",
+        "actions": [
+          {
+            "title": "注文を作成",
+            "description": "新しい注文を今すぐ作成",
+            "icon": "ShoppingCart",
+            "href": "/pricing"
+          },
+          {
+            "title": "注文を表示",
+            "description": "注文を管理",
+            "icon": "Package",
+            "href": "/orders"
+          },
+          {
+            "title": "アカウント設定",
+            "description": "プロフィールを編集",
+            "icon": "Settings",
+            "href": "/profile"
+          },
+          {
+            "title": "メンバーシップを表示",
+            "description": "プランをアップグレード",
+            "icon": "Crown",
+            "href": "/membership"
+          }
+        ]
+      }
+    },
+    "blogs": {
+      "title": "ブログ",
+      "subtitle": "最新の記事を探索",
+      "description": "技術ブログと最新の更新情報をお読みください",
+      "filters": {
+        "all": "すべて",
+        "growthHacking": "グロースハッキング",
+        "marketing": "マーケティング",
+        "nextjsTechniques": "Next.js テクニック"
+      },
+      "endOfPosts": "すべての投稿の最後に到達しました",
+      "readMore": "続きを読む",
+      "postedOn": "投稿日"
+    },
+    "adminBlogs": {
+      "title": "ブログ管理",
+      "subtitle": "ブログ投稿を管理（管理者のみ）",
+      "description": "ブログ投稿の作成、編集、管理",
+      "list": {
+        "title": "ブログリスト",
+        "subtitle": "すべてのブログ投稿",
+        "noBlogs": "ブログ投稿が見つかりません",
+        "createNew": "新しい投稿を作成"
+      },
+      "table": {
+        "title": "タイトル",
+        "author": "作成者",
+        "status": "ステータス",
+        "visibility": "可視性",
+        "featured": "おすすめ",
+        "createdAt": "作成日時",
+        "actions": "操作",
+        "edit": "編集",
+        "delete": "削除"
+      },
+      "edit": {
+        "title": "ブログを編集",
+        "subtitle": "ブログ投稿を編集（管理者のみ）",
+        "form": {
+          "language": "ブログ言語",
+          "title": "タイトル",
+          "slug": "スラッグ",
+          "description": "説明",
+          "tags": "タグ",
+          "status": "ステータス",
+          "visibility": "可視性",
+          "featured": "おすすめ",
+          "featuredDescription": "この記事をおすすめにする",
+          "generateSlug": "スラッグを生成",
+          "slugHelper": "英語のタイトルから自動的にスラッグを生成します。他の言語の場合は、手動で入力してください。",
+          "titleHelper": "推奨長さは60文字",
+          "descriptionHelper": "推奨長さは160文字"
+        },
+        "actions": {
+          "cancel": "キャンセル",
+          "update": "ブログを更新",
+          "create": "ブログを作成"
+        },
+        "status": {
+          "draft": "下書き",
+          "published": "公開済み"
+        },
+        "visibility": {
+          "public": "公開",
+          "private": "非公開",
+          "subscribers": "購読者"
+        }
+      }
+    }
+  }
+}
