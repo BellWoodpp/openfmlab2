@@ -866,7 +866,11 @@
     "integrations": {
       "title": "Integrações",
       "subtitle": "Conecte suas ferramentas favoritas",
+<<<<<<< HEAD
       "description": "Integre o RTVox ao seu fluxo de trabalho e serviços de terceiros sem esforço.",
+=======
+      "description": "Integre o ShipBase ao seu fluxo de trabalho e serviços de terceiros sem esforço.",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       "categories": [
         {
           "name": "Autenticação & Segurança",
@@ -1171,19 +1175,31 @@
             "step": "3",
             "title": "Instalar o Pacote de Integração",
             "description": "Instale o pacote correspondente e dependências",
+<<<<<<< HEAD
             "code": "# Instalar pacote de integração\npnpm add @rtvox/integrations-stripe"
+=======
+            "code": "# Instalar pacote de integração\npnpm add @shipbase/integrations-stripe"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
           },
           {
             "step": "4",
             "title": "Inicializar a Integração",
             "description": "Inicialize o serviço de integração na sua aplicação",
+<<<<<<< HEAD
             "code": "# Inicializar integração\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\nconst stripe = new StripeIntegration()"
+=======
+            "code": "# Inicializar integração\nimport { StripeIntegration } from '@shipbase/integrations-stripe'\nconst stripe = new StripeIntegration()"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
           }
         ]
       },
       "cta": {
         "title": "Pronto para integrar?",
+<<<<<<< HEAD
         "subtitle": "Aproveite agora os poderosos recursos de integração do RTVox",
+=======
+        "subtitle": "Aproveite agora os poderosos recursos de integração do ShipBase",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         "primaryButton": "Ver Documentação",
         "secondaryButton": "Contatar Suporte"
       }
@@ -1470,6 +1486,7 @@
       }
     },
     "contact": {
+<<<<<<< HEAD
       "title": "Fale com a RTVox",
       "subtitle": "Converse com nosso time sobre Text-to-Speech",
       "description": "Dúvidas sobre a API de TTS da RTVox, vozes, preços ou parcerias? Envie um e-mail e responderemos o mais rápido possível.",
@@ -1507,10 +1524,50 @@
           "description": "Reporte uma vulnerabilidade ou preocupação de segurança.",
           "action": "Reportar segurança",
           "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+=======
+      "title": "Fale Conosco",
+      "subtitle": "Estamos aqui para ajudar",
+      "description": "Entre em contato com nossa equipe para suporte, parcerias ou dúvidas gerais.",
+      "contactMethodsTitle": "Fale Conosco",
+      "contactMethodsSubtitle": "Adoraríamos ouvir você. Escolha o canal que preferir",
+      "teamTitle": "Contato Direto com o Time",
+      "teamSubtitle": "Fale com a equipe apropriada conforme sua necessidade",
+      "responseTimeTitle": "Tempos de Resposta",
+      "responseTimeSubtitle": "Prometemos responder rapidamente às suas solicitações",
+      "contactMethods": [
+        {
+          "icon": "Users",
+          "title": "Comunidade no Discord",
+          "description": "Junte-se ao nosso Discord para conectar-se com outros developers",
+          "action": "Entrar no Discord",
+          "href": "#"
+        },
+        {
+          "icon": "Zap",
+          "title": "Suporte por E-mail",
+          "description": "Envie um e-mail para [support@shipbase.com](mailto:support@shipbase.com)",
+          "action": "Enviar E-mail",
+          "href": "mailto:support@shipbase.com"
+        },
+        {
+          "icon": "Shield",
+          "title": "Issues no GitHub",
+          "description": "Reporte problemas ou sugestões no GitHub",
+          "action": "Ver Issues",
+          "href": "#"
+        },
+        {
+          "icon": "Rocket",
+          "title": "Parceria Enterprise",
+          "description": "Suporte em nível enterprise e desenvolvimento sob medida",
+          "action": "Falar com Vendas",
+          "href": "mailto:sales@shipbase.com"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ],
       "team": [
         {
+<<<<<<< HEAD
           "name": "Suporte",
           "email": "stormrobin50@gmail.com",
           "description": "Ajuda de integração e dúvidas do produto"
@@ -1524,10 +1581,26 @@
           "name": "Parcerias",
           "email": "stormrobin50@gmail.com",
           "description": "Propostas de parceria e imprensa"
+=======
+          "name": "Suporte Técnico",
+          "email": "[support@shipbase.com](mailto:support@shipbase.com)",
+          "description": "Problemas técnicos e solução de falhas"
+        },
+        {
+          "name": "Time de Vendas",
+          "email": "[sales@shipbase.com](mailto:sales@shipbase.com)",
+          "description": "Parcerias de negócios e serviços customizados"
+        },
+        {
+          "name": "Feedback de Produto",
+          "email": "[feedback@shipbase.com](mailto:feedback@shipbase.com)",
+          "description": "Sugestões e solicitações de recursos"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ],
       "responseTimes": [
         {
+<<<<<<< HEAD
           "time": "Em 1 dia útil",
           "title": "E-mail",
           "description": "Suporte, vendas e parcerias."
@@ -1541,20 +1614,45 @@
           "time": "Em 72 horas",
           "title": "Segurança",
           "description": "Confirmação e triagem de relatórios de segurança."
+=======
+          "time": "< 1 hora",
+          "title": "Suporte no Discord",
+          "description": "Suporte da comunidade com resposta rápida"
+        },
+        {
+          "time": "< 24 horas",
+          "title": "Suporte por E-mail",
+          "description": "Equipe profissional com respostas detalhadas"
+        },
+        {
+          "time": "< 48 horas",
+          "title": "Suporte Enterprise",
+          "description": "Soluções personalizadas e suporte dedicado"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ]
     },
     "status": {
+<<<<<<< HEAD
       "title": "Status",
       "subtitle": "Saúde atual do serviço",
       "description": "Status em tempo real da plataforma RTVox e das APIs de Text-to-Speech.",
       "overview": {
         "title": "Visão geral do sistema",
         "subtitle": "Monitoramento em tempo real dos serviços da RTVox",
+=======
+      "title": "Status do Serviço",
+      "subtitle": "Status do sistema em tempo real",
+      "description": "Monitore o status atual de todos os serviços e infraestrutura do ShipBase.",
+      "overview": {
+        "title": "Visão Geral do Status",
+        "subtitle": "Monitoramento em tempo real de todos os serviços do ShipBase",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         "allSystemsOperational": "Todos os sistemas operando",
         "lastUpdated": "Última atualização"
       },
       "services": {
+<<<<<<< HEAD
         "title": "Serviços",
         "subtitle": "Status atual dos serviços da RTVox",
         "api": {
@@ -1580,6 +1678,33 @@
         "monitoring": {
           "name": "Monitoramento",
           "description": "Métricas, alertas e detecção de incidentes"
+=======
+        "title": "Status dos Serviços",
+        "subtitle": "Status atual de todos os serviços do ShipBase",
+        "api": {
+          "name": "Serviços de API",
+          "description": "Endpoints e serviços centrais de API"
+        },
+        "auth": {
+          "name": "Autenticação",
+          "description": "Autenticação e autorização de usuários"
+        },
+        "payments": {
+          "name": "Processamento de Pagamentos",
+          "description": "Serviços de pagamento com Stripe"
+        },
+        "database": {
+          "name": "Banco de Dados",
+          "description": "Serviços de banco de dados Supabase"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "Rede de entrega de conteúdo"
+        },
+        "monitoring": {
+          "name": "Sistema de Monitoramento",
+          "description": "Monitoramento e alertas do sistema"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         },
         "statusOperational": "Operacional",
         "statusDegraded": "Desempenho Degradado",
@@ -1589,15 +1714,24 @@
         "none": "Nenhum"
       },
       "subscribe": {
+<<<<<<< HEAD
         "title": "Receba atualizações de status",
         "subtitle": "Notificações por e-mail ou contato com suporte",
         "emailSubscribe": "Atualizações por e-mail",
         "rssSubscribe": "Falar com o suporte",
         "description": "Assine por e-mail para receber avisos de incidentes, ou contate o suporte em casos urgentes."
+=======
+        "title": "Assine as Atualizações de Status",
+        "subtitle": "Receba notificações por e-mail ou RSS sobre mudanças de status",
+        "emailSubscribe": "Assinar por E-mail",
+        "rssSubscribe": "Assinar RSS",
+        "description": "Fique por dentro de mudanças de status e manutenções programadas"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "privacy": {
       "title": "Política de Privacidade",
+<<<<<<< HEAD
       "subtitle": "Como tratamos seus dados",
       "description": "Saiba como a RTXox coleta, usa e protege informações para nosso serviço de texto para fala.",
       "lastUpdated": "Última atualização: 11 de janeiro de 2026",
@@ -1632,21 +1766,67 @@
           "title": "Informações de Pagamento e Faturamento",
           "whatWeCollect": "Dados de contato de faturamento e metadados de transações. Detalhes de pagamento (como números completos de cartão) são processados por nossos provedores de pagamento e não são armazenados em nossos servidores.",
           "purpose": "Para processar pagamentos, gerenciar assinaturas/créditos e ajudar a prevenir fraudes."
+=======
+      "subtitle": "Sua privacidade importa",
+      "description": "Saiba como coletamos, usamos e protegemos suas informações pessoais.",
+      "lastUpdated": "Última atualização: 1º de janeiro de 2024",
+      "introduction": {
+        "title": "Introdução",
+        "content": "Bem-vindo ao ShipBase, o **NextJS Boilerplate** feito para ajudar você a construir startups de IA com rapidez e eficiência. No ShipBase, sua privacidade é extremamente importante para nós, e esta política descreve como coletamos, usamos e protegemos suas informações pessoais ao utilizar nossos serviços."
+      },
+      "informationCollection": {
+        "title": "Coleta e Uso de Informações",
+        "subtitle": "Coletamos os seguintes tipos de dados para oferecer uma melhor experiência ao usar o ShipBase:",
+        "accountInfo": {
+          "title": "Informações da Conta",
+          "whatWeCollect": "O que coletamos: Inclui seu nome, endereço de e-mail e quaisquer outras informações que você fornecer ao criar uma conta.",
+          "purpose": "Finalidade: Gerenciar sua conta e fornecer suporte ao cliente."
+        },
+        "usageDetails": {
+          "title": "Detalhes de Uso",
+          "whatWeCollect": "O que coletamos: Informações sobre como você usa o ShipBase, incluindo suas interações, recursos acessados e frequência de uso.",
+          "purpose": "Finalidade: Analisar o engajamento e melhorar nossos serviços."
+        },
+        "deviceInfo": {
+          "title": "Informações do Dispositivo",
+          "whatWeCollect": "O que coletamos: Dados sobre os dispositivos usados para acessar o ShipBase, como tipo de dispositivo, sistema operacional e navegador.",
+          "purpose": "Finalidade: Otimizar nossos serviços para diferentes dispositivos e garantir compatibilidade."
+        },
+        "cookies": {
+          "title": "Cookies",
+          "whatWeCollect": "O que coletamos: Pequenos arquivos de dados colocados em seu dispositivo que nos ajudam a registrar preferências e melhorar a experiência.",
+          "purpose": "Finalidade: Aprimorar funcionalidades e personalizar sua experiência."
+        },
+        "paymentInfo": {
+          "title": "Informações de Pagamento e Faturamento",
+          "whatWeCollect": "O que coletamos: Informações sobre seus métodos de pagamento, como número do cartão, endereço de cobrança e outros dados necessários para processar transações.",
+          "purpose": "Finalidade: Facilitar a cobrança e o processamento de pagamentos."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       },
       "dataStorage": {
         "title": "Armazenamento e Segurança de Dados",
+<<<<<<< HEAD
         "content": "Levamos a segurança das informações a sério e aplicamos medidas razoáveis (como criptografia em trânsito e controles de acesso). Se você gerar áudio, podemos armazenar o áudio gerado e metadados relacionados para permitir downloads e histórico de geração. A retenção depende das suas configurações, do seu plano e de obrigações legais. Nenhum método de transmissão ou armazenamento é 100% seguro."
+=======
+        "content": "Levamos a segurança das suas informações a sério. Os dados coletados são armazenados com segurança em nossos servidores e aplicamos diversas medidas, como criptografia e controles de acesso, para protegê-los contra acesso não autorizado, alteração, divulgação ou destruição. No entanto, nenhum método de transmissão pela Internet ou armazenamento eletrônico é 100% seguro, e não podemos garantir segurança absoluta."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "informationSharing": {
         "title": "Compartilhamento e Divulgação de Informações",
         "content": "Não vendemos, trocamos ou transferimos suas informações pessoais a terceiros, exceto nas seguintes circunstâncias:",
         "circumstances": [
+<<<<<<< HEAD
           "Para gerar voz: podemos compartilhar seu texto e configurações de geração com provedores terceiros de TTS como prestadores de serviço.",
           "Para fornecer o serviço: com provedores de infraestrutura, armazenamento e analytics que nos ajudam a operar a RTXox sob salvaguardas apropriadas.",
           "Para processar pagamentos: com processadores de pagamento para cobrança e prevenção de fraudes.",
           "Para cumprir obrigações legais ou responder a solicitações de autoridades públicas.",
           "Para proteger nossos direitos, propriedade ou segurança, ou de nossos usuários ou terceiros."
+=======
+          "Para cumprir obrigações legais ou responder a solicitações de autoridades públicas.",
+          "Para proteger nossos direitos, propriedade ou segurança, ou de nossos usuários ou terceiros.",
+          "Para fornecer serviços por meio de parceiros confiáveis que nos auxiliam a operar o site ou conduzir negócios, sob acordos de confidencialidade."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "policyChanges": {
@@ -1656,15 +1836,24 @@
       "contactUs": {
         "title": "Fale Conosco",
         "content": "Se tiver dúvidas ou preocupações sobre esta política ou nossas práticas de dados, entre em contato:",
+<<<<<<< HEAD
         "copyrightOwner": "Detentor dos Direitos Autorais: rtxox.com",
         "email": "E-mail: support@rtxox.com"
       },
       "consent": {
         "content": "Ao usar a RTXox, você concorda com esta Política de Privacidade e seus termos. Obrigado por confiar suas informações a nós."
+=======
+        "copyrightOwner": "Detentor dos Direitos Autorais: shipbase.ai",
+        "email": "E-mail: [support@shipbase.ai](mailto:support@shipbase.ai)"
+      },
+      "consent": {
+        "content": "Ao usar o ShipBase, você concorda com nossa política de privacidade e seus termos. Obrigado por confiar suas informações a nós!"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "terms": {
       "title": "Termos de Serviço",
+<<<<<<< HEAD
       "subtitle": "Termos de uso da RTVox",
       "description": "Estes Termos regem seu acesso e uso da RTVox e dos nossos serviços de Text-to-Speech (TTS).",
       "lastUpdated": "Última atualização: 1º de janeiro de 2024",
@@ -1675,6 +1864,18 @@
       "serviceUse": {
         "title": "Uso do Serviço",
         "content": "A RTVox fornece ferramentas para gerar voz a partir de texto, gerenciar projetos e acessar recursos de TTS via API. Você concorda em usar o Serviço em conformidade com as leis aplicáveis e é responsável pelo conteúdo enviado e pelo áudio gerado ou distribuído."
+=======
+      "subtitle": "Nossos termos e condições",
+      "description": "Leia nossos termos de serviço e entenda seus direitos e responsabilidades.",
+      "lastUpdated": "Última atualização: 1º de janeiro de 2024",
+      "introduction": {
+        "title": "Introdução e Aceitação dos Termos",
+        "content": "Bem-vindo ao **ShipBase**, um boilerplate NextJS desenvolvido para criar startups de IA com rapidez e eficiência. Ao acessar ou usar nosso serviço, você concorda em se vincular a estes Termos de Serviço. Se não concordar com algum termo, não utilize o serviço."
+      },
+      "serviceUse": {
+        "title": "Uso do Serviço",
+        "content": "O ShipBase fornece uma plataforma abrangente para construir e lançar startups de IA usando nossos templates e infraestrutura. Você concorda em usar o serviço conforme as leis e regulamentos aplicáveis."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "userAccounts": {
         "title": "Contas de Usuário e Registro",
@@ -1682,14 +1883,22 @@
       },
       "intellectualProperty": {
         "title": "Conteúdo e Direitos de Propriedade Intelectual",
+<<<<<<< HEAD
         "content": "O Serviço (incluindo software, site, APIs, catálogo de vozes e documentação) é de propriedade da RTVox ou de seus licenciadores e é protegido por leis de propriedade intelectual.",
         "points": [
           "Você mantém quaisquer direitos que possua sobre o texto que enviar. Sujeito a estes Termos, você pode usar o áudio que gerar.",
           "Você não deve usar o Serviço de forma a infringir direitos de terceiros (incluindo direitos autorais, marcas, privacidade ou direito de imagem). Algumas vozes ou recursos podem ter restrições adicionais."
+=======
+        "content": "Todo o conteúdo fornecido pelo ShipBase — incluindo templates, código, configuração de infraestrutura e documentação — é protegido por direitos autorais. O detentor dos direitos do ShipBase é **shipbase.ai**.",
+        "points": [
+          "Você reconhece que não possui a tecnologia subjacente ou a propriedade intelectual que compõe o serviço ShipBase e concorda em respeitar os direitos do shipbase.ai e de terceiros.",
+          "Embora você mantenha a propriedade de suas implementações e modificações, a plataforma e os templates centrais do ShipBase permanecem propriedade do shipbase.ai."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "prohibitedActivities": {
         "title": "Atividades Proibidas",
+<<<<<<< HEAD
         "content": "Você concorda em não realizar as seguintes atividades ao usar a RTVox:",
         "activities": [
           "Usar o Serviço para fins ilegais, nocivos, enganosos ou abusivos",
@@ -1697,10 +1906,20 @@
           "Violar direitos de propriedade intelectual, privacidade ou imagem de terceiros",
           "Tentar burlar limites de uso, controles de segurança ou restrições de acesso",
           "Engenharia reversa, scraping ou interferir na estabilidade ou desempenho do Serviço"
+=======
+        "content": "Você concorda em não realizar as seguintes atividades ao usar o ShipBase:",
+        "activities": [
+          "Acesso ou distribuição não autorizada de nosso código e templates proprietários",
+          "Revenda ou redistribuição de templates do ShipBase sem autorização",
+          "Interferir ou prejudicar a segurança ou o desempenho do serviço",
+          "Usar o serviço para finalidade ilegal ou não autorizada",
+          "Tentar burlar recursos de segurança do serviço"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "privacyData": {
         "title": "Privacidade e Coleta de Dados",
+<<<<<<< HEAD
         "content": "A RTVox pode coletar os seguintes tipos de dados para operar e melhorar o Serviço:",
         "dataTypes": [
           "Informações da conta: dados fornecidos ao criar uma conta",
@@ -1708,16 +1927,32 @@
           "Dados de conteúdo: texto enviado e áudio gerado (conforme necessário para o Serviço)",
           "Dados de dispositivo e logs: informações do dispositivo e registros de acesso",
           "Dados de cobrança: informações necessárias para processar pagamentos (se aplicável)"
+=======
+        "content": "O ShipBase coleta os seguintes tipos de dados:",
+        "dataTypes": [
+          "Informações da Conta: Dados fornecidos ao criar uma conta",
+          "Detalhes de Uso: Dados relacionados à sua atividade",
+          "Informações do Dispositivo: Dados sobre o dispositivo usado para acesso",
+          "Cookies: Dados que aprimoram sua experiência",
+          "Informações de Pagamento e Faturamento: Dados necessários ao processamento de pagamentos"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ],
         "privacyPolicy": "Para mais detalhes, consulte nossa Política de Privacidade."
       },
       "pricingPayments": {
         "title": "Preços e Pagamentos",
         "points": [
+<<<<<<< HEAD
           "Planos e preços (incluindo cobrança por uso) podem mudar com aviso quando necessário",
           "As taxas não são reembolsáveis, salvo exigência legal ou indicação expressa",
           "Você é responsável por todas as cobranças da sua conta, incluindo impostos aplicáveis",
           "A falta de pagamento pode resultar em suspensão ou encerramento do acesso ao Serviço"
+=======
+          "Todas as compras são finais e não reembolsáveis, salvo exigência legal",
+          "Preços podem mudar mediante aviso aos usuários",
+          "Você concorda em pagar todos os encargos do plano escolhido",
+          "Os termos de pagamento seguem o método e o plano selecionados"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "termination": {
@@ -1730,6 +1965,7 @@
       },
       "liability": {
         "title": "Limitação de Responsabilidade",
+<<<<<<< HEAD
         "content": "Na máxima extensão permitida por lei, a RTVox não será responsável por danos indiretos, incidentais, especiais, consequentes ou punitivos decorrentes do uso ou impossibilidade de uso do Serviço."
       },
       "indemnification": {
@@ -1739,6 +1975,17 @@
       "governingLaw": {
         "title": "Lei Aplicável e Resolução de Disputas",
         "content": "Estes Termos são regidos pelas leis da jurisdição em que a RTVox opera, sem considerar conflitos de leis. Qualquer disputa será resolvida conforme a legislação aplicável."
+=======
+        "content": "Na máxima extensão permitida por lei, o shipbase.ai não será responsável por danos diretos, indiretos, incidentais, especiais, consequentes ou punitivos decorrentes do uso ou impossibilidade de uso do serviço."
+      },
+      "indemnification": {
+        "title": "Indenização",
+        "content": "Você concorda em indenizar e isentar o shipbase.ai, suas afiliadas e respectivos diretores, colaboradores e agentes de quaisquer reivindicações, danos, perdas, responsabilidades e despesas (incluindo honorários advocatícios) decorrentes do uso do serviço ou violação destes Termos."
+      },
+      "governingLaw": {
+        "title": "Lei Aplicável e Resolução de Disputas",
+        "content": "Estes Termos são regidos pelas leis da jurisdição em que o shipbase.ai opera, sem considerar conflitos de leis. Qualquer disputa será resolvida por arbitragem vinculante conforme a legislação aplicável."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "changes": {
         "title": "Alterações nestes Termos",
@@ -1746,16 +1993,28 @@
       },
       "contact": {
         "title": "Informações de Contato",
+<<<<<<< HEAD
         "content": "Se você tiver dúvidas sobre estes Termos, entre em contato em stormrobin50@gmail.com."
       },
       "acknowledgment": {
         "content": "Ao usar a RTVox, você reconhece que leu, entendeu e concorda com estes Termos de Serviço."
+=======
+        "content": "Se você tiver dúvidas sobre estes Termos, entre em contato em [support@shipbase.ai](mailto:support@shipbase.ai)."
+      },
+      "acknowledgment": {
+        "content": "Ao usar o ShipBase, você reconhece que leu, entendeu e concorda com estes Termos de Serviço. Obrigado por escolher o ShipBase!"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "cookies": {
       "title": "Política de Cookies",
+<<<<<<< HEAD
       "subtitle": "Como a RTVox usa cookies",
       "description": "Entenda como a RTVox usa cookies e tecnologias semelhantes para manter o serviço confiável e melhorar sua experiência.",
+=======
+      "subtitle": "Como usamos cookies",
+      "description": "Entenda como usamos cookies e tecnologias semelhantes em nossa plataforma.",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       "lastUpdated": "Última atualização: 1º de janeiro de 2024",
       "introduction": {
         "title": "O que são Cookies",
@@ -1856,10 +2115,17 @@
       "contact": {
         "title": "Contato",
         "content": "Se tiver dúvidas sobre esta Política de Cookies ou precisar de mais informações, fale conosco:",
+<<<<<<< HEAD
         "email": "stormrobin50@gmail.com"
       },
       "consent": {
         "content": "Ao continuar usando a RTVox, você concorda com o uso de cookies conforme esta Política."
+=======
+        "email": "E-mail: [support@shipbase.ai](mailto:support@shipbase.ai)"
+      },
+      "consent": {
+        "content": "Ao continuar usando nosso site, você concorda com o uso de cookies conforme esta Política."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "login": {

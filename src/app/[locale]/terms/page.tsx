@@ -32,15 +32,28 @@ export async function generateMetadata({ params }: LocaleTermsPageProps) {
   
   if (!normalizedLocale) {
     return {
+<<<<<<< HEAD
       title: "Terms - RTVox",
       description: "Terms for using RTVox",
     };
+=======
+      title: "Terms of Service - ShipBase",
+      description: "Our terms and conditions",
+    };;
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   }
 
   const dictionary = getDictionary(normalizedLocale);
   
   return {
+<<<<<<< HEAD
     title: `${dictionary.pages.terms.title} - RTVox`,
     description: dictionary.pages.terms.subtitle,
   };
 }
+=======
+    title: `${dictionary.pages.terms.title} - ShipBase`,
+    description: dictionary.pages.terms.subtitle,
+  };;
+}
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6

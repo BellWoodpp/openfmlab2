@@ -866,7 +866,11 @@
     "integrations": {
       "title": "Integrasi",
       "subtitle": "Terhubung dengan alat favorit Anda",
+<<<<<<< HEAD
       "description": "Integrasikan RTVox dengan alur kerja dan layanan pihak ketiga yang sudah Anda gunakan.",
+=======
+      "description": "Integrasikan ShipBase dengan alur kerja dan layanan pihak ketiga yang sudah Anda gunakan.",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       "categories": [
         {
           "name": "Autentikasi & Keamanan",
@@ -1171,19 +1175,31 @@
             "step": "3",
             "title": "Instal Paket Integrasi",
             "description": "Instal paket integrasi dan dependensinya",
+<<<<<<< HEAD
             "code": "# Instal paket integrasi\npnpm add @rtvox/integrations-stripe"
+=======
+            "code": "# Instal paket integrasi\npnpm add @shipbase/integrations-stripe"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
           },
           {
             "step": "4",
             "title": "Inisialisasi Integrasi",
             "description": "Inisialisasi layanan integrasi di aplikasi Anda",
+<<<<<<< HEAD
             "code": "# Inisialisasi integrasi\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\nconst stripe = new StripeIntegration()"
+=======
+            "code": "# Inisialisasi integrasi\nimport { StripeIntegration } from '@shipbase/integrations-stripe'\nconst stripe = new StripeIntegration()"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
           }
         ]
       },
       "cta": {
         "title": "Siap Memulai Integrasi?",
+<<<<<<< HEAD
         "subtitle": "Langsung gunakan fitur integrasi kuat dari RTVox",
+=======
+        "subtitle": "Langsung gunakan fitur integrasi kuat dari ShipBase",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         "primaryButton": "Lihat Dokumentasi",
         "secondaryButton": "Hubungi Dukungan"
       }
@@ -1470,6 +1486,7 @@
       }
     },
     "contact": {
+<<<<<<< HEAD
       "title": "Hubungi RTVox",
       "subtitle": "Bicara dengan tim kami tentang Text-to-Speech",
       "description": "Punya pertanyaan tentang API TTS RTVox, suara, harga, atau kemitraan? Kirim email dan kami akan membalas secepat mungkin.",
@@ -1507,10 +1524,50 @@
           "description": "Laporkan kerentanan atau masalah keamanan.",
           "action": "Laporkan keamanan",
           "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+=======
+      "title": "Hubungi Kami",
+      "subtitle": "Kami siap membantu",
+      "description": "Hubungi tim kami untuk dukungan, kemitraan, atau pertanyaan umum.",
+      "contactMethodsTitle": "Hubungi Kami",
+      "contactMethodsSubtitle": "Kami senang mendengar dari Anda. Pilih metode kontak yang paling nyaman",
+      "teamTitle": "Kontak Langsung Tim",
+      "teamSubtitle": "Hubungi tim yang tepat sesuai kebutuhan Anda",
+      "responseTimeTitle": "Waktu Respon",
+      "responseTimeSubtitle": "Kami berjanji merespons permintaan Anda dengan cepat",
+      "contactMethods": [
+        {
+          "icon": "Users",
+          "title": "Komunitas Discord",
+          "description": "Bergabunglah dengan komunitas Discord kami untuk terhubung dengan developer lain",
+          "action": "Gabung Discord",
+          "href": "#"
+        },
+        {
+          "icon": "Zap",
+          "title": "Dukungan Email",
+          "description": "Kirim email ke [support@shipbase.com](mailto:support@shipbase.com)",
+          "action": "Kirim Email",
+          "href": "mailto:support@shipbase.com"
+        },
+        {
+          "icon": "Shield",
+          "title": "GitHub Issues",
+          "description": "Laporkan masalah atau saran di GitHub",
+          "action": "Lihat Issues",
+          "href": "#"
+        },
+        {
+          "icon": "Rocket",
+          "title": "Kemitraan Enterprise",
+          "description": "Dukungan tingkat enterprise dan layanan pengembangan kustom",
+          "action": "Hubungi Sales",
+          "href": "mailto:sales@shipbase.com"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ],
       "team": [
         {
+<<<<<<< HEAD
           "name": "Dukungan",
           "email": "stormrobin50@gmail.com",
           "description": "Bantuan integrasi dan pertanyaan produk"
@@ -1524,10 +1581,26 @@
           "name": "Kemitraan",
           "email": "stormrobin50@gmail.com",
           "description": "Proposal kemitraan dan pertanyaan media"
+=======
+          "name": "Dukungan Teknis",
+          "email": "[support@shipbase.com](mailto:support@shipbase.com)",
+          "description": "Masalah teknis dan pemecahan masalah"
+        },
+        {
+          "name": "Tim Penjualan",
+          "email": "[sales@shipbase.com](mailto:sales@shipbase.com)",
+          "description": "Kemitraan bisnis dan layanan kustom"
+        },
+        {
+          "name": "Umpan Balik Produk",
+          "email": "[feedback@shipbase.com](mailto:feedback@shipbase.com)",
+          "description": "Saran produk dan permintaan fitur"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ],
       "responseTimes": [
         {
+<<<<<<< HEAD
           "time": "Dalam 1 hari kerja",
           "title": "Email",
           "description": "Dukungan, penjualan, dan kemitraan."
@@ -1541,20 +1614,45 @@
           "time": "Dalam 72 jam",
           "title": "Keamanan",
           "description": "Konfirmasi dan triase laporan keamanan."
+=======
+          "time": "< 1 jam",
+          "title": "Dukungan Discord",
+          "description": "Dukungan komunitas dengan respon cepat"
+        },
+        {
+          "time": "< 24 jam",
+          "title": "Dukungan Email",
+          "description": "Tim profesional dengan respon detail"
+        },
+        {
+          "time": "< 48 jam",
+          "title": "Dukungan Enterprise",
+          "description": "Solusi kustom dan dukungan dedikasi"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ]
     },
     "status": {
+<<<<<<< HEAD
       "title": "Status",
       "subtitle": "Kesehatan layanan saat ini",
       "description": "Status real-time platform RTVox dan API Text-to-Speech.",
       "overview": {
         "title": "Ringkasan sistem",
         "subtitle": "Pemantauan real-time layanan RTVox",
+=======
+      "title": "Status Layanan",
+      "subtitle": "Status sistem real-time",
+      "description": "Pantau status terkini semua layanan dan infrastruktur ShipBase.",
+      "overview": {
+        "title": "Ringkasan Status Layanan",
+        "subtitle": "Pemantauan real-time semua layanan ShipBase",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         "allSystemsOperational": "Semua Sistem Beroperasi Normal",
         "lastUpdated": "Terakhir diperbarui"
       },
       "services": {
+<<<<<<< HEAD
         "title": "Layanan",
         "subtitle": "Status saat ini layanan RTVox",
         "api": {
@@ -1580,6 +1678,33 @@
         "monitoring": {
           "name": "Monitoring",
           "description": "Metrik, peringatan, dan deteksi insiden"
+=======
+        "title": "Status Layanan",
+        "subtitle": "Status saat ini semua layanan ShipBase",
+        "api": {
+          "name": "Layanan API",
+          "description": "Endpoint dan layanan API inti"
+        },
+        "auth": {
+          "name": "Autentikasi",
+          "description": "Autentikasi dan otorisasi pengguna"
+        },
+        "payments": {
+          "name": "Pemrosesan Pembayaran",
+          "description": "Layanan pembayaran Stripe"
+        },
+        "database": {
+          "name": "Basis Data",
+          "description": "Layanan basis data Supabase"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "Jaringan pengantaran konten"
+        },
+        "monitoring": {
+          "name": "Sistem Monitoring",
+          "description": "Pemantauan sistem dan peringatan"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         },
         "statusOperational": "Operasional",
         "statusDegraded": "Kinerja Menurun",
@@ -1589,15 +1714,24 @@
         "none": "Tidak ada"
       },
       "subscribe": {
+<<<<<<< HEAD
         "title": "Dapatkan pembaruan status",
         "subtitle": "Notifikasi via email atau hubungi dukungan",
         "emailSubscribe": "Pembaruan via email",
         "rssSubscribe": "Hubungi dukungan",
         "description": "Berlangganan via email untuk notifikasi insiden, atau hubungi dukungan untuk kasus mendesak."
+=======
+        "title": "Berlangganan Pembaruan Status",
+        "subtitle": "Dapatkan notifikasi perubahan status layanan via email atau RSS",
+        "emailSubscribe": "Langganan Email",
+        "rssSubscribe": "Langganan RSS",
+        "description": "Tetap terinformasi tentang perubahan status layanan dan jadwal pemeliharaan"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "privacy": {
       "title": "Kebijakan Privasi",
+<<<<<<< HEAD
       "subtitle": "Cara kami menangani data Anda",
       "description": "Pelajari bagaimana RTXox mengumpulkan, menggunakan, dan melindungi informasi untuk layanan text-to-speech kami.",
       "lastUpdated": "Terakhir diperbarui: 11 Januari 2026",
@@ -1632,21 +1766,67 @@
           "title": "Informasi Pembayaran dan Penagihan",
           "whatWeCollect": "Kontak penagihan dan metadata transaksi. Detail pembayaran (mis. nomor kartu lengkap) diproses oleh penyedia pembayaran kami dan tidak disimpan di server kami.",
           "purpose": "Untuk memproses pembayaran, mengelola langganan/kredit, dan membantu mencegah penipuan."
+=======
+      "subtitle": "Privasi Anda penting",
+      "description": "Pelajari cara kami mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda.",
+      "lastUpdated": "Terakhir diperbarui: 1 Januari 2024",
+      "introduction": {
+        "title": "Pendahuluan",
+        "content": "Selamat datang di ShipBase, **NextJS Boilerplate** yang dirancang untuk membantu Anda membangun startup AI SaaS dengan cepat dan efisien. Di ShipBase, privasi Anda sangat penting bagi kami, dan kebijakan privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat menggunakan layanan kami."
+      },
+      "informationCollection": {
+        "title": "Pengumpulan dan Penggunaan Informasi",
+        "subtitle": "Kami mengumpulkan jenis data berikut untuk memberikan pengalaman lebih baik saat menggunakan ShipBase:",
+        "accountInfo": {
+          "title": "Informasi Akun",
+          "whatWeCollect": "Yang Kami Kumpulkan: Nama, alamat email, dan informasi lain yang Anda berikan saat membuat akun.",
+          "purpose": "Tujuan: Mengelola akun Anda dan menyediakan dukungan pelanggan."
+        },
+        "usageDetails": {
+          "title": "Detail Penggunaan",
+          "whatWeCollect": "Yang Kami Kumpulkan: Informasi tentang cara Anda menggunakan ShipBase, termasuk interaksi, fitur yang diakses, dan frekuensi penggunaan.",
+          "purpose": "Tujuan: Menganalisis keterlibatan pengguna dan meningkatkan layanan kami."
+        },
+        "deviceInfo": {
+          "title": "Informasi Perangkat",
+          "whatWeCollect": "Yang Kami Kumpulkan: Data mengenai perangkat yang Anda gunakan untuk mengakses ShipBase, seperti tipe perangkat, sistem operasi, dan jenis peramban.",
+          "purpose": "Tujuan: Mengoptimalkan layanan kami untuk berbagai perangkat dan memastikan kompatibilitas."
+        },
+        "cookies": {
+          "title": "Cookie",
+          "whatWeCollect": "Yang Kami Kumpulkan: File data kecil yang ditempatkan pada perangkat Anda untuk membantu kami melacak preferensi pengguna dan meningkatkan pengalaman.",
+          "purpose": "Tujuan: Meningkatkan fungsionalitas layanan dan mempersonalisasi pengalaman Anda."
+        },
+        "paymentInfo": {
+          "title": "Informasi Pembayaran dan Penagihan",
+          "whatWeCollect": "Yang Kami Kumpulkan: Informasi terkait metode pembayaran Anda, seperti nomor kartu kredit, alamat penagihan, dan detail yang diperlukan untuk pemrosesan transaksi.",
+          "purpose": "Tujuan: Memfasilitasi penagihan dan pemrosesan pembayaran untuk layanan kami."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       },
       "dataStorage": {
         "title": "Penyimpanan dan Keamanan Data",
+<<<<<<< HEAD
         "content": "Kami serius menjaga keamanan informasi dan menerapkan langkah-langkah yang wajar seperti enkripsi saat transmisi dan kontrol akses. Jika Anda menghasilkan audio, kami dapat menyimpan audio yang dihasilkan dan metadata terkait untuk menyediakan unduhan dan riwayat. Masa retensi bergantung pada pengaturan, paket, dan kewajiban hukum. Tidak ada metode transmisi atau penyimpanan yang 100% aman."
+=======
+        "content": "Kami menjaga keamanan informasi pribadi Anda dengan serius. Data yang kami kumpulkan disimpan dengan aman di server kami, dan kami menerapkan berbagai langkah keamanan termasuk enkripsi dan kontrol akses untuk melindungi dari akses, perubahan, pengungkapan, atau perusakan yang tidak sah. Namun, harap diketahui bahwa tidak ada metode transmisi melalui Internet atau penyimpanan elektronik yang 100% aman, dan kami tidak dapat menjamin keamanannya secara absolut."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "informationSharing": {
         "title": "Berbagi dan Pengungkapan Informasi",
         "content": "Kami tidak menjual, memperdagangkan, atau mentransfer informasi pribadi Anda kepada pihak luar, kecuali dalam keadaan berikut:",
         "circumstances": [
+<<<<<<< HEAD
           "Untuk menghasilkan suara: kami dapat membagikan teks dan pengaturan sintesis Anda kepada penyedia TTS pihak ketiga sebagai penyedia layanan.",
           "Untuk menyediakan layanan: dengan penyedia infrastruktur, penyimpanan, dan analitik yang membantu kami mengoperasikan RTXox dengan perlindungan yang sesuai.",
           "Untuk memproses pembayaran: dengan pemroses pembayaran untuk penagihan dan pencegahan penipuan.",
           "Untuk mematuhi kewajiban hukum atau menanggapi permintaan sah dari otoritas publik.",
           "Untuk melindungi hak, properti, atau keselamatan kami, pengguna kami, atau pihak lain."
+=======
+          "Untuk mematuhi kewajiban hukum atau menanggapi permintaan sah dari otoritas publik.",
+          "Untuk melindungi hak, properti, atau keselamatan kami, pengguna kami, atau pihak lain.",
+          "Untuk menyediakan layanan melalui mitra pihak ketiga tepercaya yang membantu kami mengoperasikan situs web atau menjalankan bisnis, tunduk pada perjanjian kerahasiaan."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "policyChanges": {
@@ -1656,15 +1836,24 @@
       "contactUs": {
         "title": "Hubungi Kami",
         "content": "Jika Anda memiliki pertanyaan atau kekhawatiran tentang kebijakan privasi ini atau praktik data kami, hubungi kami di:",
+<<<<<<< HEAD
         "copyrightOwner": "Pemilik Hak Cipta: rtxox.com",
         "email": "Email: support@rtxox.com"
       },
       "consent": {
         "content": "Dengan menggunakan RTXox, Anda menyetujui Kebijakan Privasi ini dan ketentuannya. Terima kasih telah mempercayakan informasi Anda kepada kami."
+=======
+        "copyrightOwner": "Pemilik Hak Cipta: shipbase.ai",
+        "email": "Email: [support@shipbase.ai](mailto:support@shipbase.ai)"
+      },
+      "consent": {
+        "content": "Dengan menggunakan ShipBase, Anda menyetujui kebijakan privasi kami dan menyetujui ketentuannya. Terima kasih telah mempercayakan informasi Anda kepada kami!"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "terms": {
       "title": "Ketentuan Layanan",
+<<<<<<< HEAD
       "subtitle": "Ketentuan penggunaan RTVox",
       "description": "Ketentuan ini mengatur akses dan penggunaan Anda terhadap RTVox dan layanan Text-to-Speech (TTS) kami.",
       "lastUpdated": "Terakhir diperbarui: 1 Januari 2024",
@@ -1675,6 +1864,18 @@
       "serviceUse": {
         "title": "Penggunaan Layanan",
         "content": "RTVox menyediakan alat untuk menghasilkan suara dari teks, mengelola proyek, dan mengakses fitur TTS melalui API. Anda setuju menggunakan Layanan sesuai hukum yang berlaku dan bertanggung jawab atas konten yang Anda kirim serta audio yang Anda hasilkan atau distribusikan."
+=======
+      "subtitle": "Syarat dan ketentuan kami",
+      "description": "Baca ketentuan layanan kami dan pahami hak serta tanggung jawab Anda.",
+      "lastUpdated": "Terakhir diperbarui: 1 Januari 2024",
+      "introduction": {
+        "title": "Pendahuluan dan Penerimaan Ketentuan",
+        "content": "Selamat datang di **ShipBase**, boilerplate NextJS yang dirancang untuk membangun startup AI SaaS dengan cepat dan efisien. Dengan mengakses atau menggunakan layanan kami, Anda setuju untuk terikat oleh Ketentuan Layanan ini. Jika Anda tidak setuju dengan ketentuan apa pun, mohon jangan gunakan layanan kami."
+      },
+      "serviceUse": {
+        "title": "Penggunaan Layanan",
+        "content": "ShipBase menyediakan platform komprehensif bagi pengguna untuk membangun dan meluncurkan startup AI SaaS menggunakan template dan infrastruktur kami. Anda setuju menggunakan layanan sesuai hukum dan regulasi yang berlaku di tingkat lokal, negara bagian, nasional, dan internasional."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "userAccounts": {
         "title": "Akun Pengguna dan Pendaftaran",
@@ -1682,14 +1883,22 @@
       },
       "intellectualProperty": {
         "title": "Konten dan Hak Kekayaan Intelektual",
+<<<<<<< HEAD
         "content": "Layanan (termasuk perangkat lunak, situs web, API, katalog suara, dan dokumentasi) dimiliki oleh RTVox atau pemberi lisensinya dan dilindungi oleh hukum kekayaan intelektual.",
         "points": [
           "Anda mempertahankan hak atas teks yang Anda kirim. Dengan tunduk pada Ketentuan ini, Anda dapat menggunakan audio keluaran yang Anda hasilkan.",
           "Anda tidak boleh menggunakan Layanan dengan cara yang melanggar hak pihak lain (termasuk hak cipta, merek dagang, privasi, atau hak publisitas). Beberapa suara atau fitur dapat memiliki pembatasan tambahan."
+=======
+        "content": "Seluruh konten yang disediakan melalui ShipBase—termasuk namun tidak terbatas pada template, kode, penyiapan infrastruktur, dan dokumentasi—dilindungi oleh hukum hak cipta. Pemilik hak cipta ShipBase adalah **shipbase.ai**.",
+        "points": [
+          "Anda mengakui tidak memiliki teknologi dasar atau kekayaan intelektual yang membentuk layanan ShipBase, dan setuju menghormati hak kekayaan intelektual shipbase.ai dan pihak ketiga mana pun.",
+          "Meski Anda tetap memiliki kepemilikan atas implementasi dan modifikasi kustom Anda, platform inti dan template ShipBase tetap menjadi milik shipbase.ai."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "prohibitedActivities": {
         "title": "Aktivitas Terlarang",
+<<<<<<< HEAD
         "content": "Anda setuju untuk tidak melakukan aktivitas terlarang berikut saat menggunakan RTVox:",
         "activities": [
           "Menggunakan Layanan untuk tujuan ilegal, berbahaya, menipu, atau menyalahgunakan",
@@ -1697,10 +1906,20 @@
           "Melanggar hak kekayaan intelektual, privasi, atau hak publisitas pihak ketiga",
           "Mencoba melewati batas penggunaan, kontrol keamanan, atau pembatasan akses",
           "Reverse engineering, scraping, atau mengganggu stabilitas/kinerja Layanan"
+=======
+        "content": "Anda setuju untuk tidak melakukan aktivitas terlarang berikut saat menggunakan ShipBase:",
+        "activities": [
+          "Akses tidak sah atau distribusi kode dan template proprietary kami",
+          "Menjual kembali atau mendistribusikan template ShipBase tanpa izin",
+          "Mengganggu atau merusak keamanan atau kinerja layanan",
+          "Menggunakan layanan untuk tujuan ilegal atau tidak sah",
+          "Mencoba melewati fitur keamanan layanan"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "privacyData": {
         "title": "Privasi dan Pengumpulan Data",
+<<<<<<< HEAD
         "content": "RTVox dapat mengumpulkan jenis data berikut untuk menjalankan dan meningkatkan Layanan:",
         "dataTypes": [
           "Informasi akun: informasi yang Anda berikan saat membuat akun",
@@ -1708,16 +1927,32 @@
           "Data konten: teks yang dikirim dan audio yang dihasilkan (seperlunya untuk Layanan)",
           "Data perangkat dan log: informasi perangkat dan log akses",
           "Data penagihan: informasi yang diperlukan untuk memproses pembayaran (jika berlaku)"
+=======
+        "content": "ShipBase mengumpulkan jenis data berikut:",
+        "dataTypes": [
+          "Informasi Akun: Informasi yang Anda berikan saat membuat akun",
+          "Detail Penggunaan: Data terkait aktivitas Anda di layanan kami",
+          "Informasi Perangkat: Informasi tentang perangkat yang Anda gunakan untuk mengakses layanan",
+          "Cookie: Data yang membantu kami meningkatkan pengalaman Anda",
+          "Informasi Pembayaran dan Penagihan: Data yang diperlukan untuk memproses pembayaran"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ],
         "privacyPolicy": "Untuk detail lebih lanjut, silakan lihat Kebijakan Privasi kami."
       },
       "pricingPayments": {
         "title": "Harga dan Pembayaran",
         "points": [
+<<<<<<< HEAD
           "Paket dan harga (termasuk penagihan berbasis penggunaan) dapat berubah dengan pemberitahuan jika diperlukan",
           "Biaya tidak dapat dikembalikan kecuali diwajibkan oleh hukum atau dinyatakan lain",
           "Anda bertanggung jawab atas semua biaya pada akun Anda, termasuk pajak yang berlaku",
           "Kegagalan membayar dapat menyebabkan penangguhan atau penghentian akses ke Layanan"
+=======
+          "Semua pembelian bersifat final dan tidak dapat dikembalikan kecuali diwajibkan oleh hukum",
+          "Harga dapat berubah dengan pemberitahuan kepada pengguna",
+          "Anda setuju membayar semua biaya sesuai paket yang dipilih",
+          "Syarat pembayaran mengikuti metode dan paket yang Anda pilih"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "termination": {
@@ -1730,6 +1965,7 @@
       },
       "liability": {
         "title": "Batasan Tanggung Jawab",
+<<<<<<< HEAD
         "content": "Sejauh diizinkan oleh hukum, RTVox tidak bertanggung jawab atas kerusakan tidak langsung, insidental, khusus, konsekuensial, atau hukuman yang timbul dari penggunaan atau ketidakmampuan menggunakan Layanan."
       },
       "indemnification": {
@@ -1739,6 +1975,17 @@
       "governingLaw": {
         "title": "Hukum yang Berlaku dan Penyelesaian Sengketa",
         "content": "Ketentuan ini diatur dan ditafsirkan sesuai hukum yurisdiksi tempat RTVox beroperasi, tanpa memperhatikan pertentangan aturan hukum. Sengketa akan diselesaikan sesuai hukum yang berlaku."
+=======
+        "content": "Sejauh diizinkan oleh hukum, shipbase.ai tidak bertanggung jawab atas kerusakan langsung, tidak langsung, insidental, khusus, konsekuensial, atau hukuman yang timbul dari penggunaan atau ketidakmampuan menggunakan layanan."
+      },
+      "indemnification": {
+        "title": "Ganti Rugi",
+        "content": "Anda setuju untuk mengganti rugi dan membebaskan shipbase.ai, afiliasinya, serta pejabat, direktur, karyawan, dan agennya dari klaim, kerusakan, kerugian, tanggung jawab, dan biaya (termasuk biaya pengacara) yang timbul dari penggunaan layanan atau pelanggaran Ketentuan ini."
+      },
+      "governingLaw": {
+        "title": "Hukum yang Berlaku dan Penyelesaian Sengketa",
+        "content": "Ketentuan ini diatur dan ditafsirkan sesuai hukum yurisdiksi tempat shipbase.ai beroperasi, tanpa memperhatikan pertentangan aturan hukum. Sengketa yang timbul dari Ketentuan ini atau layanan akan diselesaikan melalui arbitrase yang mengikat sesuai hukum yang berlaku."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "changes": {
         "title": "Perubahan Ketentuan Ini",
@@ -1746,16 +1993,28 @@
       },
       "contact": {
         "title": "Informasi Kontak",
+<<<<<<< HEAD
         "content": "Jika Anda memiliki pertanyaan tentang Ketentuan ini, hubungi kami di stormrobin50@gmail.com."
       },
       "acknowledgment": {
         "content": "Dengan menggunakan RTVox, Anda mengakui telah membaca, memahami, dan setuju untuk terikat oleh Ketentuan Layanan ini."
+=======
+        "content": "Jika Anda memiliki pertanyaan tentang Ketentuan ini, hubungi kami di [support@shipbase.ai](mailto:support@shipbase.ai)."
+      },
+      "acknowledgment": {
+        "content": "Dengan menggunakan ShipBase, Anda mengakui telah membaca, memahami, dan setuju untuk terikat oleh Ketentuan Layanan ini. Terima kasih telah memilih ShipBase!"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "cookies": {
       "title": "Kebijakan Cookie",
+<<<<<<< HEAD
       "subtitle": "Cara RTVox menggunakan cookie",
       "description": "Pelajari bagaimana RTVox menggunakan cookie dan teknologi serupa untuk menjaga layanan tetap andal dan meningkatkan pengalaman Anda.",
+=======
+      "subtitle": "Cara kami menggunakan cookie",
+      "description": "Pahami bagaimana kami menggunakan cookie dan teknologi serupa di platform kami.",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       "lastUpdated": "Terakhir diperbarui: 1 Januari 2024",
       "introduction": {
         "title": "Apa itu Cookie",
@@ -1856,10 +2115,17 @@
       "contact": {
         "title": "Hubungi Kami",
         "content": "Jika Anda memiliki pertanyaan tentang Kebijakan Cookie ini atau membutuhkan informasi lebih lanjut, hubungi kami di:",
+<<<<<<< HEAD
         "email": "stormrobin50@gmail.com"
       },
       "consent": {
         "content": "Dengan terus menggunakan RTVox, Anda menyetujui penggunaan cookie sesuai Kebijakan Cookie ini."
+=======
+        "email": "Email: [support@shipbase.ai](mailto:support@shipbase.ai)"
+      },
+      "consent": {
+        "content": "Dengan terus menggunakan situs kami, Anda menyetujui penggunaan cookie sesuai Kebijakan Cookie ini."
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "login": {

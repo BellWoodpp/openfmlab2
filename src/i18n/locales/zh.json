@@ -796,7 +796,11 @@
     "integrations": {
       "title": "集成",
       "subtitle": "与您喜爱的工具连接",
+<<<<<<< HEAD
       "description": "将RTVox与您现有的工作流程和第三方服务无缝集成。",
+=======
+      "description": "将ShipBase与您现有的工作流程和第三方服务无缝集成。",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       "categories": [
         {
           "name": "身份验证与安全",
@@ -1101,19 +1105,31 @@
             "step": "3",
             "title": "安装集成包",
             "description": "安装对应的集成包和依赖",
+<<<<<<< HEAD
             "code": "# 安装集成包\\npnpm add @rtvox/integrations-stripe"
+=======
+            "code": "# 安装集成包\\npnpm add @shipbase/integrations-stripe"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
           },
           {
             "step": "4",
             "title": "初始化集成",
             "description": "在您的应用中初始化集成服务",
+<<<<<<< HEAD
             "code": "# 初始化集成\\nimport { StripeIntegration } from '@rtvox/integrations-stripe'\\nconst stripe = new StripeIntegration()"
+=======
+            "code": "# 初始化集成\\nimport { StripeIntegration } from '@shipbase/integrations-stripe'\\nconst stripe = new StripeIntegration()"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
           }
         ]
       },
       "cta": {
         "title": "准备开始集成？",
+<<<<<<< HEAD
         "subtitle": "立即开始使用RTVox的强大集成功能",
+=======
+        "subtitle": "立即开始使用ShipBase的强大集成功能",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         "primaryButton": "查看文档",
         "secondaryButton": "联系支持"
       }
@@ -1380,6 +1396,7 @@
       }
     },
     "contact": {
+<<<<<<< HEAD
       "title": "联系 RTVox",
       "subtitle": "关于文本转语音与我们沟通",
       "description": "有关 RTVox TTS API、音色、价格或合作？欢迎邮件联系我们，我们会尽快回复。",
@@ -1417,10 +1434,50 @@
           "description": "漏洞或安全问题报告。",
           "action": "报告安全问题",
           "href": "mailto:stormrobin50@gmail.com?subject=RTVox%20Security"
+=======
+      "title": "联系我们",
+      "subtitle": "我们随时为您提供帮助",
+      "description": "联系我们的团队获取支持、合作或一般咨询。",
+      "contactMethodsTitle": "联系我们",
+      "contactMethodsSubtitle": "我们很乐意听到您的声音。选择最适合您的联系方式",
+      "teamTitle": "直接联系团队",
+      "teamSubtitle": "根据您的需求联系相应的团队",
+      "responseTimeTitle": "响应时间",
+      "responseTimeSubtitle": "我们承诺快速响应您的请求",
+      "contactMethods": [
+        {
+          "icon": "Users",
+          "title": "Discord 社区",
+          "description": "加入我们的 Discord 社区，与其他开发者交流",
+          "action": "加入 Discord",
+          "href": "#"
+        },
+        {
+          "icon": "Zap",
+          "title": "邮件支持",
+          "description": "发送邮件到 support@shipbase.com",
+          "action": "发送邮件",
+          "href": "mailto:support@shipbase.com"
+        },
+        {
+          "icon": "Shield",
+          "title": "GitHub Issues",
+          "description": "在 GitHub 上报告问题或提出建议",
+          "action": "查看 Issues",
+          "href": "#"
+        },
+        {
+          "icon": "Rocket",
+          "title": "企业合作",
+          "description": "企业级支持和定制开发服务",
+          "action": "联系销售",
+          "href": "mailto:sales@shipbase.com"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ],
       "team": [
         {
+<<<<<<< HEAD
           "name": "支持",
           "email": "stormrobin50@gmail.com",
           "description": "接入集成与产品问题"
@@ -1434,10 +1491,26 @@
           "name": "合作",
           "email": "stormrobin50@gmail.com",
           "description": "合作提案与媒体咨询"
+=======
+          "name": "技术支持",
+          "email": "support@shipbase.com",
+          "description": "技术问题和故障排除"
+        },
+        {
+          "name": "销售团队",
+          "email": "sales@shipbase.com",
+          "description": "商业合作和定制服务"
+        },
+        {
+          "name": "产品反馈",
+          "email": "feedback@shipbase.com",
+          "description": "产品建议和功能请求"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ],
       "responseTimes": [
         {
+<<<<<<< HEAD
           "time": "1 个工作日内",
           "title": "邮件",
           "description": "支持、销售与合作咨询。"
@@ -1451,20 +1524,45 @@
           "time": "72 小时内",
           "title": "安全反馈",
           "description": "安全问题的确认与分流处理。"
+=======
+          "time": "< 1 小时",
+          "title": "Discord 支持",
+          "description": "社区支持，快速响应"
+        },
+        {
+          "time": "< 24 小时",
+          "title": "邮件支持",
+          "description": "专业团队，详细回复"
+        },
+        {
+          "time": "< 48 小时",
+          "title": "企业支持",
+          "description": "定制解决方案"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       ]
     },
     "status": {
+<<<<<<< HEAD
       "title": "状态",
       "subtitle": "当前服务健康状况",
       "description": "查看 RTVox 平台与文本转语音（TTS）API 的实时状态。",
       "overview": {
         "title": "系统概览",
         "subtitle": "实时监控 RTVox 服务",
+=======
+      "title": "服务状态",
+      "subtitle": "实时系统状态",
+      "description": "监控所有ShipBase服务和基础设施的当前状态。",
+      "overview": {
+        "title": "服务状态概览",
+        "subtitle": "实时监控所有ShipBase服务",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         "allSystemsOperational": "所有系统正常运行",
         "lastUpdated": "最后更新"
       },
       "services": {
+<<<<<<< HEAD
         "title": "服务",
         "subtitle": "RTVox 服务的当前状态",
         "api": {
@@ -1490,6 +1588,33 @@
         "monitoring": {
           "name": "监控",
           "description": "指标、告警与事件检测"
+=======
+        "title": "服务状态",
+        "subtitle": "所有ShipBase服务的当前状态",
+        "api": {
+          "name": "API服务",
+          "description": "核心API端点和服务"
+        },
+        "auth": {
+          "name": "身份验证",
+          "description": "用户身份验证和授权"
+        },
+        "payments": {
+          "name": "支付处理",
+          "description": "Stripe支付处理服务"
+        },
+        "database": {
+          "name": "数据库",
+          "description": "Supabase数据库服务"
+        },
+        "cdn": {
+          "name": "CDN",
+          "description": "内容分发网络"
+        },
+        "monitoring": {
+          "name": "监控系统",
+          "description": "系统监控和告警"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         },
         "statusOperational": "正常运行",
         "statusDegraded": "性能降级",
@@ -1499,15 +1624,24 @@
         "none": "无"
       },
       "subscribe": {
+<<<<<<< HEAD
         "title": "获取状态更新",
         "subtitle": "通过邮件接收通知或联系支持",
         "emailSubscribe": "邮件订阅",
         "rssSubscribe": "联系支持",
         "description": "通过邮件接收事件通知；如遇紧急问题，请直接联系支持。"
+=======
+        "title": "订阅状态更新",
+        "subtitle": "通过邮件或RSS获取服务状态变更通知",
+        "emailSubscribe": "邮件订阅",
+        "rssSubscribe": "RSS订阅",
+        "description": "及时了解服务状态变更和维护窗口"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "privacy": {
       "title": "隐私政策",
+<<<<<<< HEAD
       "subtitle": "我们如何处理你的数据",
       "description": "了解 RTXox 如何为文本转语音服务收集、使用和保护信息。",
       "lastUpdated": "最后更新：2026年1月11日",
@@ -1542,21 +1676,67 @@
           "title": "支付和账单信息",
           "whatWeCollect": "账单联系方式与交易元数据。支付信息（如完整的银行卡号）由我们的支付服务商处理，我们不会在服务器上保存完整的卡信息。",
           "purpose": "用于处理支付、管理订阅/积分，并帮助防止欺诈。"
+=======
+      "subtitle": "您的隐私很重要",
+      "description": "了解我们如何收集、使用和保护您的个人信息。",
+      "lastUpdated": "最后更新：2024年1月1日",
+      "introduction": {
+        "title": "介绍",
+        "content": "欢迎使用 ShipBase，这是一个专为帮助您快速高效构建 AI SaaS 初创公司而设计的 **NextJS 模板**。在 ShipBase，您的隐私对我们至关重要，本隐私政策概述了您在使用我们的服务时，我们如何收集、使用和保护您的个人信息。"
+      },
+      "informationCollection": {
+        "title": "信息收集和使用",
+        "subtitle": "我们收集以下类型的数据，以便在使用 ShipBase 时为您提供更好的体验：",
+        "accountInfo": {
+          "title": "账户信息",
+          "whatWeCollect": "我们收集的内容：这包括您的姓名、邮箱地址以及您在创建账户时提供的任何其他信息。",
+          "purpose": "目的：管理您的账户并提供客户支持。"
+        },
+        "usageDetails": {
+          "title": "使用详情",
+          "whatWeCollect": "我们收集的内容：关于您如何使用 ShipBase 的信息，包括您的交互、访问的功能和使用频率。",
+          "purpose": "目的：分析用户参与度并改进我们的服务。"
+        },
+        "deviceInfo": {
+          "title": "设备信息",
+          "whatWeCollect": "我们收集的内容：关于您用于访问 ShipBase 的设备的数据，如设备类型、操作系统和浏览器类型。",
+          "purpose": "目的：为不同设备优化我们的服务并确保兼容性。"
+        },
+        "cookies": {
+          "title": "Cookie",
+          "whatWeCollect": "我们收集的内容：放置在您设备上的小型数据文件，帮助我们跟踪用户偏好并改善用户体验。",
+          "purpose": "目的：增强我们服务的功能并个性化您的体验。"
+        },
+        "paymentInfo": {
+          "title": "支付和账单信息",
+          "whatWeCollect": "我们收集的内容：关于您支付方式的信息，如信用卡号、账单地址以及交易处理所需的任何详细信息。",
+          "purpose": "目的：为我们的服务提供账单和支付处理便利。"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         }
       },
       "dataStorage": {
         "title": "数据存储和安全",
+<<<<<<< HEAD
         "content": "我们认真对待信息安全，并采取合理的管理、技术与物理措施（例如传输加密与访问控制）。如果你生成音频，我们可能会存储生成的音频及相关元数据，以便你下载或查看生成历史。保留时长取决于你的设置、套餐以及法律要求。任何传输或存储方式都无法做到 100% 安全，我们无法保证绝对安全。"
+=======
+        "content": "我们认真对待您个人信息的安全。我们收集的数据安全地存储在我们的服务器上，我们实施各种安全措施，包括加密和访问控制，以保护您的个人信息免受未经授权的访问、更改、披露或销毁。但是，请注意，没有通过互联网传输或电子存储的方法是100%安全的，我们无法保证其绝对安全。"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "informationSharing": {
         "title": "信息共享和披露",
         "content": "我们不会向外部方出售、交易或以其他方式转让您的个人信息，除非在以下情况下：",
         "circumstances": [
+<<<<<<< HEAD
           "用于生成语音：我们可能会将你提交的文本和生成设置提供给第三方 TTS 服务商（作为我们的服务提供方）。",
           "用于提供服务：与帮助我们运行 RTXox 的基础设施、存储与分析服务商共享，并采取适当的保护措施。",
           "用于支付处理：与支付服务商共享以完成结算并进行风控。",
           "遵守法律义务或响应公共当局的合法请求。",
           "保护我们或用户的权利、财产或安全。"
+=======
+          "遵守法律义务或响应公共当局的合法请求。",
+          "保护我们的权利、财产或安全，或保护我们的用户或他人的权利、财产或安全。",
+          "通过协助我们运营网站或开展业务的受信任第三方合作伙伴提供服务，但需遵守保密协议。"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "policyChanges": {
@@ -1566,15 +1746,24 @@
       "contactUs": {
         "title": "联系我们",
         "content": "如果您对此隐私政策或我们的数据实践有任何疑问或担忧，请通过以下方式联系我们：",
+<<<<<<< HEAD
         "copyrightOwner": "版权所有者：rtxox.com",
         "email": "邮箱：support@rtxox.com"
       },
       "consent": {
         "content": "使用 RTXox 即表示你同意本隐私政策并接受其条款。感谢你信任我们处理你的信息。"
+=======
+        "copyrightOwner": "版权所有者：shipbase.ai",
+        "email": "邮箱：support@shipbase.ai"
+      },
+      "consent": {
+        "content": "通过使用 ShipBase，您同意我们的隐私政策并同意其条款。感谢您信任我们处理您的信息！"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "terms": {
       "title": "服务条款",
+<<<<<<< HEAD
       "subtitle": "RTVox 使用条款",
       "description": "本条款适用于您对 RTVox 及其文本转语音（TTS）服务的访问与使用。",
       "lastUpdated": "最后更新：2024年1月1日",
@@ -1585,6 +1774,18 @@
       "serviceUse": {
         "title": "服务使用",
         "content": "RTVox 提供将文本生成语音、项目管理与 API 调用等能力。您同意遵守所有适用法律法规使用服务，并对您提交的内容（包括文本）以及生成、分发的音频内容承担责任。"
+=======
+      "subtitle": "我们的条款和条件",
+      "description": "阅读我们的服务条款，了解您的权利和责任。",
+      "lastUpdated": "最后更新：2024年1月1日",
+      "introduction": {
+        "title": "条款介绍和接受",
+        "content": "欢迎使用 **ShipBase**，这是一个专为帮助您快速高效构建 AI SaaS 初创公司而设计的 NextJS 模板。通过访问或使用我们的服务，您同意受本服务条款的约束。如果您不同意这些条款中的任何内容，请不要使用我们的服务。"
+      },
+      "serviceUse": {
+        "title": "服务使用",
+        "content": "ShipBase 为用户提供全面的平台，使用我们预构建的模板和基础设施来构建和启动 AI SaaS 初创公司。您同意按照所有适用的地方、州、国家和国际法律法规使用服务。"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "userAccounts": {
         "title": "用户账户和注册",
@@ -1592,14 +1793,22 @@
       },
       "intellectualProperty": {
         "title": "内容和知识产权",
+<<<<<<< HEAD
         "content": "服务（包括软件、网站、API、音色资源与文档等）由 RTVox 或其许可方拥有，并受相关知识产权法律保护。",
         "points": [
           "您保留对您提交文本内容的权利。在遵守本条款的前提下，您可以使用由服务生成的音频输出。",
           "您不得以侵犯他人权利（包括著作权、商标权、隐私权或肖像/公开权等）的方式使用服务。部分音色或功能可能受第三方许可方的额外限制。"
+=======
+        "content": "通过 ShipBase 提供的所有内容，包括但不限于模板、代码、基础设施设置和文档，均受版权法保护。ShipBase 的版权所有者是 **shipbase.ai**。",
+        "points": [
+          "您承认您不拥有构成 ShipBase 服务的基础技术或知识产权，您同意尊重 shipbase.ai 和任何第三方的知识产权。",
+          "虽然您保留对自定义实现和修改的所有权，但 ShipBase 核心平台和模板仍然是 shipbase.ai 的财产。"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "prohibitedActivities": {
         "title": "禁止活动",
+<<<<<<< HEAD
         "content": "您同意在使用 RTVox 时不从事以下任何禁止活动：",
         "activities": [
           "将服务用于任何违法、有害、欺诈、误导或滥用目的",
@@ -1607,10 +1816,20 @@
           "侵犯他人的知识产权、隐私权或公开权",
           "试图绕过速率限制、安全控制或访问限制",
           "逆向工程、抓取数据，或干扰服务的稳定性与性能"
+=======
+        "content": "您同意在使用 ShipBase 时不从事以下任何禁止活动：",
+        "activities": [
+          "未经授权访问或分发我们的专有代码和模板",
+          "未经授权转售或重新分发 ShipBase 模板",
+          "干扰或破坏服务的安全性或性能",
+          "将服务用于任何非法或未经授权的目的",
+          "试图绕过服务的任何安全功能"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "privacyData": {
         "title": "隐私和数据收集",
+<<<<<<< HEAD
         "content": "RTVox 可能收集以下类型的数据，以提供并改进服务：",
         "dataTypes": [
           "账户信息：创建账户时提供的信息",
@@ -1618,16 +1837,32 @@
           "内容数据：为提供服务所需的文本输入与生成音频",
           "设备与日志数据：设备信息与访问日志",
           "计费数据：处理支付所需的信息（如适用）"
+=======
+        "content": "ShipBase 收集以下类型的数据：",
+        "dataTypes": [
+          "账户信息：您在创建账户时提供的信息",
+          "使用详情：与您在我们服务上的活动相关的数据",
+          "设备信息：关于您用于访问我们服务的设备的信息",
+          "Cookie：帮助我们增强您服务体验的数据",
+          "支付和账单信息：处理支付所需的数据"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ],
         "privacyPolicy": "有关数据收集实践的更多详细信息，请参阅我们单独的隐私政策。"
       },
       "pricingPayments": {
         "title": "定价和支付",
         "points": [
+<<<<<<< HEAD
           "套餐与价格（包括按量计费）可能会不时调整，并在适用情况下提前通知",
           "除非法律要求或另有明确说明，费用不予退款",
           "您需承担账号下产生的全部费用及适用税费",
           "未能按时支付可能导致服务访问被暂停或终止"
+=======
+          "除非法律另有要求，否则所有购买都是最终且不可退款的",
+          "价格可能会在通知用户后发生变化",
+          "您同意支付与您选择的计划相关的所有费用",
+          "支付条款基于您选择的支付方式和计划"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         ]
       },
       "termination": {
@@ -1640,6 +1875,7 @@
       },
       "liability": {
         "title": "责任限制",
+<<<<<<< HEAD
         "content": "在法律允许的最大范围内，RTVox 不对因使用或无法使用服务而产生的任何间接、偶然、特殊、后果性或惩罚性损害承担责任。"
       },
       "indemnification": {
@@ -1649,6 +1885,17 @@
       "governingLaw": {
         "title": "适用法律和争议解决",
         "content": "本条款受 RTVox 运营所在司法管辖区法律管辖并据其解释（不考虑法律冲突原则）。任何争议将依据适用法律解决。"
+=======
+        "content": "在法律允许的最大范围内，shipbase.ai 不对因使用或无法使用服务而产生的任何直接、间接、偶然、特殊、后果性或惩罚性损害承担责任。"
+      },
+      "indemnification": {
+        "title": "赔偿",
+        "content": "您同意赔偿并使 shipbase.ai、其关联公司及其各自的官员、董事、员工和代理免受因您使用服务或违反这些条款而产生的任何索赔、损害、损失、负债和费用（包括律师费）。"
+      },
+      "governingLaw": {
+        "title": "适用法律和争议解决",
+        "content": "这些条款应受 shipbase.ai 运营所在司法管辖区的法律管辖和解释，不考虑其法律冲突条款。因这些条款或服务产生的任何争议将通过具有约束力的仲裁根据适用法律解决。"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       },
       "changes": {
         "title": "条款变更",
@@ -1656,16 +1903,28 @@
       },
       "contact": {
         "title": "联系信息",
+<<<<<<< HEAD
         "content": "如果您对这些条款有任何疑问，请通过 stormrobin50@gmail.com 联系我们。"
       },
       "acknowledgment": {
         "content": "通过使用 RTVox，您确认您已阅读、理解并同意受本服务条款的约束。"
+=======
+        "content": "如果您对这些条款有任何疑问，请通过 support@shipbase.ai 联系我们。"
+      },
+      "acknowledgment": {
+        "content": "通过使用 ShipBase，您承认您已阅读、理解并同意受这些服务条款的约束。感谢您选择 ShipBase！"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "cookies": {
       "title": "Cookie政策",
+<<<<<<< HEAD
       "subtitle": "RTVox 如何使用 Cookie",
       "description": "了解 RTVox 如何使用 Cookie 和类似技术，以保障服务稳定并改善您的使用体验。",
+=======
+      "subtitle": "我们如何使用Cookie",
+      "description": "了解我们如何在平台上使用Cookie和类似技术。",
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       "lastUpdated": "最后更新：2024年1月1日",
       "introduction": {
         "title": "什么是Cookie",
@@ -1766,10 +2025,17 @@
       "contact": {
         "title": "联系我们",
         "content": "如果您对此Cookie政策有任何疑问或需要更多信息，请通过以下方式联系我们：",
+<<<<<<< HEAD
         "email": "stormrobin50@gmail.com"
       },
       "consent": {
         "content": "通过继续使用 RTVox，您同意我们按照此 Cookie 政策使用 Cookie。"
+=======
+        "email": "邮箱：support@shipbase.ai"
+      },
+      "consent": {
+        "content": "通过继续使用我们的网站，您同意我们按照此Cookie政策使用Cookie。"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     },
     "login": {

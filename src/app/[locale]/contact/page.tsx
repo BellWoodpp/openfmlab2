@@ -32,15 +32,28 @@ export async function generateMetadata({ params }: LocaleContactPageProps) {
   
   if (!normalizedLocale) {
     return {
+<<<<<<< HEAD
       title: "Contact - RTVox",
       description: "Talk to our team about Text-to-Speech",
     };
+=======
+      title: "Contact Us - ShipBase",
+      description: "We're here to help",
+    };;
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   }
 
   const dictionary = getDictionary(normalizedLocale);
   
   return {
+<<<<<<< HEAD
     title: `${dictionary.pages.contact.title} - RTVox`,
     description: dictionary.pages.contact.subtitle,
   };
 }
+=======
+    title: `${dictionary.pages.contact.title} - ShipBase`,
+    description: dictionary.pages.contact.subtitle,
+  };;
+}
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6

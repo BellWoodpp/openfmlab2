@@ -7,7 +7,10 @@
     "build": "next build --turbopack",
     "start": "next start",
     "lint": "eslint",
+<<<<<<< HEAD
     "codex": "bash scripts/codex.sh",
+=======
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     "db:generate": "drizzle-kit generate",
     "db:push": "drizzle-kit push"
   },

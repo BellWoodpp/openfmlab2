@@ -32,15 +32,28 @@ export async function generateMetadata({ params }: LocaleCookiesPageProps) {
   
   if (!normalizedLocale) {
     return {
+<<<<<<< HEAD
       title: "Cookie Policy - RTVox",
       description: "How RTVox uses cookies",
     };
+=======
+      title: "Cookie Policy - ShipBase",
+      description: "How we use cookies",
+    };;
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   }
 
   const dictionary = getDictionary(normalizedLocale);
   
   return {
+<<<<<<< HEAD
     title: `${dictionary.pages.cookies.title} - RTVox`,
     description: dictionary.pages.cookies.subtitle,
   };
 }
+=======
+    title: `${dictionary.pages.cookies.title} - ShipBase`,
+    description: dictionary.pages.cookies.subtitle,
+  };;
+}
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6

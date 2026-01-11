@@ -48,10 +48,17 @@ export function PageTemplate({ dictionary, locale }: PageTemplateProps) {
       return <HelpContent dictionary={dictionary as HelpPageDictionary} locale={locale} />;
     }
     if ('contactMethods' in dictionary) {
+<<<<<<< HEAD
       return <ContactContent dictionary={dictionary as ContactPageDictionary} locale={locale} />;
     }
     if ('overview' in dictionary || 'services' in dictionary) {
       return <StatusContent dictionary={dictionary as StatusPageDictionary} locale={locale} />;
+=======
+      return <ContactContent dictionary={dictionary as ContactPageDictionary} />;
+    }
+    if ('overview' in dictionary || 'services' in dictionary) {
+      return <StatusContent dictionary={dictionary as StatusPageDictionary} />;
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     }
     if ('informationCollection' in dictionary) {
       return <PrivacyContent dictionary={dictionary as PrivacyPageDictionary} locale={locale} />;
@@ -860,7 +867,11 @@ function HelpContent({ dictionary, locale }: { dictionary: HelpPageDictionary; l
 }
 
 // 联系我们页面内容
+<<<<<<< HEAD
 function ContactContent({ dictionary, locale }: { dictionary: ContactPageDictionary; locale: Locale }) {
+=======
+function ContactContent({ dictionary }: { dictionary: ContactPageDictionary }) {
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   const getContactIcon = (iconName: string) => {
     switch (iconName) {
       case "Users":
@@ -876,6 +887,7 @@ function ContactContent({ dictionary, locale }: { dictionary: ContactPageDiction
     }
   };
 
+<<<<<<< HEAD
   const localizeHref = (href: string) => {
     if (!href) return href;
     if (
@@ -912,6 +924,8 @@ function ContactContent({ dictionary, locale }: { dictionary: ContactPageDiction
     );
   };
 
+=======
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   return (
       <div className="space-y-16">
         {/* 联系方式 */}
@@ -937,8 +951,13 @@ function ContactContent({ dictionary, locale }: { dictionary: ContactPageDiction
                   <p className="text-neutral-600 dark:text-neutral-300 mb-4">
                     {method.description}
                   </p>
+<<<<<<< HEAD
                   <Button variant="outline" className="w-full" asChild>
                     {renderContactActionLink(method.href, method.action)}
+=======
+                  <Button variant="outline" className="w-full">
+                    {method.action}
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
                   </Button>
                 </Card>
             ))}
@@ -962,12 +981,18 @@ function ContactContent({ dictionary, locale }: { dictionary: ContactPageDiction
                   <h3 className="text-lg font-semibold text-neutral-900 dark:text-neutral-100 mb-2">
                     {member.name}
                   </h3>
+<<<<<<< HEAD
                   <a
                     className="block text-blue-600 dark:text-blue-400 mb-3 hover:underline"
                     href={`mailto:${member.email}`}
                   >
                     {member.email}
                   </a>
+=======
+                  <p className="text-blue-600 dark:text-blue-400 mb-3">
+                    {member.email}
+                  </p>
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
                   <p className="text-neutral-600 dark:text-neutral-300 text-sm">
                     {member.description}
                   </p>
@@ -1008,52 +1033,86 @@ function ContactContent({ dictionary, locale }: { dictionary: ContactPageDiction
 }
 
 // 服务状态页面内容
+<<<<<<< HEAD
 function StatusContent({ dictionary, locale }: { dictionary: StatusPageDictionary; locale: Locale }) {
   const contactHref = locale === "en" ? "/contact" : `/${locale}/contact`;
   const statusUpdatesMailto = "mailto:stormrobin50@gmail.com?subject=RTVox%20Status%20Updates";
 
+=======
+function StatusContent({ dictionary }: { dictionary: StatusPageDictionary }) {
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   const services = [
     {
       name: dictionary.services.api.name,
       description: dictionary.services.api.description,
       status: "operational",
+<<<<<<< HEAD
       uptime: dictionary.services.none,
       lastIncident: dictionary.services.none,
+=======
+      uptime: "99.9%",
+      lastIncident: dictionary.services.none
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     },
     {
       name: dictionary.services.auth.name,
       description: dictionary.services.auth.description,
       status: "operational",
+<<<<<<< HEAD
       uptime: dictionary.services.none,
       lastIncident: dictionary.services.none,
+=======
+      uptime: "99.8%",
+      lastIncident: "2 days ago"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     },
     {
       name: dictionary.services.payments.name,
       description: dictionary.services.payments.description,
       status: "operational",
+<<<<<<< HEAD
       uptime: dictionary.services.none,
       lastIncident: dictionary.services.none,
+=======
+      uptime: "99.9%",
+      lastIncident: dictionary.services.none
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     },
     {
       name: dictionary.services.database.name,
       description: dictionary.services.database.description,
       status: "operational",
+<<<<<<< HEAD
       uptime: dictionary.services.none,
       lastIncident: dictionary.services.none,
+=======
+      uptime: "99.7%",
+      lastIncident: "1 week ago"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     },
     {
       name: dictionary.services.cdn.name,
       description: dictionary.services.cdn.description,
       status: "operational",
+<<<<<<< HEAD
       uptime: dictionary.services.none,
       lastIncident: dictionary.services.none,
+=======
+      uptime: "99.9%",
+      lastIncident: dictionary.services.none
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     },
     {
       name: dictionary.services.monitoring.name,
       description: dictionary.services.monitoring.description,
       status: "operational",
+<<<<<<< HEAD
       uptime: dictionary.services.none,
       lastIncident: dictionary.services.none,
+=======
+      uptime: "99.9%",
+      lastIncident: dictionary.services.none
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     }
   ];
 
@@ -1117,11 +1176,19 @@ function StatusContent({ dictionary, locale }: { dictionary: StatusPageDictionar
             {dictionary.subscribe.description}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
+<<<<<<< HEAD
             <Button size="lg" className="px-8" asChild>
               <a href={statusUpdatesMailto}>{dictionary.subscribe.emailSubscribe}</a>
             </Button>
             <Button variant="outline" size="lg" className="px-8" asChild>
               <Link href={contactHref}>{dictionary.subscribe.rssSubscribe}</Link>
+=======
+            <Button size="lg" className="px-8">
+              {dictionary.subscribe.emailSubscribe}
+            </Button>
+            <Button variant="outline" size="lg" className="px-8">
+              {dictionary.subscribe.rssSubscribe}
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
             </Button>
           </div>
         </div>
@@ -1819,12 +1886,18 @@ function CookiesContent({ dictionary }: { dictionary: CookiesPageDictionary }) {
           <p className="text-lg text-neutral-600 dark:text-neutral-300 mb-4">
             {dictionary.contact.content}
           </p>
+<<<<<<< HEAD
           <a
             className="text-lg text-blue-600 dark:text-blue-400 hover:underline"
             href={`mailto:${dictionary.contact.email}`}
           >
             {dictionary.contact.email}
           </a>
+=======
+          <p className="text-lg text-blue-600 dark:text-blue-400">
+            {dictionary.contact.email}
+          </p>
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
         </section>
 
         {/* Consent */}

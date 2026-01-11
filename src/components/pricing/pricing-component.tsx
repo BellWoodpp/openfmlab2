@@ -73,7 +73,11 @@ export function PricingComponent({
             copy={pricingCopy.card}
             onSelect={handlePlanSelect}
             className={cn(
+<<<<<<< HEAD
               plan.popular && pricingConfig.plans.length <= 2 && "md:scale-105"
+=======
+              plan.popular && "md:scale-105"
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
             )}
           />
         ))}

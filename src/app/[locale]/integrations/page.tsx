@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+<<<<<<< HEAD
 import { getDictionary, locales } from "@/i18n";
 import type { IntegrationsPageDictionary, Locale } from "@/i18n/types";
 import Link from "next/link";
@@ -8,6 +9,10 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Separator } from "@/components/ui/separator";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { ArrowRight, BarChart3, Bot, Code, CreditCard, Database, Mic, Shield, Sparkles, Users, Zap } from "lucide-react";
+=======
+import { PageTemplate } from "@/components/pages/page-template";
+import { getDictionary, locales } from "@/i18n";
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
 
 interface LocaleIntegrationsPageProps {
   params: Promise<{
@@ -18,14 +23,22 @@ interface LocaleIntegrationsPageProps {
 export default async function LocaleIntegrationsPage({ params }: LocaleIntegrationsPageProps) {
   const resolvedParams = await params;
   const locale = resolvedParams.locale;
+<<<<<<< HEAD
   const normalizedLocale = locales.find((l) => l === locale) as Locale | undefined;
+=======
+  const normalizedLocale = locales.find((l) => l === locale);
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   
   if (!normalizedLocale) {
     notFound();
   }
 
   const dictionary = getDictionary(normalizedLocale);
+<<<<<<< HEAD
   return <IntegrationsPage dictionary={dictionary.pages.integrations} locale={normalizedLocale} />;
+=======
+  return <PageTemplate dictionary={dictionary.pages.integrations} locale={normalizedLocale} />;
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
 }
 
 export function generateStaticParams() {
@@ -35,6 +48,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: LocaleIntegrationsPageProps) {
   const resolvedParams = await params;
   const locale = resolvedParams.locale;
+<<<<<<< HEAD
   const normalizedLocale = locales.find((l) => l === locale) as Locale | undefined;
   
   if (!normalizedLocale) {
@@ -42,11 +56,21 @@ export async function generateMetadata({ params }: LocaleIntegrationsPageProps) 
       title: "Integrations - RTVox",
       description: "Connect with your favorite tools",
     };
+=======
+  const normalizedLocale = locales.find((l) => l === locale);
+  
+  if (!normalizedLocale) {
+    return {
+      title: "Integrations - ShipBase",
+      description: "Connect with your favorite tools",
+    };;
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   }
 
   const dictionary = getDictionary(normalizedLocale);
   
   return {
+<<<<<<< HEAD
     title: `${dictionary.pages.integrations.title} - RTVox`,
     description: dictionary.pages.integrations.subtitle,
   };
@@ -587,3 +611,9 @@ function IntegrationsPage({ dictionary, locale }: { dictionary: IntegrationsPage
     </div>
   );
 }
+=======
+    title: `${dictionary.pages.integrations.title} - ShipBase`,
+    description: dictionary.pages.integrations.subtitle,
+  };;
+}
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6

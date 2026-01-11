@@ -32,15 +32,28 @@ export async function generateMetadata({ params }: LocalePrivacyPageProps) {
   
   if (!normalizedLocale) {
     return {
+<<<<<<< HEAD
       title: "Privacy Policy - RTXox",
       description: "Your privacy matters",
     };
+=======
+      title: "Privacy Policy - ShipBase",
+      description: "Your privacy matters",
+    };;
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   }
 
   const dictionary = getDictionary(normalizedLocale);
   
   return {
+<<<<<<< HEAD
     title: `${dictionary.pages.privacy.title} - RTXox`,
     description: dictionary.pages.privacy.subtitle,
   };
 }
+=======
+    title: `${dictionary.pages.privacy.title} - ShipBase`,
+    description: dictionary.pages.privacy.subtitle,
+  };;
+}
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6

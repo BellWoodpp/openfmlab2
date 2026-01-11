@@ -123,6 +123,7 @@ export const pricingConfigs: Partial<Record<Locale, PricingConfig>> = {
           }
         }
       },
+<<<<<<< HEAD
       {
         id: 'points',
         name: '积分加油站',
@@ -155,6 +156,8 @@ export const pricingConfigs: Partial<Record<Locale, PricingConfig>> = {
           }
         }
       },
+=======
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
     ]
   },
   en: {
@@ -238,6 +241,7 @@ export const pricingConfigs: Partial<Record<Locale, PricingConfig>> = {
             discount: 20
           }
         }
+<<<<<<< HEAD
       },
       {
         id: 'points',
@@ -270,6 +274,8 @@ export const pricingConfigs: Partial<Record<Locale, PricingConfig>> = {
             period: '+'
           }
         }
+=======
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     ]
   },
@@ -354,6 +360,7 @@ export const pricingConfigs: Partial<Record<Locale, PricingConfig>> = {
             discount: 20
           }
         }
+<<<<<<< HEAD
       },
       {
         id: 'points',
@@ -386,6 +393,8 @@ export const pricingConfigs: Partial<Record<Locale, PricingConfig>> = {
             period: '〜'
           }
         }
+=======
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
       }
     ]
   }

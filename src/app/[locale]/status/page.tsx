@@ -32,15 +32,28 @@ export async function generateMetadata({ params }: LocaleStatusPageProps) {
   
   if (!normalizedLocale) {
     return {
+<<<<<<< HEAD
       title: "Status - RTVox",
       description: "Current RTVox service health",
     };
+=======
+      title: "Service Status - ShipBase",
+      description: "Real-time system status",
+    };;
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   }
 
   const dictionary = getDictionary(normalizedLocale);
   
   return {
+<<<<<<< HEAD
     title: `${dictionary.pages.status.title} - RTVox`,
     description: dictionary.pages.status.subtitle,
   };
 }
+=======
+    title: `${dictionary.pages.status.title} - ShipBase`,
+    description: dictionary.pages.status.subtitle,
+  };;
+}
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6

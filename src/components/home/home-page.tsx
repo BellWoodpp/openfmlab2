@@ -134,6 +134,7 @@ export function HomePage({ dictionary }: HomePageProps) {
 
         <div className="mx-auto max-w-7xl relative z-20">
           <div className="text-center">
+<<<<<<< HEAD
 	            <div className="mb-8 flex justify-center">
 	              <Badge
 	                variant="secondary"
@@ -161,6 +162,32 @@ export function HomePage({ dictionary }: HomePageProps) {
 		            <p className="mx-auto mt-8 max-w-2xl text-lg text-neutral-600 dark:text-neutral-400 sm:text-xl font-light leading-relaxed">
 		              {home.heroLead}
 		            </p>
+=======
+            <div className="mb-8 flex justify-center">
+              <Badge
+                variant="secondary"
+                className="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white/50 dark:border-white/10 dark:bg-white/5 px-4 py-1.5 text-xs font-medium tracking-wide text-neutral-600 dark:text-neutral-300 backdrop-blur-sm"
+              >
+                <Sparkles className="h-3 w-3 text-amber-500 dark:text-yellow-500" />
+                VOICE STUDIO
+              </Badge>
+            </div>
+
+            <h1 className="mx-auto max-w-5xl text-6xl font-bold tracking-tight text-neutral-900 dark:text-white sm:text-7xl lg:text-8xl leading-[0.95] mb-2">
+              <span className="block">Create your own AI</span>
+              <span className="block text-transparent bg-clip-text bg-gradient-to-b from-neutral-800 to-neutral-500 dark:from-white dark:to-white/60">voice in seconds</span>
+            </h1>
+
+	            <div className="mt-2 text-6xl font-bold tracking-tight sm:text-7xl lg:text-8xl">
+	              <span className="glitch relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 dark:from-blue-400 dark:via-purple-400 dark:to-pink-400 text-balance" data-text="Text to Speed — clone and speak in seconds.">
+	                Text to Speed — clone and speak in seconds.
+	              </span>
+	            </div>
+
+	            <p className="mx-auto mt-8 max-w-2xl text-lg text-neutral-600 dark:text-neutral-400 sm:text-xl font-light leading-relaxed">
+	              Generate natural-sounding speech from text in seconds. Pick a voice, tweak speed, and create voiceovers, podcasts, and content from a script. (Voice cloning coming soon.)
+	            </p>
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
 
             <div className="mt-12 flex flex-col items-center justify-center">
                 <Button
@@ -199,6 +226,7 @@ export function HomePage({ dictionary }: HomePageProps) {
 
       {/* Product UI Mockup */}
       <section className="px-6 pt-24 pb-24 bg-white dark:bg-black transition-colors duration-300">
+<<<<<<< HEAD
 	        <div className="mx-auto max-w-7xl">
 	          <div className="text-center mb-16">
 	            <h2 className="text-3xl md:text-5xl font-bold text-neutral-900 dark:text-white mb-6 tracking-tight">
@@ -208,6 +236,17 @@ export function HomePage({ dictionary }: HomePageProps) {
 	              {home.sampleVoicesSubtitle}
 	            </p>
 	          </div>
+=======
+        <div className="mx-auto max-w-7xl">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-5xl font-bold text-neutral-900 dark:text-white mb-6 tracking-tight">
+              Text to Speech
+            </h2>
+            <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto">
+              Listen to the difference. Our AI captures every nuance, breath, and emotion.
+            </p>
+          </div>
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
           <div className="relative mx-auto max-w-6xl">
             <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_30%,rgba(59,130,246,0.10),transparent_60%)] dark:bg-[radial-gradient(circle_at_50%_30%,rgba(59,130,246,0.18),transparent_60%)]" />
             <div className="rounded-[2.25rem] border border-neutral-200 dark:border-white/10 bg-white/60 dark:bg-white/5 backdrop-blur-xl shadow-2xl overflow-hidden">

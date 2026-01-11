@@ -16,6 +16,7 @@ import {
   type PartialAppDictionary,
 } from "@/i18n/types";
 
+<<<<<<< HEAD
 const fallbackDictionary = enDictionary as unknown as AppDictionary;
 
 const dictionaries: Partial<Record<Locale, PartialAppDictionary>> = {
@@ -29,6 +30,21 @@ const dictionaries: Partial<Record<Locale, PartialAppDictionary>> = {
   fr: frDictionary as unknown as PartialAppDictionary,
   ru: ruDictionary as unknown as PartialAppDictionary,
   de: deDictionary as unknown as PartialAppDictionary,
+=======
+const fallbackDictionary = enDictionary as AppDictionary;
+
+const dictionaries: Partial<Record<Locale, PartialAppDictionary>> = {
+  en: enDictionary as AppDictionary,
+  zh: zhDictionary as AppDictionary,
+  ja: jaDictionary as AppDictionary,
+  es: esDictionary as AppDictionary,
+  ar: arDictionary as AppDictionary,
+  id: idDictionary as AppDictionary,
+  pt: ptDictionary as AppDictionary,
+  fr: frDictionary as AppDictionary,
+  ru: ruDictionary as AppDictionary,
+  de: deDictionary as AppDictionary,
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
 };
 
 function isPlainObject(value: unknown): value is Record<string, unknown> {
@@ -82,6 +98,7 @@ function mergeDeep<T>(target: T, source?: PartialAppDictionary): T {
   return target;
 }
 
+<<<<<<< HEAD
 function splitHeroTitle(title: string): { line1: string; line2: string; tagline: string } {
   const separators = [",", " — ", " - ", ":", "："];
 
@@ -129,11 +146,14 @@ function ensureDerivedHomeFields(dictionary: AppDictionary) {
   }
 }
 
+=======
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
 export function getDictionary(locale: Locale = defaultLocale): AppDictionary {
   const base = cloneDeep(fallbackDictionary);
   const dictionary = dictionaries[locale];
 
   if (!dictionary) {
+<<<<<<< HEAD
     ensureDerivedHomeFields(base);
     return base;
   }
@@ -141,6 +161,12 @@ export function getDictionary(locale: Locale = defaultLocale): AppDictionary {
   const merged = mergeDeep(base, dictionary);
   ensureDerivedHomeFields(merged);
   return merged;
+=======
+    return base;
+  }
+
+  return mergeDeep(base, dictionary);
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
 }
 
 export { defaultLocale, locales };

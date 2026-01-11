@@ -76,12 +76,15 @@ export interface Testimonial {
 
 export interface HomeDictionary {
   badgeLabel: string;
+<<<<<<< HEAD
   heroBadge: string;
   heroHeadlineLine1: string;
   heroHeadlineLine2: string;
   heroTagline: string;
   heroLead: string;
   ttsSectionTitle: string;
+=======
+>>>>>>> 1fa60b3a19b695f0056e7d64f2f87a78547e75f6
   heroTitle: string;
   heroDescription: string;
   ctaPrimary: string;
